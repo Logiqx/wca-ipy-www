@@ -1,6 +1,6 @@
 rankings =
 {
-"refreshed": "2026-12-03 02:07:30",
+"refreshed": "2026-12-04 02:07:48",
 "events": [
 {
 "id": "333",
