@@ -1,6 +1,6 @@
 rankings =
 {
-"refreshed": "2026-12-17 02:07:32",
+"refreshed": "2026-12-18 02:07:31",
 "events": [
 {
 "id": "333",
@@ -144523,7 +144523,7 @@ rankings =
 "id": "2023KLAP01",
 "name": "Evandro Klappoth",
 "country": "BR",
-"age": 40,
+"age": 50,
 "events": [
 "333",
 "clock"
