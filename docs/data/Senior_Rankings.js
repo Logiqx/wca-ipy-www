@@ -1,6 +1,6 @@
 rankings =
 {
-"refreshed": "2026-12-18 02:07:31",
+"refreshed": "2026-12-19 02:07:57",
 "events": [
 {
 "id": "333",
@@ -63376,156 +63376,156 @@ rankings =
 },
 {
 "rank": 99,
+"id": "2019TIMM01",
+"best": "2:05.34",
+"competition": 18877
+},
+{
+"rank": 100,
 "id": "2023WAMA01",
 "best": "2:05.45",
 "competition": 14370
 },
 {
-"rank": 100,
+"rank": 101,
 "id": "2018COOP06",
 "best": "2:05.91",
 "competition": 9332
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2018SACH03",
 "best": "2:06.07",
 "age": 50,
 "competition": 14422
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2022FURS03",
 "best": "2:06.07",
 "age": 50,
 "competition": 17005
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2023CASE06",
 "best": "2:06.35",
 "competition": 17798
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2013PAQU01",
 "best": "2:06.59",
 "competition": 17588
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2015BOSW01",
 "best": "2:07.32",
 "age": 50,
 "competition": 8252
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2014SUNG01",
 "best": "2:07.49",
 "competition": 6380
 },
 {
-"rank": 108,
+"rank": 109,
 "id": "2022CORD03",
 "best": "2:07.50",
 "competition": 13117
 },
 {
-"rank": 110,
+"rank": 111,
 "id": "2021DOYL02",
 "best": "2:07.80",
 "age": 50,
 "competition": 13691
 },
 {
-"rank": 111,
+"rank": 112,
 "id": "2007CINO01",
 "best": "2:08.11",
 "competition": 6393
 },
 {
-"rank": 112,
+"rank": 113,
 "id": "2024SOMM01",
 "best": "2:09.08",
 "competition": 15364
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2015KIMH04",
 "best": "2:09.29",
 "age": 50,
 "competition": 18649
 },
 {
-"rank": 114,
+"rank": 115,
 "id": "2016DUEH02",
 "best": "2:09.32",
 "competition": 6040
 },
 {
-"rank": 115,
+"rank": 116,
 "id": "2011ZAKR01",
 "best": "2:09.76",
 "age": 50,
 "competition": 17590
 },
 {
-"rank": 116,
+"rank": 117,
 "id": "2012HINO01",
 "best": "2:10.06",
 "competition": 1747
 },
 {
-"rank": 117,
+"rank": 118,
 "id": "2012PAVL01",
 "best": "2:10.16",
 "competition": 5613
 },
 {
-"rank": 118,
+"rank": 119,
 "id": "2008GOUB01",
 "best": "2:10.30",
 "competition": 3119
 },
 {
-"rank": 118,
+"rank": 119,
 "id": "2018HOSH02",
 "best": "2:10.30",
 "age": 50,
 "competition": 14764
 },
 {
-"rank": 120,
+"rank": 121,
 "id": "2023LIVE03",
 "best": "2:10.35",
 "competition": 9617
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2009OKAM01",
 "best": "2:10.56",
 "age": 50,
 "competition": 8803
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2023MCLE12",
 "best": "2:10.66",
 "competition": 17532
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2003DENN01",
 "best": "2:10.73",
 "age": 50,
 "competition": 5200
-},
-{
-"rank": 126,
-"id": "2019TIMM01",
-"best": "2:11.42",
-"competition": 18039
 },
 {
 "rank": 127,
@@ -193761,6 +193761,13 @@ rankings =
 "country": "KR",
 "startDate": "2026-12-12",
 "webId": "KoreanQuietChampionship2026"
+},
+{
+"id": 18877,
+"name": "Leopardstown Cube Races 2026",
+"country": "IE",
+"startDate": "2026-12-12",
+"webId": "LeopardstownCubeRaces2026"
 },
 {
 "id": 18878,
