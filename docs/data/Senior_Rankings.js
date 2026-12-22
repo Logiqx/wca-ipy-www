@@ -1,6 +1,6 @@
 rankings =
 {
-"refreshed": "2026-12-21 02:07:45",
+"refreshed": "2026-12-22 02:08:13",
 "events": [
 {
 "id": "333",
@@ -6330,486 +6330,486 @@ rankings =
 "competition": 13074
 },
 {
-"rank": 1392,
+"rank": 1389,
+"id": "2024SCHW04",
+"best": "35.09",
+"competition": 18936
+},
+{
+"rank": 1393,
 "id": "2009HAMO02",
 "best": "35.27",
 "competition": 2393
 },
 {
-"rank": 1394,
+"rank": 1395,
 "id": "2024ZAID06",
 "best": "35.36",
 "competition": 18073
 },
 {
-"rank": 1395,
+"rank": 1396,
 "id": "2018MALA01",
 "best": "35.41",
 "competition": 4293
 },
 {
-"rank": 1396,
+"rank": 1397,
 "id": "2015RETT02",
 "best": "35.44",
 "competition": 4990
 },
 {
-"rank": 1396,
+"rank": 1397,
 "id": "2024TOPO05",
 "best": "35.44",
 "age": 70,
 "competition": 17839
 },
 {
-"rank": 1399,
+"rank": 1400,
 "id": "2025MCLA01",
 "best": "35.47",
 "age": 50,
 "competition": 16987
 },
 {
-"rank": 1400,
+"rank": 1401,
 "id": "2021THOM04",
 "best": "35.55",
 "age": 50,
 "competition": 8864
 },
 {
-"rank": 1401,
+"rank": 1402,
 "id": "2024FERN23",
 "best": "35.56",
 "competition": 14927
 },
 {
-"rank": 1403,
+"rank": 1404,
 "id": "2022STON02",
 "best": "35.64",
 "age": 70,
 "competition": 7713
 },
 {
-"rank": 1404,
+"rank": 1405,
 "id": "2019DANT02",
 "best": "35.68",
 "competition": 7709
 },
 {
-"rank": 1405,
+"rank": 1406,
 "id": "2024ANDR35",
 "best": "35.69",
 "age": 50,
 "competition": 15193
 },
 {
-"rank": 1406,
+"rank": 1407,
 "id": "2015JOIN02",
 "best": "35.72",
 "competition": 2705
 },
 {
-"rank": 1407,
+"rank": 1408,
 "id": "2025MARO03",
 "best": "35.73",
 "competition": 15652
 },
 {
-"rank": 1408,
+"rank": 1409,
 "id": "2018GALL05",
 "best": "35.74",
 "competition": 4492
 },
 {
-"rank": 1409,
+"rank": 1410,
 "id": "2022HERN09",
 "best": "35.80",
 "competition": 9087
 },
 {
-"rank": 1410,
+"rank": 1411,
 "id": "2012CANT01",
 "best": "35.88",
 "age": 50,
 "competition": 3760
 },
 {
-"rank": 1410,
+"rank": 1411,
 "id": "2017FIND02",
 "best": "35.88",
 "age": 50,
 "competition": 6843
 },
 {
-"rank": 1413,
+"rank": 1414,
 "id": "2016FOOJ01",
 "best": "35.99",
 "competition": 6446
 },
 {
-"rank": 1414,
+"rank": 1415,
 "id": "2015HAGE04",
 "best": "36.08",
 "age": 50,
 "competition": 3191
 },
 {
-"rank": 1416,
+"rank": 1417,
 "id": "2022MEZL01",
 "best": "36.14",
 "age": 50,
 "competition": 17958
 },
 {
-"rank": 1417,
+"rank": 1418,
 "id": "2023TIMM04",
 "best": "36.16",
 "age": 50,
 "competition": 17726
 },
 {
-"rank": 1419,
+"rank": 1420,
 "id": "2015DULE03",
 "best": "36.21",
 "competition": 6272
 },
 {
-"rank": 1420,
+"rank": 1421,
 "id": "2023PRUV01",
 "best": "36.24",
 "age": 50,
 "competition": 18817
 },
 {
-"rank": 1421,
+"rank": 1422,
 "id": "2022SONG01",
 "best": "36.26",
 "age": 50,
 "competition": 17165
 },
 {
-"rank": 1424,
+"rank": 1425,
 "id": "2017GOME30",
 "best": "36.34",
 "competition": 5067
 },
 {
-"rank": 1425,
+"rank": 1426,
 "id": "2017MAHI02",
 "best": "36.38",
 "age": 50,
 "competition": 8821
 },
 {
-"rank": 1431,
+"rank": 1432,
 "id": "2025LYNN04",
 "best": "36.71",
 "age": 50,
 "competition": 18463
 },
 {
-"rank": 1435,
+"rank": 1436,
 "id": "2024SPAR05",
 "best": "36.82",
 "competition": 18848
 },
 {
-"rank": 1437,
+"rank": 1438,
 "id": "2024PETR03",
 "best": "36.86",
 "age": 50,
 "competition": 15182
 },
 {
-"rank": 1439,
+"rank": 1440,
 "id": "2018SANZ03",
 "best": "36.97",
 "competition": 14927
 },
 {
-"rank": 1441,
+"rank": 1442,
 "id": "2003MITT01",
 "best": "36.99",
 "age": 50,
 "competition": 181
 },
 {
-"rank": 1442,
+"rank": 1443,
 "id": "2025LEEJ30",
 "best": "37.00",
 "competition": 18628
 },
 {
-"rank": 1443,
+"rank": 1444,
 "id": "2025SUCA02",
 "best": "37.04",
 "competition": 14755
 },
 {
-"rank": 1444,
+"rank": 1445,
 "id": "2010FEUE02",
 "best": "37.09",
 "competition": 1216
 },
 {
-"rank": 1446,
+"rank": 1447,
 "id": "2022CAMP23",
 "best": "37.11",
 "age": 50,
 "competition": 18076
 },
 {
-"rank": 1449,
+"rank": 1450,
 "id": "2004STEE01",
 "best": "37.22",
 "age": 50,
 "competition": 9
 },
 {
-"rank": 1451,
+"rank": 1452,
 "id": "2006MIZO01",
 "best": "37.27",
 "competition": 1983
 },
 {
-"rank": 1454,
+"rank": 1455,
 "id": "2023RANN01",
 "best": "37.36",
 "age": 50,
 "competition": 13013
 },
 {
-"rank": 1454,
+"rank": 1455,
 "id": "2024DELI03",
 "best": "37.36",
 "age": 50,
 "competition": 15987
 },
 {
-"rank": 1456,
+"rank": 1457,
 "id": "2024KIEN02",
 "best": "37.37",
 "age": 50,
 "competition": 11515
 },
 {
-"rank": 1457,
+"rank": 1458,
 "id": "2017MENE02",
 "best": "37.38",
 "age": 50,
 "competition": 12860
 },
 {
-"rank": 1459,
+"rank": 1460,
 "id": "2022PANK04",
 "best": "37.44",
 "competition": 15182
 },
 {
-"rank": 1460,
+"rank": 1461,
 "id": "2014ARRE03",
 "best": "37.47",
 "competition": 2791
 },
 {
-"rank": 1462,
+"rank": 1463,
 "id": "2018CHOD01",
 "best": "37.52",
 "age": 50,
 "competition": 9088
 },
 {
-"rank": 1463,
+"rank": 1464,
 "id": "2021SKOW02",
 "best": "37.59",
 "competition": 11756
 },
 {
-"rank": 1466,
+"rank": 1467,
 "id": "2018HENN04",
 "best": "37.66",
 "age": 50,
 "competition": 15651
 },
 {
-"rank": 1469,
+"rank": 1470,
 "id": "2025OURO01",
 "best": "37.73",
 "competition": 15876
 },
 {
-"rank": 1471,
+"rank": 1472,
 "id": "2023KLAP01",
 "best": "37.83",
 "competition": 14194
 },
 {
-"rank": 1472,
+"rank": 1473,
 "id": "2025DINE01",
 "best": "37.88",
 "competition": 18669
 },
 {
-"rank": 1473,
+"rank": 1474,
 "id": "2025RIVE13",
 "best": "37.89",
 "age": 60,
 "competition": 16492
 },
 {
-"rank": 1474,
+"rank": 1475,
 "id": "2026DOWN04",
 "best": "37.92",
 "competition": 18600
 },
 {
-"rank": 1474,
+"rank": 1475,
 "id": "2024CARE03",
 "best": "37.92",
 "age": 50,
 "competition": 14748
 },
 {
-"rank": 1478,
+"rank": 1479,
 "id": "2023SZCZ07",
 "best": "38.03",
 "competition": 18310
 },
 {
-"rank": 1482,
+"rank": 1483,
 "id": "2023ROUN02",
 "best": "38.23",
 "competition": 12870
 },
 {
-"rank": 1483,
+"rank": 1484,
 "id": "2019PERS01",
 "best": "38.34",
 "competition": 8059
 },
 {
-"rank": 1489,
+"rank": 1490,
 "id": "2021EPPI02",
 "best": "38.62",
 "competition": 11592
 },
 {
-"rank": 1490,
+"rank": 1491,
 "id": "2022THAL01",
 "best": "38.64",
 "competition": 12313
 },
 {
-"rank": 1490,
+"rank": 1491,
 "id": "2025KEND04",
 "best": "38.64",
 "age": 50,
 "competition": 17069
 },
 {
-"rank": 1492,
+"rank": 1493,
 "id": "2023RITT04",
 "best": "38.69",
 "age": 50,
 "competition": 14463
 },
 {
-"rank": 1496,
+"rank": 1497,
 "id": "2020DOER01",
 "best": "38.86",
 "competition": 8758
 },
 {
-"rank": 1497,
+"rank": 1498,
 "id": "2026MENA04",
 "best": "38.88",
 "age": 50,
 "competition": 17475
 },
 {
-"rank": 1499,
+"rank": 1500,
 "id": "2024TORR28",
 "best": "38.90",
 "age": 50,
 "competition": 12934
 },
 {
-"rank": 1507,
+"rank": 1508,
 "id": "2026KING15",
 "best": "39.37",
 "competition": 18859
 },
 {
-"rank": 1508,
+"rank": 1509,
 "id": "2017THOR05",
 "best": "39.46",
 "competition": 6641
 },
 {
-"rank": 1509,
+"rank": 1510,
 "id": "2025WEIP01",
 "best": "39.55",
 "competition": 18697
 },
 {
-"rank": 1510,
+"rank": 1511,
 "id": "2023ROCH12",
 "best": "39.58",
 "competition": 15188
 },
 {
-"rank": 1510,
+"rank": 1511,
 "id": "2023EKLO01",
 "best": "39.58",
 "competition": 17125
 },
 {
-"rank": 1514,
+"rank": 1515,
 "id": "2012MANS04",
 "best": "39.59",
 "competition": 2133
 },
 {
-"rank": 1516,
+"rank": 1517,
 "id": "2026ALLI04",
 "best": "39.82",
 "competition": 17262
 },
 {
-"rank": 1519,
+"rank": 1520,
 "id": "2024SUAR05",
 "best": "39.98",
 "competition": 15361
 },
 {
-"rank": 1520,
+"rank": 1521,
 "id": "2026PEAC01",
 "best": "40.04",
 "age": 50,
 "competition": 18411
 },
 {
-"rank": 1525,
+"rank": 1526,
 "id": "2024CURI01",
 "best": "40.17",
 "age": 50,
 "competition": 11992
 },
 {
-"rank": 1529,
+"rank": 1530,
 "id": "2019BURG06",
 "best": "40.34",
 "competition": 13014
 },
 {
-"rank": 1532,
+"rank": 1533,
 "id": "2026PRIE01",
 "best": "40.41",
 "competition": 17630
-},
-{
-"rank": 1534,
-"id": "2024SCHW04",
-"best": "40.45",
-"competition": 18652
 },
 {
 "rank": 1535,
@@ -17334,227 +17334,227 @@ rankings =
 "competition": 14578
 },
 {
-"rank": 308,
+"rank": 307,
+"id": "2024ROSE02",
+"best": "19.86",
+"competition": 18946
+},
+{
+"rank": 309,
 "id": "2023MING12",
 "best": "19.91",
 "competition": 18416
 },
 {
-"rank": 309,
+"rank": 310,
 "id": "2009TIMO01",
 "best": "19.92",
 "competition": 900
 },
 {
-"rank": 312,
+"rank": 313,
 "id": "2019EGGI03",
 "best": "19.99",
 "competition": 10851
 },
 {
-"rank": 313,
+"rank": 314,
 "id": "2025MORI03",
 "best": "20.00",
 "competition": 13783
 },
 {
-"rank": 314,
+"rank": 315,
 "id": "2019SANO01",
 "best": "20.01",
 "competition": 6277
 },
 {
-"rank": 316,
+"rank": 317,
 "id": "2024ZOKP01",
 "best": "20.03",
 "competition": 18271
 },
 {
-"rank": 318,
+"rank": 319,
 "id": "2020JOHA02",
 "best": "20.10",
 "age": 50,
 "competition": 15040
 },
 {
-"rank": 318,
+"rank": 319,
 "id": "2022MIHO01",
 "best": "20.10",
 "age": 50,
 "competition": 17083
 },
 {
-"rank": 320,
+"rank": 321,
 "id": "2014JANE01",
 "best": "20.12",
 "competition": 5348
 },
 {
-"rank": 320,
+"rank": 321,
 "id": "2005THOM01",
 "best": "20.12",
 "age": 50,
 "competition": 2449
 },
 {
-"rank": 320,
+"rank": 321,
 "id": "2026YAMA06",
 "best": "20.12",
 "competition": 18878
 },
 {
-"rank": 323,
+"rank": 324,
 "id": "2024SMIT76",
 "best": "20.14",
 "competition": 15812
 },
 {
-"rank": 324,
+"rank": 325,
 "id": "2007OEYM01",
 "best": "20.15",
 "age": 50,
 "competition": 10023
 },
 {
-"rank": 326,
+"rank": 327,
 "id": "2013ANTI01",
 "best": "20.16",
 "competition": 4443
 },
 {
-"rank": 327,
+"rank": 328,
 "id": "2013COPP01",
 "best": "20.17",
 "competition": 4878
 },
 {
-"rank": 328,
+"rank": 329,
 "id": "2022SZUB02",
 "best": "20.20",
 "competition": 18276
 },
 {
-"rank": 330,
+"rank": 331,
 "id": "2023BRET01",
 "best": "20.26",
 "competition": 17835
 },
 {
-"rank": 330,
+"rank": 331,
 "id": "2015LIJI02",
 "best": "20.26",
 "competition": 5392
 },
 {
-"rank": 332,
+"rank": 333,
 "id": "2017GREE04",
 "best": "20.27",
 "competition": 10277
 },
 {
-"rank": 333,
+"rank": 334,
 "id": "2023WAJN01",
 "best": "20.28",
 "competition": 9752
 },
 {
-"rank": 334,
+"rank": 335,
 "id": "2009KOTT01",
 "best": "20.29",
 "competition": 1185
 },
 {
-"rank": 335,
+"rank": 336,
 "id": "2017MANC05",
 "best": "20.33",
 "competition": 5291
 },
 {
-"rank": 336,
+"rank": 337,
 "id": "2017HESS02",
 "best": "20.34",
 "age": 50,
 "competition": 9129
 },
 {
-"rank": 337,
+"rank": 338,
 "id": "2019URAN02",
 "best": "20.35",
 "competition": 6514
 },
 {
-"rank": 338,
+"rank": 339,
 "id": "2005KURO02",
 "best": "20.37",
 "competition": 67
 },
 {
-"rank": 338,
+"rank": 339,
 "id": "2008ESCA01",
 "best": "20.37",
 "competition": 4134
 },
 {
-"rank": 340,
+"rank": 341,
 "id": "2016COUL01",
 "best": "20.40",
 "competition": 6823
 },
 {
-"rank": 341,
+"rank": 342,
 "id": "2021JOKE01",
 "best": "20.42",
 "competition": 9413
 },
 {
-"rank": 342,
+"rank": 343,
 "id": "2014ROCH07",
 "best": "20.44",
 "age": 50,
 "competition": 9369
 },
 {
-"rank": 343,
+"rank": 344,
 "id": "2017THOR06",
 "best": "20.47",
 "age": 50,
 "competition": 16238
 },
 {
-"rank": 344,
+"rank": 345,
 "id": "2021COKI01",
 "best": "20.48",
 "competition": 10451
 },
 {
-"rank": 344,
+"rank": 345,
 "id": "1982PETR01",
 "best": "20.48",
 "competition": 157
 },
 {
-"rank": 344,
+"rank": 345,
 "id": "2024WATE02",
 "best": "20.48",
 "competition": 18266
 },
 {
-"rank": 347,
+"rank": 348,
 "id": "2018CUME02",
 "best": "20.50",
 "competition": 9452
 },
 {
-"rank": 347,
+"rank": 348,
 "id": "2022HEIN06",
 "best": "20.50",
 "competition": 15889
-},
-{
-"rank": 349,
-"id": "2024ROSE02",
-"best": "20.51",
-"competition": 18124
 },
 {
 "rank": 350,
@@ -27574,110 +27574,110 @@ rankings =
 },
 {
 "rank": 388,
+"id": "2023PARK57",
+"best": "38.74",
+"competition": 18946
+},
+{
+"rank": 389,
 "id": "2019WAIT02",
 "best": "38.75",
 "competition": 17441
 },
 {
-"rank": 389,
+"rank": 390,
 "id": "2023CLIN01",
 "best": "38.83",
 "age": 60,
 "competition": 18798
 },
 {
-"rank": 390,
+"rank": 391,
 "id": "2006NORS01",
 "best": "39.08",
 "competition": 396
 },
 {
-"rank": 391,
+"rank": 392,
 "id": "2026STEI20",
 "best": "39.16",
 "competition": 18543
 },
 {
-"rank": 392,
+"rank": 393,
 "id": "2004LUIS03",
 "best": "39.63",
 "age": 60,
 "competition": 8250
 },
 {
-"rank": 394,
+"rank": 395,
 "id": "2018BENN01",
 "best": "39.66",
 "age": 60,
 "competition": 14848
 },
 {
-"rank": 395,
+"rank": 396,
 "id": "2019JARM01",
 "best": "39.67",
 "competition": 10851
 },
 {
-"rank": 396,
+"rank": 397,
 "id": "2017MART70",
 "best": "39.75",
 "competition": 10010
 },
 {
-"rank": 397,
+"rank": 398,
 "id": "2013BRAN01",
 "best": "39.76",
 "competition": 1431
 },
 {
-"rank": 398,
+"rank": 399,
 "id": "2024YOUN27",
 "best": "40.00",
 "competition": 17652
 },
 {
-"rank": 399,
+"rank": 400,
 "id": "2022SONG01",
 "best": "40.16",
 "competition": 17165
 },
 {
-"rank": 400,
+"rank": 401,
 "id": "2016LEWI07",
 "best": "40.26",
 "competition": 4580
 },
 {
-"rank": 401,
+"rank": 402,
 "id": "2024POIS01",
 "best": "40.53",
 "age": 60,
 "competition": 18640
 },
 {
-"rank": 402,
+"rank": 403,
 "id": "2025FUJI12",
 "best": "40.54",
 "competition": 17847
 },
 {
-"rank": 403,
+"rank": 404,
 "id": "2023JIME09",
 "best": "40.56",
 "competition": 18325
 },
 {
-"rank": 404,
+"rank": 405,
 "id": "2012KREI01",
 "best": "40.60",
 "age": 60,
 "competition": 4905
-},
-{
-"rank": 406,
-"id": "2023PARK57",
-"best": "40.93",
-"competition": 18545
 },
 {
 "rank": 407,
@@ -28477,8 +28477,8 @@ rankings =
 {
 "rank": 590,
 "id": "2019BURG06",
-"best": "1:02.70",
-"competition": 16282
+"best": "1:02.65",
+"competition": 18946
 },
 {
 "rank": 592,
@@ -38487,184 +38487,184 @@ rankings =
 },
 {
 "rank": 79,
+"id": "2016HOUG03",
+"best": "4.67",
+"competition": 18936
+},
+{
+"rank": 79,
 "id": "2013MESA01",
 "best": "4.67",
 "competition": 9022
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2022GERA05",
 "best": "4.68",
 "competition": 12789
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2023LEEY01",
 "best": "4.71",
 "competition": 13016
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2018BAUE04",
 "best": "4.72",
 "competition": 17330
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2016FRIS02",
 "best": "4.72",
 "competition": 11576
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2011SALA06",
 "best": "4.81",
 "competition": 5218
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2019AGUE01",
 "best": "4.84",
 "competition": 9852
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2021THOM04",
 "best": "4.84",
 "competition": 9161
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2018GUTI13",
 "best": "4.85",
 "competition": 8025
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2015TAYL04",
 "best": "4.85",
 "competition": 13014
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2022GRAY04",
 "best": "4.86",
 "competition": 15182
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2016BREW04",
 "best": "4.88",
 "competition": 16275
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2022BORG04",
 "best": "4.89",
 "competition": 11309
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2022KUCA01",
 "best": "4.90",
 "age": 60,
 "competition": 18312
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2004LUIS03",
 "best": "4.92",
 "competition": 5244
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2024PERA02",
 "best": "4.94",
 "competition": 18456
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2015BOSW01",
 "best": "4.99",
 "competition": 7835
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2023JIME09",
 "best": "5.01",
 "competition": 15296
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2023FLIN02",
 "best": "5.01",
 "competition": 17017
 },
 {
-"rank": 99,
+"rank": 100,
 "id": "2024PINT18",
 "best": "5.02",
 "competition": 18887
 },
 {
-"rank": 100,
+"rank": 101,
 "id": "2012PETR01",
 "best": "5.03",
 "competition": 18790
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2017HESS02",
 "best": "5.04",
 "competition": 12288
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2017DAOU01",
 "best": "5.05",
 "competition": 8646
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2023DUBI01",
 "best": "5.15",
 "competition": 12302
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2024SLIW01",
 "best": "5.17",
 "competition": 18079
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2014RIEM01",
 "best": "5.17",
 "competition": 17190
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2007YULH01",
 "best": "5.21",
 "competition": 9132
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2013COPP01",
 "best": "5.22",
 "competition": 15833
 },
 {
-"rank": 109,
+"rank": 110,
 "id": "2023DARM01",
 "best": "5.24",
 "competition": 14301
-},
-{
-"rank": 110,
-"id": "2016HOUG03",
-"best": "5.25",
-"competition": 18886
 },
 {
 "rank": 111,
@@ -44659,595 +44659,595 @@ rankings =
 "competition": 13033
 },
 {
-"rank": 569,
+"rank": 567,
+"id": "2024SCHW04",
+"best": "10.02",
+"competition": 18936
+},
+{
+"rank": 570,
 "id": "2018BENN01",
 "best": "10.03",
 "age": 50,
 "competition": 6747
 },
 {
-"rank": 569,
+"rank": 570,
 "id": "2013JOKI02",
 "best": "10.03",
 "competition": 2755
 },
 {
-"rank": 569,
+"rank": 570,
 "id": "2022ALAZ01",
 "best": "10.03",
 "competition": 17673
 },
 {
-"rank": 572,
+"rank": 573,
 "id": "2018BATE02",
 "best": "10.05",
 "competition": 6467
 },
 {
-"rank": 575,
+"rank": 576,
 "id": "2017SZAN01",
 "best": "10.08",
 "competition": 4512
 },
 {
-"rank": 576,
+"rank": 577,
 "id": "2005KOCZ01",
 "best": "10.09",
 "competition": 2986
 },
 {
-"rank": 579,
+"rank": 580,
 "id": "2025DECO02",
 "best": "10.10",
 "competition": 16688
 },
 {
-"rank": 580,
+"rank": 581,
 "id": "2010ROUL01",
 "best": "10.11",
 "age": 50,
 "competition": 17278
 },
 {
-"rank": 581,
+"rank": 582,
 "id": "2009BEER01",
 "best": "10.16",
 "competition": 17409
 },
 {
-"rank": 581,
+"rank": 582,
 "id": "2019GOOR01",
 "best": "10.16",
 "competition": 7176
 },
 {
-"rank": 583,
+"rank": 584,
 "id": "2023SALV03",
 "best": "10.18",
 "age": 50,
 "competition": 14533
 },
 {
-"rank": 583,
+"rank": 584,
 "id": "2025ELMK01",
 "best": "10.18",
 "competition": 15649
 },
 {
-"rank": 583,
+"rank": 584,
 "id": "2022RICH09",
 "best": "10.18",
 "age": 50,
 "competition": 10042
 },
 {
-"rank": 586,
+"rank": 587,
 "id": "2006NORS01",
 "best": "10.20",
 "age": 50,
 "competition": 260
 },
 {
-"rank": 587,
+"rank": 588,
 "id": "2024EMMO01",
 "best": "10.21",
 "competition": 13947
 },
 {
-"rank": 587,
+"rank": 588,
 "id": "2024RIGG03",
 "best": "10.21",
 "competition": 16608
 },
 {
-"rank": 589,
+"rank": 590,
 "id": "2011HUBB02",
 "best": "10.22",
 "competition": 1870
 },
 {
-"rank": 591,
+"rank": 592,
 "id": "2023OEHR01",
 "best": "10.24",
 "age": 50,
 "competition": 17208
 },
 {
-"rank": 592,
+"rank": 593,
 "id": "2025BLAN03",
 "best": "10.25",
 "competition": 18389
 },
 {
-"rank": 593,
+"rank": 594,
 "id": "2022HAAN01",
 "best": "10.29",
 "age": 60,
 "competition": 17199
 },
 {
-"rank": 593,
+"rank": 594,
 "id": "2023LEEJ22",
 "best": "10.29",
 "age": 50,
 "competition": 16537
 },
 {
-"rank": 596,
+"rank": 597,
 "id": "2014KUDO02",
 "best": "10.30",
 "competition": 2611
 },
 {
-"rank": 597,
+"rank": 598,
 "id": "2017ENGE03",
 "best": "10.31",
 "age": 50,
 "competition": 14126
 },
 {
-"rank": 600,
+"rank": 601,
 "id": "2015LOPE29",
 "best": "10.36",
 "competition": 6155
 },
 {
-"rank": 601,
+"rank": 602,
 "id": "2022SILV07",
 "best": "10.37",
 "competition": 9274
 },
 {
-"rank": 602,
+"rank": 603,
 "id": "2026AYER01",
 "best": "10.38",
 "competition": 17060
 },
 {
-"rank": 603,
+"rank": 604,
 "id": "2016ARCH01",
 "best": "10.39",
 "competition": 4610
 },
 {
-"rank": 603,
+"rank": 604,
 "id": "2018FOST04",
 "best": "10.39",
 "age": 50,
 "competition": 10872
 },
 {
-"rank": 605,
+"rank": 606,
 "id": "2024LITM01",
 "best": "10.40",
 "competition": 13293
 },
 {
-"rank": 605,
+"rank": 606,
 "id": "2011VOLK01",
 "best": "10.40",
 "competition": 1205
 },
 {
-"rank": 607,
+"rank": 608,
 "id": "2020DOER01",
 "best": "10.41",
 "competition": 8385
 },
 {
-"rank": 609,
+"rank": 610,
 "id": "2023VETH01",
 "best": "10.44",
 "competition": 18068
 },
 {
-"rank": 609,
+"rank": 610,
 "id": "2022EYLE01",
 "best": "10.44",
 "competition": 18845
 },
 {
-"rank": 611,
+"rank": 612,
 "id": "2023LIUJ12",
 "best": "10.45",
 "competition": 13289
 },
 {
-"rank": 615,
+"rank": 616,
 "id": "2024FERN23",
 "best": "10.49",
 "competition": 16225
 },
 {
-"rank": 617,
+"rank": 618,
 "id": "2026RIDD01",
 "best": "10.50",
 "competition": 18807
 },
 {
-"rank": 618,
+"rank": 619,
 "id": "2007DOUT01",
 "best": "10.51",
 "age": 50,
 "competition": 6025
 },
 {
-"rank": 619,
+"rank": 620,
 "id": "2023PUGH01",
 "best": "10.52",
 "age": 50,
 "competition": 16384
 },
 {
-"rank": 620,
+"rank": 621,
 "id": "2024COBO02",
 "best": "10.53",
 "competition": 14543
 },
 {
-"rank": 622,
+"rank": 623,
 "id": "2014ZELT01",
 "best": "10.55",
 "competition": 4227
 },
 {
-"rank": 623,
+"rank": 624,
 "id": "2009KUBI01",
 "best": "10.56",
 "competition": 3061
 },
 {
-"rank": 625,
+"rank": 626,
 "id": "2024JOSH04",
 "best": "10.58",
 "competition": 12759
 },
 {
-"rank": 625,
+"rank": 626,
 "id": "2024KLED02",
 "best": "10.58",
 "competition": 14584
 },
 {
-"rank": 627,
+"rank": 628,
 "id": "2010SOHT01",
 "best": "10.59",
 "competition": 6093
 },
 {
-"rank": 628,
+"rank": 629,
 "id": "2023MOSE02",
 "best": "10.60",
 "competition": 15182
 },
 {
-"rank": 629,
+"rank": 630,
 "id": "2013HUBH01",
 "best": "10.62",
 "competition": 2129
 },
 {
-"rank": 630,
+"rank": 631,
 "id": "2008CARA01",
 "best": "10.63",
 "competition": 6439
 },
 {
-"rank": 630,
+"rank": 631,
 "id": "2017MART70",
 "best": "10.63",
 "competition": 5711
 },
 {
-"rank": 630,
+"rank": 631,
 "id": "2004LUIS03",
 "best": "10.63",
 "age": 50,
 "competition": 4344
 },
 {
-"rank": 634,
+"rank": 635,
 "id": "2023PRUV01",
 "best": "10.66",
 "age": 50,
 "competition": 17852
 },
 {
-"rank": 636,
+"rank": 637,
 "id": "2021BLYK02",
 "best": "10.69",
 "competition": 13668
 },
 {
-"rank": 637,
+"rank": 638,
 "id": "2018PRAT13",
 "best": "10.70",
 "competition": 6558
 },
 {
-"rank": 637,
+"rank": 638,
 "id": "2023SZCZ07",
 "best": "10.70",
 "competition": 17802
 },
 {
-"rank": 637,
+"rank": 638,
 "id": "2020BRAN04",
 "best": "10.70",
 "age": 50,
 "competition": 17090
 },
 {
-"rank": 637,
+"rank": 638,
 "id": "2018SALM01",
 "best": "10.70",
 "competition": 6780
 },
 {
-"rank": 642,
+"rank": 643,
 "id": "2025CROU01",
 "best": "10.72",
 "competition": 17405
 },
 {
-"rank": 643,
+"rank": 644,
 "id": "2021COKI01",
 "best": "10.73",
 "competition": 11187
 },
 {
-"rank": 643,
+"rank": 644,
 "id": "2017THOR05",
 "best": "10.73",
 "competition": 6507
 },
 {
-"rank": 647,
+"rank": 648,
 "id": "2015ADAM03",
 "best": "10.75",
 "competition": 4382
 },
 {
-"rank": 648,
+"rank": 649,
 "id": "2022TELF02",
 "best": "10.76",
 "age": 50,
 "competition": 17650
 },
 {
-"rank": 650,
+"rank": 651,
 "id": "2021THOM04",
 "best": "10.89",
 "age": 50,
 "competition": 9002
 },
 {
-"rank": 651,
+"rank": 652,
 "id": "2012ADRI01",
 "best": "10.92",
 "competition": 1302
 },
 {
-"rank": 651,
+"rank": 652,
 "id": "2023HAMM14",
 "best": "10.92",
 "competition": 16542
 },
 {
-"rank": 654,
+"rank": 655,
 "id": "2016GILJ03",
 "best": "10.94",
 "competition": 5771
 },
 {
-"rank": 654,
+"rank": 655,
 "id": "2005VANH02",
 "best": "10.94",
 "age": 50,
 "competition": 2417
 },
 {
-"rank": 656,
+"rank": 657,
 "id": "2022WITT01",
 "best": "10.95",
 "age": 50,
 "competition": 16444
 },
 {
-"rank": 656,
+"rank": 657,
 "id": "2023FERG06",
 "best": "10.95",
 "competition": 11687
 },
 {
-"rank": 656,
+"rank": 657,
 "id": "2007HOLM02",
 "best": "10.95",
 "competition": 970
 },
 {
-"rank": 659,
+"rank": 660,
 "id": "2023SALA33",
 "best": "10.96",
 "age": 50,
 "competition": 17115
 },
 {
-"rank": 660,
+"rank": 661,
 "id": "2014MELZ01",
 "best": "10.97",
 "competition": 2617
 },
 {
-"rank": 661,
+"rank": 662,
 "id": "2023BART17",
 "best": "10.99",
 "competition": 15116
 },
 {
-"rank": 662,
+"rank": 663,
 "id": "2012DESM01",
 "best": "11.15",
 "competition": 3049
 },
 {
-"rank": 664,
+"rank": 665,
 "id": "2024GOGL02",
 "best": "11.18",
 "competition": 18522
 },
 {
-"rank": 664,
+"rank": 665,
 "id": "2026HASA02",
 "best": "11.18",
 "competition": 18085
 },
 {
-"rank": 664,
+"rank": 665,
 "id": "2021TELF01",
 "best": "11.18",
 "age": 50,
 "competition": 10017
 },
 {
-"rank": 667,
+"rank": 668,
 "id": "2023BERG22",
 "best": "11.19",
 "competition": 15928
 },
 {
-"rank": 667,
+"rank": 668,
 "id": "2024NOVE01",
 "best": "11.19",
 "competition": 12027
 },
 {
-"rank": 669,
+"rank": 670,
 "id": "2014SANT22",
 "best": "11.20",
 "competition": 4173
 },
 {
-"rank": 670,
+"rank": 671,
 "id": "2023CHAU13",
 "best": "11.25",
 "age": 50,
 "competition": 12411
 },
 {
-"rank": 670,
+"rank": 671,
 "id": "2016YEUN02",
 "best": "11.25",
 "competition": 3039
 },
 {
-"rank": 672,
+"rank": 673,
 "id": "2025MARO03",
 "best": "11.26",
 "competition": 15185
 },
 {
-"rank": 674,
+"rank": 675,
 "id": "2010KASA01",
 "best": "11.31",
 "age": 50,
 "competition": 15249
 },
 {
-"rank": 675,
+"rank": 676,
 "id": "2024SOMM01",
 "best": "11.32",
 "competition": 15364
 },
 {
-"rank": 676,
+"rank": 677,
 "id": "2024BORG07",
 "best": "11.33",
 "competition": 15525
 },
 {
-"rank": 677,
+"rank": 678,
 "id": "2016POPO02",
 "best": "11.34",
 "competition": 3231
 },
 {
-"rank": 680,
+"rank": 681,
 "id": "2023MCCO18",
 "best": "11.40",
 "age": 50,
 "competition": 16866
 },
 {
-"rank": 680,
+"rank": 681,
 "id": "2023GARS02",
 "best": "11.40",
 "competition": 14230
 },
 {
-"rank": 682,
+"rank": 683,
 "id": "2018KORO08",
 "best": "11.41",
 "competition": 6490
 },
 {
-"rank": 683,
+"rank": 684,
 "id": "2023CLIN01",
 "best": "11.44",
 "age": 60,
 "competition": 16460
 },
 {
-"rank": 684,
+"rank": 685,
 "id": "2021JACK01",
 "best": "11.45",
 "competition": 10449
 },
 {
-"rank": 685,
+"rank": 686,
 "id": "2024TOPO05",
 "best": "11.47",
 "age": 70,
 "competition": 18365
 },
 {
-"rank": 685,
+"rank": 686,
 "id": "2022LUTJ05",
 "best": "11.47",
 "competition": 12860
 },
 {
-"rank": 688,
+"rank": 689,
 "id": "2026SUND05",
 "best": "11.49",
 "age": 50,
 "competition": 18713
-},
-{
-"rank": 689,
-"id": "2024SCHW04",
-"best": "11.51",
-"competition": 17330
 },
 {
 "rank": 690,
@@ -45641,634 +45641,634 @@ rankings =
 "competition": 16045
 },
 {
-"rank": 769,
+"rank": 768,
+"id": "2026MICH04",
+"best": "12.76",
+"competition": 18936
+},
+{
+"rank": 770,
 "id": "2023PETE30",
 "best": "12.77",
 "competition": 10869
 },
 {
-"rank": 771,
+"rank": 772,
 "id": "2010SPIE01",
 "best": "12.78",
 "competition": 1185
 },
 {
-"rank": 772,
+"rank": 773,
 "id": "2019CHIE01",
 "best": "12.80",
 "competition": 6548
 },
 {
-"rank": 773,
+"rank": 774,
 "id": "2023GOUP02",
 "best": "12.82",
 "competition": 15525
 },
 {
-"rank": 775,
+"rank": 776,
 "id": "2017FARN02",
 "best": "12.87",
 "competition": 5956
 },
 {
-"rank": 776,
+"rank": 777,
 "id": "2006MATH01",
 "best": "12.89",
 "competition": 692
 },
 {
-"rank": 777,
+"rank": 778,
 "id": "2022FIAM02",
 "best": "12.93",
 "competition": 10627
 },
 {
-"rank": 777,
+"rank": 778,
 "id": "2014KIPR02",
 "best": "12.93",
 "competition": 3133
 },
 {
-"rank": 781,
+"rank": 782,
 "id": "2022STON02",
 "best": "12.96",
 "age": 70,
 "competition": 7640
 },
 {
-"rank": 781,
+"rank": 782,
 "id": "2009HAMO02",
 "best": "12.96",
 "competition": 1156
 },
 {
-"rank": 784,
+"rank": 785,
 "id": "2015BEUK01",
 "best": "12.98",
 "age": 50,
 "competition": 17793
 },
 {
-"rank": 786,
+"rank": 787,
 "id": "2015HAGE04",
 "best": "13.00",
 "age": 50,
 "competition": 3001
 },
 {
-"rank": 787,
+"rank": 788,
 "id": "2019BOXD03",
 "best": "13.01",
 "competition": 6492
 },
 {
-"rank": 788,
+"rank": 789,
 "id": "2026PARK08",
 "best": "13.02",
 "competition": 16856
 },
 {
-"rank": 791,
+"rank": 792,
 "id": "2023RITT04",
 "best": "13.09",
 "age": 50,
 "competition": 13266
 },
 {
-"rank": 792,
+"rank": 793,
 "id": "2004FRED02",
 "best": "13.10",
 "competition": 970
 },
 {
-"rank": 792,
+"rank": 793,
 "id": "2026HAUG01",
 "best": "13.10",
 "competition": 18574
 },
 {
-"rank": 792,
+"rank": 793,
 "id": "2024SAAR02",
 "best": "13.10",
 "competition": 17208
 },
 {
-"rank": 795,
+"rank": 796,
 "id": "2022TERR02",
 "best": "13.13",
 "age": 50,
 "competition": 13013
 },
 {
-"rank": 796,
+"rank": 797,
 "id": "2024HODG07",
 "best": "13.14",
 "competition": 16487
 },
 {
-"rank": 798,
+"rank": 799,
 "id": "2022WEBE08",
 "best": "13.16",
 "competition": 10451
 },
 {
-"rank": 800,
+"rank": 801,
 "id": "2016VAZQ12",
 "best": "13.17",
 "competition": 4670
 },
 {
-"rank": 801,
+"rank": 802,
 "id": "2022BART13",
 "best": "13.18",
 "age": 50,
 "competition": 16691
 },
 {
-"rank": 801,
+"rank": 802,
 "id": "2022VEND01",
 "best": "13.18",
 "competition": 8137
 },
 {
-"rank": 803,
+"rank": 804,
 "id": "2017PEHJ01",
 "best": "13.21",
 "competition": 6408
 },
 {
-"rank": 803,
+"rank": 804,
 "id": "2008BERG04",
 "best": "13.21",
 "age": 70,
 "competition": 15554
 },
 {
-"rank": 805,
+"rank": 806,
 "id": "2019KANA02",
 "best": "13.22",
 "age": 50,
 "competition": 8026
 },
 {
-"rank": 807,
+"rank": 808,
 "id": "2025FOUL02",
 "best": "13.23",
 "competition": 17167
 },
 {
-"rank": 809,
+"rank": 810,
 "id": "2026SJOS01",
 "best": "13.28",
 "competition": 18681
 },
 {
-"rank": 810,
+"rank": 811,
 "id": "2022JRGL01",
 "best": "13.29",
 "competition": 12789
 },
 {
-"rank": 811,
+"rank": 812,
 "id": "2022WAGN02",
 "best": "13.30",
 "competition": 8509
 },
 {
-"rank": 813,
+"rank": 814,
 "id": "2019CALI06",
 "best": "13.31",
 "age": 50,
 "competition": 9700
 },
 {
-"rank": 815,
+"rank": 816,
 "id": "2016KLEI01",
 "best": "13.41",
 "age": 60,
 "competition": 3291
 },
 {
-"rank": 815,
+"rank": 816,
 "id": "2009DANA01",
 "best": "13.41",
 "competition": 6316
 },
 {
-"rank": 815,
+"rank": 816,
 "id": "2024ANDR35",
 "best": "13.41",
 "age": 50,
 "competition": 14072
 },
 {
-"rank": 819,
+"rank": 820,
 "id": "2023KUIJ01",
 "best": "13.50",
 "age": 60,
 "competition": 14060
 },
 {
-"rank": 819,
+"rank": 820,
 "id": "2025BARR35",
 "best": "13.50",
 "competition": 15660
 },
 {
-"rank": 822,
+"rank": 823,
 "id": "2025GABE01",
 "best": "13.55",
 "age": 50,
 "competition": 14842
 },
 {
-"rank": 825,
+"rank": 826,
 "id": "2020BURC01",
 "best": "13.61",
 "age": 50,
 "competition": 10518
 },
 {
-"rank": 827,
+"rank": 828,
 "id": "2017BROW09",
 "best": "13.71",
 "age": 50,
 "competition": 5438
 },
 {
-"rank": 827,
+"rank": 828,
 "id": "2024ROSA27",
 "best": "13.71",
 "competition": 17610
 },
 {
-"rank": 830,
+"rank": 831,
 "id": "2019MARI22",
 "best": "13.72",
 "age": 50,
 "competition": 7353
 },
 {
-"rank": 830,
+"rank": 831,
 "id": "2023GIBB04",
 "best": "13.72",
 "competition": 16296
 },
 {
-"rank": 832,
+"rank": 833,
 "id": "2022HORN10",
 "best": "13.73",
 "competition": 18172
 },
 {
-"rank": 834,
+"rank": 835,
 "id": "2004FEDE01",
 "best": "13.78",
 "competition": 265
 },
 {
-"rank": 835,
+"rank": 836,
 "id": "2025FILI01",
 "best": "13.79",
 "age": 50,
 "competition": 17852
 },
 {
-"rank": 837,
+"rank": 838,
 "id": "2016GOSL01",
 "best": "13.82",
 "competition": 4493
 },
 {
-"rank": 841,
+"rank": 842,
 "id": "2023RANN01",
 "best": "13.91",
 "age": 50,
 "competition": 15931
 },
 {
-"rank": 842,
+"rank": 843,
 "id": "2026GROH01",
 "best": "13.96",
 "age": 50,
 "competition": 17153
 },
 {
-"rank": 842,
+"rank": 843,
 "id": "2024KAJO02",
 "best": "13.96",
 "competition": 12879
 },
 {
-"rank": 844,
+"rank": 845,
 "id": "2018NIED02",
 "best": "13.98",
 "competition": 5020
 },
 {
-"rank": 845,
+"rank": 846,
 "id": "2024FOST07",
 "best": "14.00",
 "age": 50,
 "competition": 13625
 },
 {
-"rank": 846,
+"rank": 847,
 "id": "2022MEZL01",
 "best": "14.01",
 "age": 50,
 "competition": 15445
 },
 {
-"rank": 846,
+"rank": 847,
 "id": "2023JOHN07",
 "best": "14.01",
 "age": 50,
 "competition": 12563
 },
 {
-"rank": 846,
+"rank": 847,
 "id": "2019RAND02",
 "best": "14.01",
 "age": 50,
 "competition": 11682
 },
 {
-"rank": 851,
+"rank": 852,
 "id": "2015ARRE05",
 "best": "14.09",
 "competition": 4637
 },
 {
-"rank": 852,
+"rank": 853,
 "id": "2016BALA16",
 "best": "14.10",
 "age": 50,
 "competition": 18222
 },
 {
-"rank": 854,
+"rank": 855,
 "id": "2018SEMO01",
 "best": "14.11",
 "competition": 5172
 },
 {
-"rank": 856,
+"rank": 857,
 "id": "2022INGL01",
 "best": "14.14",
 "competition": 16927
 },
 {
-"rank": 859,
+"rank": 860,
 "id": "2009AOKI01",
 "best": "14.19",
 "age": 70,
 "competition": 560
 },
 {
-"rank": 862,
+"rank": 863,
 "id": "2016PIVO01",
 "best": "14.24",
 "competition": 13040
 },
 {
-"rank": 863,
+"rank": 864,
 "id": "2019TURE01",
 "best": "14.26",
 "age": 50,
 "competition": 9855
 },
 {
-"rank": 863,
+"rank": 864,
 "id": "2025SHAL05",
 "best": "14.26",
 "age": 50,
 "competition": 16019
 },
 {
-"rank": 865,
+"rank": 866,
 "id": "2015PRAT08",
 "best": "14.27",
 "competition": 2551
 },
 {
-"rank": 866,
+"rank": 867,
 "id": "2023POLL07",
 "best": "14.28",
 "competition": 13052
 },
 {
-"rank": 867,
+"rank": 868,
 "id": "2024LUIG02",
 "best": "14.29",
 "age": 50,
 "competition": 13210
 },
 {
-"rank": 868,
+"rank": 869,
 "id": "2025MCDO10",
 "best": "14.31",
 "competition": 15229
 },
 {
-"rank": 869,
+"rank": 870,
 "id": "2024HYUN01",
 "best": "14.34",
 "competition": 10982
 },
 {
-"rank": 870,
+"rank": 871,
 "id": "2014ARRE03",
 "best": "14.39",
 "competition": 2791
 },
 {
-"rank": 873,
+"rank": 874,
 "id": "2024POTT03",
 "best": "14.43",
 "age": 50,
 "competition": 12541
 },
 {
-"rank": 875,
+"rank": 876,
 "id": "2015RETT02",
 "best": "14.55",
 "competition": 4990
 },
 {
-"rank": 876,
+"rank": 877,
 "id": "2009OKED01",
 "best": "14.56",
 "age": 50,
 "competition": 799
 },
 {
-"rank": 878,
+"rank": 879,
 "id": "2025LOZI02",
 "best": "14.59",
 "competition": 14614
 },
 {
-"rank": 879,
+"rank": 880,
 "id": "2025WILL43",
 "best": "14.62",
 "age": 60,
 "competition": 18225
 },
 {
-"rank": 881,
+"rank": 882,
 "id": "2015MELN01",
 "best": "14.66",
 "competition": 3370
 },
 {
-"rank": 882,
+"rank": 883,
 "id": "2023MCLE12",
 "best": "14.69",
 "competition": 16833
 },
 {
-"rank": 884,
+"rank": 885,
 "id": "2025ESPI06",
 "best": "14.73",
 "age": 50,
 "competition": 17956
 },
 {
-"rank": 885,
+"rank": 886,
 "id": "2015GREI02",
 "best": "14.75",
 "age": 50,
 "competition": 12612
 },
 {
-"rank": 886,
+"rank": 887,
 "id": "2024MORE42",
 "best": "14.79",
 "competition": 15186
 },
 {
-"rank": 887,
+"rank": 888,
 "id": "2024KIMM04",
 "best": "14.80",
 "age": 50,
 "competition": 18807
 },
 {
-"rank": 888,
+"rank": 889,
 "id": "2022MAYF04",
 "best": "14.82",
 "age": 60,
 "competition": 12613
 },
 {
-"rank": 888,
+"rank": 889,
 "id": "2025WEIP01",
 "best": "14.82",
 "competition": 18394
 },
 {
-"rank": 890,
+"rank": 891,
 "id": "2023WILH02",
 "best": "14.86",
 "competition": 9447
 },
 {
-"rank": 891,
+"rank": 892,
 "id": "2023WHIT43",
 "best": "14.91",
 "competition": 13697
 },
 {
-"rank": 893,
+"rank": 894,
 "id": "2025LYNC03",
 "best": "14.95",
 "age": 60,
 "competition": 18457
 },
 {
-"rank": 896,
+"rank": 897,
 "id": "2017GUER16",
 "best": "14.98",
 "competition": 6576
 },
 {
-"rank": 896,
+"rank": 897,
 "id": "2017MENE02",
 "best": "14.98",
 "age": 50,
 "competition": 14391
 },
 {
-"rank": 899,
+"rank": 900,
 "id": "2024FURR01",
 "best": "15.01",
 "age": 50,
 "competition": 18844
 },
 {
-"rank": 900,
+"rank": 901,
 "id": "2004SALV01",
 "best": "15.02",
 "age": 70,
 "competition": 6359
 },
 {
-"rank": 900,
+"rank": 901,
 "id": "2017SHEI04",
 "best": "15.02",
 "age": 50,
 "competition": 6241
 },
 {
-"rank": 903,
+"rank": 904,
 "id": "2018SOEL02",
 "best": "15.04",
 "competition": 6359
 },
 {
-"rank": 905,
+"rank": 906,
 "id": "2024THOM26",
 "best": "15.11",
 "competition": 18137
 },
 {
-"rank": 906,
+"rank": 907,
 "id": "2018PERE37",
 "best": "15.15",
 "age": 50,
 "competition": 15491
 },
 {
-"rank": 907,
+"rank": 908,
 "id": "2017SAWA01",
 "best": "15.17",
 "competition": 4473
 },
 {
-"rank": 908,
+"rank": 909,
 "id": "2024ORTE11",
 "best": "15.21",
 "competition": 18550
 },
 {
-"rank": 908,
+"rank": 909,
 "id": "2019NAKA01",
 "best": "15.21",
 "competition": 6277
 },
 {
-"rank": 911,
+"rank": 912,
 "id": "2023MORA38",
 "best": "15.22",
 "age": 50,
 "competition": 13706
-},
-{
-"rank": 912,
-"id": "2026MICH04",
-"best": "15.23",
-"competition": 18716
 },
 {
 "rank": 913,
@@ -55952,430 +55952,436 @@ rankings =
 },
 {
 "rank": 742,
+"id": "2024SCHW04",
+"best": "2:56.18",
+"competition": 18936
+},
+{
+"rank": 743,
 "id": "2005ORST01",
 "best": "2:56.46",
 "competition": 351
 },
 {
-"rank": 743,
+"rank": 744,
 "id": "2009JOHN07",
 "best": "2:57.41",
 "age": 50,
 "competition": 599
 },
 {
-"rank": 744,
+"rank": 745,
 "id": "2023BART17",
 "best": "2:57.66",
 "competition": 18360
 },
 {
-"rank": 745,
+"rank": 746,
 "id": "2026MCCA07",
 "best": "2:58.64",
 "competition": 18584
 },
 {
-"rank": 746,
+"rank": 747,
 "id": "2022MOUR03",
 "best": "2:59.09",
 "competition": 10066
 },
 {
-"rank": 747,
+"rank": 748,
 "id": "2005AKUZ01",
 "best": "2:59.59",
 "competition": 109
 },
 {
-"rank": 748,
+"rank": 749,
 "id": "2024GROP01",
 "best": "3:00.23",
 "age": 50,
 "competition": 15307
 },
 {
-"rank": 749,
+"rank": 750,
 "id": "2008GARC11",
 "best": "3:00.50",
 "competition": 454
 },
 {
-"rank": 751,
+"rank": 752,
 "id": "2022WIEN01",
 "best": "3:02.43",
 "competition": 7802
 },
 {
-"rank": 752,
+"rank": 753,
 "id": "2010FEUE02",
 "best": "3:02.46",
 "competition": 1088
 },
 {
-"rank": 754,
+"rank": 755,
 "id": "2024SPAR05",
 "best": "3:02.99",
 "competition": 18144
 },
 {
-"rank": 755,
+"rank": 756,
 "id": "2023REIN12",
 "best": "3:04.44",
 "age": 60,
 "competition": 18872
 },
 {
-"rank": 757,
+"rank": 758,
 "id": "2014RIBA01",
 "best": "3:06.59",
 "competition": 1662
 },
 {
-"rank": 758,
+"rank": 759,
 "id": "2024HODG07",
 "best": "3:07.14",
 "competition": 18154
 },
 {
-"rank": 759,
+"rank": 760,
 "id": "2016BLAN13",
 "best": "3:07.90",
 "competition": 3939
 },
 {
-"rank": 760,
+"rank": 761,
 "id": "2007BEIJ01",
 "best": "3:09.08",
 "competition": 195
 },
 {
-"rank": 761,
+"rank": 762,
 "id": "2024QUEM01",
 "best": "3:10.26",
 "competition": 14703
 },
 {
-"rank": 762,
+"rank": 763,
 "id": "2024PARK69",
 "best": "3:10.60",
 "competition": 17266
 },
 {
-"rank": 763,
+"rank": 764,
 "id": "2016BROS02",
 "best": "3:11.34",
 "age": 60,
 "competition": 5774
 },
 {
-"rank": 764,
+"rank": 765,
 "id": "2017GALA01",
 "best": "3:11.61",
 "competition": 10320
 },
 {
-"rank": 765,
+"rank": 766,
 "id": "2022BAKK02",
 "best": "3:14.55",
 "competition": 9551
 },
 {
-"rank": 766,
+"rank": 767,
 "id": "2015PRAT08",
 "best": "3:14.96",
 "competition": 2751
 },
 {
-"rank": 767,
+"rank": 768,
 "id": "2015LIMA20",
 "best": "3:16.92",
 "age": 60,
 "competition": 11811
 },
 {
-"rank": 768,
+"rank": 769,
 "id": "2024HYUN01",
 "best": "3:17.23",
 "competition": 10781
 },
 {
-"rank": 769,
+"rank": 770,
 "id": "2017ENGE03",
 "best": "3:17.55",
 "age": 50,
 "competition": 13833
 },
 {
-"rank": 770,
+"rank": 771,
 "id": "2026FINK02",
 "best": "3:18.11",
 "age": 50,
 "competition": 18528
 },
 {
-"rank": 772,
+"rank": 773,
 "id": "2017HART11",
 "best": "3:18.75",
 "age": 60,
 "competition": 8457
 },
 {
-"rank": 773,
+"rank": 774,
 "id": "2022AASE01",
 "best": "3:21.81",
 "age": 50,
 "competition": 10886
 },
 {
-"rank": 775,
+"rank": 776,
 "id": "2025KEND04",
 "best": "3:24.22",
 "competition": 16720
 },
 {
-"rank": 777,
+"rank": 778,
 "id": "2025LEEJ30",
 "best": "3:26.71",
 "competition": 16720
 },
 {
-"rank": 778,
+"rank": 779,
 "id": "2009ARSI01",
 "best": "3:26.82",
 "age": 60,
 "competition": 3809
 },
 {
-"rank": 779,
+"rank": 780,
 "id": "2024CARE03",
 "best": "3:27.56",
 "age": 50,
 "competition": 14748
 },
 {
-"rank": 780,
+"rank": 781,
 "id": "2011CORM02",
 "best": "3:29.09",
 "age": 50,
 "competition": 4886
 },
 {
-"rank": 781,
+"rank": 782,
 "id": "2022SONM03",
 "best": "3:29.61",
 "competition": 11918
 },
 {
-"rank": 782,
+"rank": 783,
 "id": "2024ABIL02",
 "best": "3:30.70",
 "competition": 18227
 },
 {
-"rank": 784,
+"rank": 785,
 "id": "2024GRAC04",
 "best": "3:34.15",
 "age": 50,
 "competition": 18094
 },
 {
-"rank": 785,
+"rank": 786,
 "id": "2016GOSL01",
 "best": "3:36.77",
 "competition": 4952
 },
 {
-"rank": 786,
+"rank": 787,
 "id": "2022JRGL01",
 "best": "3:38.05",
 "competition": 17654
 },
 {
-"rank": 788,
+"rank": 789,
 "id": "2026DUMU01",
 "best": "3:44.39",
 "age": 60,
 "competition": 18722
 },
 {
-"rank": 788,
+"rank": 789,
 "id": "2025OURO01",
 "best": "3:44.39",
 "competition": 17711
 },
 {
-"rank": 790,
+"rank": 791,
 "id": "2014NIET01",
 "best": "3:45.58",
 "competition": 3675
 },
 {
-"rank": 791,
+"rank": 792,
 "id": "2024SUMM01",
 "best": "3:46.60",
 "competition": 18411
 },
 {
-"rank": 792,
+"rank": 793,
 "id": "2015STOP01",
 "best": "3:46.72",
 "age": 50,
 "competition": 10052
 },
 {
-"rank": 795,
+"rank": 796,
 "id": "2020DOER01",
 "best": "3:49.08",
 "competition": 8758
 },
 {
-"rank": 796,
+"rank": 797,
 "id": "2026KING15",
 "best": "3:49.33",
 "competition": 18621
 },
 {
-"rank": 797,
+"rank": 798,
 "id": "2017GUER16",
 "best": "3:50.54",
 "competition": 7760
 },
 {
-"rank": 798,
+"rank": 799,
 "id": "2017HAGN01",
 "best": "3:51.88",
 "competition": 6065
 },
 {
-"rank": 800,
+"rank": 801,
 "id": "2025SAIG07",
 "best": "3:53.89",
 "competition": 15272
 },
 {
-"rank": 803,
+"rank": 804,
 "id": "2009HAMO02",
 "best": "4:02.31",
 "competition": 2127
 },
 {
-"rank": 804,
+"rank": 805,
 "id": "2024MORE42",
 "best": "4:02.69",
 "competition": 14122
 },
 {
-"rank": 806,
+"rank": 807,
 "id": "2023GERM01",
 "best": "4:09.23",
 "competition": 8696
 },
 {
-"rank": 808,
+"rank": 809,
 "id": "2021THOM04",
 "best": "4:12.82",
 "age": 50,
 "competition": 8864
 },
 {
-"rank": 809,
+"rank": 810,
 "id": "2026DUFO01",
 "best": "4:13.36",
 "competition": 18335
 },
 {
-"rank": 810,
+"rank": 811,
 "id": "2008BRUN01",
 "best": "4:15.71",
 "competition": 197
 },
 {
-"rank": 812,
+"rank": 813,
 "id": "2025ERBE01",
 "best": "4:20.67",
 "competition": 17317
 },
 {
-"rank": 813,
+"rank": 814,
 "id": "2024KAJO02",
 "best": "4:21.26",
 "competition": 13332
 },
 {
-"rank": 814,
+"rank": 815,
 "id": "2017NABI02",
 "best": "4:25.86",
 "age": 60,
 "competition": 18695
 },
 {
-"rank": 815,
+"rank": 816,
 "id": "2014WICK01",
 "best": "4:27.05",
 "competition": 1607
 },
 {
-"rank": 816,
+"rank": 817,
 "id": "2023MILL57",
 "best": "4:29.88",
 "age": 80,
 "competition": 18411
 },
 {
-"rank": 817,
+"rank": 818,
 "id": "2015HEIK01",
 "best": "4:30.75",
 "competition": 2595
 },
 {
-"rank": 818,
+"rank": 819,
 "id": "2024POPE03",
 "best": "4:33.14",
 "age": 50,
 "competition": 18772
 },
 {
-"rank": 819,
+"rank": 820,
 "id": "2025SAIZ01",
 "best": "4:34.72",
 "competition": 17013
 },
 {
-"rank": 821,
+"rank": 822,
 "id": "2022STON02",
 "best": "4:39.01",
 "age": 70,
 "competition": 7640
 },
 {
-"rank": 823,
+"rank": 824,
 "id": "2024HYMA01",
 "best": "4:44.99",
 "age": 50,
 "competition": 16682
 },
 {
-"rank": 825,
+"rank": 826,
 "id": "2019KOLY01",
 "best": "4:50.60",
 "competition": 18923
 },
 {
-"rank": 827,
+"rank": 828,
 "id": "2016ODEG01",
 "best": "4:58.97",
 "age": 50,
 "competition": 6283
 },
 {
-"rank": 829,
+"rank": 830,
 "id": "2025ZEMM02",
 "best": "5:13.68",
 "competition": 18881
 },
 {
-"rank": 838,
+"rank": 839,
 "id": "2017HOZS01",
 "best": "6:47.03",
 "age": 50,
@@ -56458,1468 +56464,1474 @@ rankings =
 },
 {
 "rank": 2,
+"id": "2016HOUG03",
+"best": "43.55",
+"competition": 18936
+},
+{
+"rank": 3,
 "id": "2010HEIL02",
 "best": "47.57",
 "competition": 14422
 },
 {
-"rank": 3,
+"rank": 4,
 "id": "2011WRIG01",
 "best": "47.90",
 "competition": 9655
 },
 {
-"rank": 4,
+"rank": 5,
 "id": "2023FLIN02",
 "best": "49.45",
 "competition": 18154
 },
 {
-"rank": 5,
+"rank": 6,
 "id": "2015RIVE05",
 "best": "51.29",
 "competition": 5576
 },
 {
-"rank": 6,
+"rank": 7,
 "id": "2018BAUE04",
 "best": "52.16",
 "competition": 13623
 },
 {
-"rank": 7,
+"rank": 8,
 "id": "2009TIRA01",
 "best": "52.86",
 "competition": 8250
 },
 {
-"rank": 8,
+"rank": 9,
 "id": "2022HAUS03",
 "best": "53.71",
 "competition": 17536
 },
 {
-"rank": 9,
+"rank": 10,
 "id": "2005KOSE01",
 "best": "53.77",
 "competition": 14987
 },
 {
-"rank": 10,
+"rank": 11,
 "id": "2012PLAC01",
 "best": "54.27",
 "competition": 15783
 },
 {
-"rank": 11,
+"rank": 12,
 "id": "2018TAHO01",
 "best": "54.50",
 "competition": 16163
 },
 {
-"rank": 12,
+"rank": 13,
 "id": "2020JOHN02",
 "best": "54.74",
 "competition": 17377
 },
 {
-"rank": 13,
+"rank": 14,
 "id": "2018YOOS01",
 "best": "54.85",
 "competition": 16322
 },
 {
-"rank": 14,
+"rank": 15,
 "id": "2017ASMU01",
 "best": "54.93",
 "competition": 17160
 },
 {
-"rank": 15,
+"rank": 16,
 "id": "2017BONI01",
 "best": "55.57",
 "competition": 17444
 },
 {
-"rank": 16,
+"rank": 17,
 "id": "2022FURS03",
 "best": "55.91",
 "competition": 18284
 },
 {
-"rank": 17,
+"rank": 18,
 "id": "2010COAT01",
 "best": "55.92",
 "competition": 18114
 },
 {
-"rank": 18,
+"rank": 19,
 "id": "2022CHAP01",
 "best": "56.80",
 "competition": 14253
 },
 {
-"rank": 19,
+"rank": 20,
 "id": "2017TABA02",
 "best": "57.19",
 "competition": 16740
 },
 {
-"rank": 19,
+"rank": 20,
 "id": "2012HINO01",
 "best": "57.19",
 "competition": 16521
 },
 {
-"rank": 21,
+"rank": 22,
 "id": "2021DOYL02",
 "best": "58.29",
 "competition": 14947
 },
 {
-"rank": 22,
+"rank": 23,
 "id": "2014PACE01",
 "best": "58.91",
 "competition": 12812
 },
 {
-"rank": 23,
+"rank": 24,
 "id": "2015BOSW01",
 "best": "58.93",
 "competition": 11081
 },
 {
-"rank": 24,
+"rank": 25,
 "id": "2014VIGN02",
 "best": "59.93",
 "competition": 6454
 },
 {
-"rank": 25,
+"rank": 26,
 "id": "2021RIED01",
 "best": "1:00.16",
 "competition": 17382
 },
 {
-"rank": 26,
+"rank": 27,
 "id": "2023SHAW10",
 "best": "1:00.48",
 "competition": 18887
 },
 {
-"rank": 27,
+"rank": 28,
 "id": "2010HAMA03",
 "best": "1:00.64",
 "competition": 15224
 },
 {
-"rank": 28,
+"rank": 29,
 "id": "2019MEDI04",
 "best": "1:00.86",
 "competition": 15981
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2024STRO05",
 "best": "1:01.06",
 "competition": 17077
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2018SCHU17",
 "best": "1:01.12",
 "competition": 17208
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2023LEEY01",
 "best": "1:01.12",
 "competition": 17266
 },
 {
-"rank": 32,
+"rank": 33,
 "id": "2016LECO01",
 "best": "1:01.23",
 "competition": 18881
 },
 {
-"rank": 33,
+"rank": 34,
 "id": "2022GRAY04",
 "best": "1:01.61",
 "competition": 17674
 },
 {
-"rank": 34,
+"rank": 35,
 "id": "2019GOKE01",
 "best": "1:01.74",
 "age": 60,
 "competition": 16447
 },
 {
-"rank": 35,
+"rank": 36,
 "id": "2018HOSH02",
 "best": "1:01.93",
 "competition": 11835
 },
 {
-"rank": 36,
+"rank": 37,
 "id": "2003DENN01",
 "best": "1:02.05",
 "competition": 4511
 },
 {
-"rank": 37,
+"rank": 38,
 "id": "2023JOHN07",
 "best": "1:02.55",
 "competition": 16272
 },
 {
-"rank": 38,
+"rank": 39,
 "id": "2012PETR01",
 "best": "1:02.93",
 "competition": 14483
 },
 {
-"rank": 39,
+"rank": 40,
 "id": "2018SACH03",
 "best": "1:03.54",
 "competition": 12734
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2006KASP02",
 "best": "1:03.59",
 "competition": 18658
 },
 {
-"rank": 41,
+"rank": 42,
 "id": "2016POPO02",
 "best": "1:03.75",
 "competition": 4569
 },
 {
-"rank": 42,
+"rank": 43,
 "id": "2022STEE06",
 "best": "1:03.90",
 "competition": 17509
 },
 {
-"rank": 43,
+"rank": 44,
 "id": "2011BOIS01",
 "best": "1:04.01",
 "competition": 18718
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2017KITA01",
 "best": "1:04.42",
 "competition": 11835
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2019BLAC02",
 "best": "1:04.56",
 "competition": 14628
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2015REYE08",
 "best": "1:04.63",
 "competition": 13107
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2007OEYM01",
 "best": "1:04.85",
 "age": 60,
 "competition": 15271
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2017FREG01",
 "best": "1:05.01",
 "competition": 18335
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2018SMIT42",
 "best": "1:05.62",
 "competition": 8247
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2007HUGH01",
 "best": "1:05.78",
 "age": 60,
 "competition": 18664
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2015HARR03",
 "best": "1:06.29",
 "competition": 10658
 },
 {
-"rank": 52,
+"rank": 53,
 "id": "2013DEAR01",
 "best": "1:06.36",
 "competition": 14346
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2017HESS02",
 "best": "1:08.13",
 "competition": 9129
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2022ERNS02",
 "best": "1:08.49",
 "competition": 18716
 },
 {
-"rank": 57,
+"rank": 58,
 "id": "2012HAMA02",
 "best": "1:09.26",
 "competition": 16067
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2018GUTI13",
 "best": "1:09.40",
 "competition": 8025
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2019POLL04",
 "best": "1:09.40",
 "competition": 16657
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2007YULH01",
 "best": "1:09.79",
 "competition": 12978
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2024FALA01",
 "best": "1:10.33",
 "competition": 18751
 },
 {
-"rank": 62,
+"rank": 63,
 "id": "2019KUCA01",
 "best": "1:11.13",
 "age": 60,
 "competition": 16289
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2017GRIS03",
 "best": "1:11.84",
 "competition": 8525
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2015KIMH04",
 "best": "1:11.88",
 "competition": 17422
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2023LEES22",
 "best": "1:12.52",
 "competition": 17881
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2018SANG01",
 "best": "1:12.70",
 "competition": 9551
 },
 {
-"rank": 68,
+"rank": 69,
 "id": "2022MIHO01",
 "best": "1:14.08",
 "competition": 18872
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2019SLES02",
 "best": "1:14.11",
 "competition": 17989
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2016FRIS02",
 "best": "1:14.25",
 "competition": 7423
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2018MART35",
 "best": "1:14.45",
 "competition": 17044
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2021DODS01",
 "best": "1:14.55",
 "competition": 14050
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2017REZH01",
 "best": "1:14.86",
 "competition": 14002
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2012ANGD01",
 "best": "1:15.35",
 "competition": 10742
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2025JENZ01",
 "best": "1:15.74",
 "competition": 18471
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2019AGUE01",
 "best": "1:16.45",
 "competition": 9852
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2013COPP01",
 "best": "1:17.50",
 "competition": 15986
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2023MONE01",
 "best": "1:17.52",
 "age": 60,
 "competition": 17508
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2016AMBE02",
 "best": "1:18.91",
 "competition": 18491
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2011ZAKR01",
 "best": "1:18.95",
 "competition": 16594
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2024LUIG02",
 "best": "1:19.38",
 "competition": 15870
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2021CAPI01",
 "best": "1:19.77",
 "competition": 17085
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2017DAOU01",
 "best": "1:19.77",
 "competition": 18376
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2015SPAD01",
 "best": "1:19.83",
 "competition": 7436
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2017THOR06",
 "best": "1:20.66",
 "competition": 10143
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2015GOSL01",
 "best": "1:21.43",
 "competition": 6861
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2023LEMO04",
 "best": "1:21.82",
 "competition": 18572
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2020JOHA02",
 "best": "1:22.01",
 "age": 60,
 "competition": 15827
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2023LEEJ22",
 "best": "1:22.51",
 "competition": 17881
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2018COOK04",
 "best": "1:22.80",
 "age": 60,
 "competition": 18154
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2017UEDA02",
 "best": "1:22.87",
 "competition": 18601
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2022RICH09",
 "best": "1:23.12",
 "competition": 15594
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2021KAWA01",
 "best": "1:23.48",
 "competition": 15224
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2023PUGH01",
 "best": "1:23.55",
 "competition": 14676
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2022STAN01",
 "best": "1:23.86",
 "competition": 14923
 },
 {
-"rank": 99,
+"rank": 100,
 "id": "2019RAND02",
 "best": "1:24.30",
 "competition": 9267
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2013ANDE01",
 "best": "1:25.92",
 "age": 60,
 "competition": 12645
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2023AZEV07",
 "best": "1:26.16",
 "competition": 18828
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2017ROSA09",
 "best": "1:26.36",
 "competition": 10627
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2024SLIW01",
 "best": "1:26.50",
 "competition": 18493
 },
 {
-"rank": 105,
+"rank": 106,
 "id": "2024SCHU10",
 "best": "1:27.11",
 "competition": 16544
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2017GEES01",
 "best": "1:27.91",
 "competition": 15199
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2022CHAM03",
 "best": "1:29.46",
 "competition": 18584
 },
 {
-"rank": 108,
+"rank": 109,
 "id": "2015TAYL04",
 "best": "1:29.60",
 "competition": 15833
 },
 {
-"rank": 109,
+"rank": 110,
 "id": "2013MESA01",
 "best": "1:29.68",
 "competition": 12351
 },
 {
-"rank": 111,
+"rank": 112,
 "id": "2023EHUR01",
 "best": "1:30.07",
 "competition": 16903
 },
 {
-"rank": 112,
+"rank": 113,
 "id": "2023SALV03",
 "best": "1:30.38",
 "competition": 17383
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2024KONI03",
 "best": "1:30.71",
 "competition": 14977
 },
 {
-"rank": 114,
+"rank": 115,
 "id": "2005THOM01",
 "best": "1:30.97",
 "competition": 2449
 },
 {
-"rank": 115,
+"rank": 116,
 "id": "2022RUSH01",
 "best": "1:30.99",
 "competition": 17597
 },
 {
-"rank": 116,
+"rank": 117,
 "id": "2018GILL07",
 "best": "1:31.04",
 "competition": 17219
 },
 {
-"rank": 117,
+"rank": 118,
 "id": "2026SUND05",
 "best": "1:31.11",
 "competition": 18713
 },
 {
-"rank": 118,
+"rank": 119,
 "id": "2024HENS05",
 "best": "1:31.58",
 "competition": 18478
 },
 {
-"rank": 119,
+"rank": 120,
 "id": "2024ORGE01",
 "best": "1:31.71",
 "competition": 16804
 },
 {
-"rank": 120,
+"rank": 121,
 "id": "2023DARM01",
 "best": "1:32.27",
 "competition": 15870
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2025HARF03",
 "best": "1:32.43",
 "competition": 17726
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2017MEGA01",
 "best": "1:33.01",
 "age": 60,
 "competition": 12757
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2024PINT18",
 "best": "1:33.74",
 "competition": 18887
 },
 {
-"rank": 124,
+"rank": 125,
 "id": "2019WAIT02",
 "best": "1:33.91",
 "competition": 16512
 },
 {
-"rank": 125,
+"rank": 126,
 "id": "2024FOST07",
 "best": "1:35.00",
 "competition": 16163
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2017ROSS10",
 "best": "1:35.01",
 "competition": 15764
 },
 {
-"rank": 127,
+"rank": 128,
 "id": "2013HUBH01",
 "best": "1:35.02",
 "competition": 10168
 },
 {
-"rank": 128,
+"rank": 129,
 "id": "2021HUGO01",
 "best": "1:35.62",
 "age": 60,
 "competition": 14460
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2005ISHI01",
 "best": "1:35.65",
 "competition": 817
 },
 {
-"rank": 130,
+"rank": 131,
 "id": "2022UBBI02",
 "best": "1:35.88",
 "competition": 18886
 },
 {
-"rank": 131,
+"rank": 132,
 "id": "2024KIMS07",
 "best": "1:36.02",
 "competition": 17719
 },
 {
-"rank": 132,
+"rank": 133,
 "id": "2020BRAN04",
 "best": "1:36.04",
 "competition": 17090
 },
 {
-"rank": 133,
+"rank": 134,
 "id": "2024CLAR01",
 "best": "1:37.16",
 "competition": 16974
 },
 {
-"rank": 134,
+"rank": 135,
 "id": "2018WIRZ01",
 "best": "1:37.70",
 "age": 60,
 "competition": 17629
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2003LEEJ01",
 "best": "1:37.91",
 "competition": 18691
 },
 {
-"rank": 136,
+"rank": 137,
 "id": "2023NABA01",
 "best": "1:37.94",
 "competition": 18506
 },
 {
-"rank": 137,
+"rank": 138,
 "id": "2022REEH01",
 "best": "1:38.23",
 "competition": 11697
 },
 {
-"rank": 138,
+"rank": 139,
 "id": "2018DECO03",
 "best": "1:38.35",
 "age": 60,
 "competition": 13908
 },
 {
-"rank": 139,
+"rank": 140,
 "id": "2023NASA01",
 "best": "1:39.15",
 "competition": 17266
 },
 {
-"rank": 140,
+"rank": 141,
 "id": "2021SPIE02",
 "best": "1:39.27",
 "competition": 13215
 },
 {
-"rank": 141,
+"rank": 142,
 "id": "2024MUNO17",
 "best": "1:39.60",
 "competition": 18459
 },
 {
-"rank": 142,
+"rank": 143,
 "id": "2021TELF01",
 "best": "1:39.64",
 "competition": 13555
 },
 {
-"rank": 143,
+"rank": 144,
 "id": "2023MROZ03",
 "best": "1:39.90",
 "competition": 15364
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2022ALAZ01",
 "best": "1:40.64",
 "competition": 18295
 },
 {
-"rank": 145,
+"rank": 146,
 "id": "2016ESCR01",
 "best": "1:40.77",
 "competition": 5349
 },
 {
-"rank": 146,
+"rank": 147,
 "id": "2022LIMK02",
 "best": "1:40.79",
 "competition": 15247
 },
 {
-"rank": 147,
+"rank": 148,
 "id": "2017CREA01",
 "best": "1:41.73",
 "competition": 5365
 },
 {
-"rank": 148,
+"rank": 149,
 "id": "2023JALK02",
 "best": "1:42.14",
 "competition": 17605
 },
 {
-"rank": 149,
+"rank": 150,
 "id": "2023DUBI01",
 "best": "1:42.63",
 "competition": 18819
 },
 {
-"rank": 152,
+"rank": 153,
 "id": "2017NOVA05",
 "best": "1:43.47",
 "competition": 11124
 },
 {
-"rank": 153,
+"rank": 154,
 "id": "2023KUIJ01",
 "best": "1:46.37",
 "age": 60,
 "competition": 18069
 },
 {
-"rank": 154,
+"rank": 155,
 "id": "2024MARK03",
 "best": "1:46.65",
 "competition": 13563
 },
 {
-"rank": 155,
+"rank": 156,
 "id": "2008BERG04",
 "best": "1:47.47",
 "age": 70,
 "competition": 17954
 },
 {
-"rank": 156,
+"rank": 157,
 "id": "2017BROW09",
 "best": "1:47.54",
 "competition": 4273
 },
 {
-"rank": 157,
+"rank": 158,
 "id": "2018BENN01",
 "best": "1:49.82",
 "age": 60,
 "competition": 15120
 },
 {
-"rank": 158,
+"rank": 159,
 "id": "2016STIN01",
 "best": "1:50.15",
 "competition": 18130
 },
 {
-"rank": 159,
+"rank": 160,
 "id": "2025JANS08",
 "best": "1:50.29",
 "competition": 18150
 },
 {
-"rank": 160,
+"rank": 161,
 "id": "2021FOJT01",
 "best": "1:50.96",
 "competition": 10249
 },
 {
-"rank": 161,
+"rank": 162,
 "id": "2022RORI01",
 "best": "1:51.18",
 "competition": 17267
 },
 {
-"rank": 162,
+"rank": 163,
 "id": "2023GARS02",
 "best": "1:53.40",
 "competition": 18908
 },
 {
-"rank": 163,
+"rank": 164,
 "id": "2022KOGU01",
 "best": "1:54.43",
 "competition": 18276
 },
 {
-"rank": 164,
+"rank": 165,
 "id": "2005ASPE01",
 "best": "1:54.50",
 "competition": 6744
 },
 {
-"rank": 165,
+"rank": 166,
 "id": "2025GLOW01",
 "best": "1:55.60",
 "competition": 18869
 },
 {
-"rank": 166,
+"rank": 167,
 "id": "2012DESM01",
 "best": "1:56.39",
 "competition": 18352
 },
 {
-"rank": 167,
+"rank": 168,
 "id": "2022HUIC01",
 "best": "1:56.65",
 "competition": 17627
 },
 {
-"rank": 168,
+"rank": 169,
 "id": "2017TAKA02",
 "best": "1:56.83",
 "age": 60,
 "competition": 15224
 },
 {
-"rank": 169,
+"rank": 170,
 "id": "2021ASAN01",
 "best": "1:57.36",
 "competition": 15224
 },
 {
-"rank": 170,
+"rank": 171,
 "id": "2005KOCZ01",
 "best": "1:57.68",
 "competition": 14861
 },
 {
-"rank": 171,
+"rank": 172,
 "id": "2024FURR01",
 "best": "1:59.14",
 "competition": 18130
 },
 {
-"rank": 172,
+"rank": 173,
 "id": "2024SIME02",
 "best": "1:59.69",
 "competition": 18796
 },
 {
-"rank": 173,
+"rank": 174,
 "id": "2023FROH03",
 "best": "1:59.74",
 "competition": 18918
 },
 {
-"rank": 174,
+"rank": 175,
 "id": "2007BERR01",
 "best": "1:59.84",
 "competition": 244
 },
 {
-"rank": 176,
+"rank": 177,
 "id": "2014JUNH01",
 "best": "2:00.87",
 "competition": 10781
 },
 {
-"rank": 177,
+"rank": 178,
 "id": "2022BART13",
 "best": "2:00.90",
 "competition": 16691
 },
 {
-"rank": 178,
+"rank": 179,
 "id": "2003MITT01",
 "best": "2:00.92",
 "competition": 2
 },
 {
-"rank": 179,
+"rank": 180,
 "id": "2026MENA04",
 "best": "2:00.98",
 "competition": 17475
 },
 {
-"rank": 180,
+"rank": 181,
 "id": "2016BALA16",
 "best": "2:01.31",
 "competition": 17959
 },
 {
-"rank": 182,
+"rank": 183,
 "id": "2024MADD03",
 "best": "2:02.83",
 "competition": 18636
 },
 {
-"rank": 183,
+"rank": 184,
 "id": "2012ONOS01",
 "best": "2:03.63",
 "competition": 2646
 },
 {
-"rank": 184,
+"rank": 185,
 "id": "2015REYN07",
 "best": "2:03.65",
 "competition": 6154
 },
 {
-"rank": 185,
+"rank": 186,
 "id": "2023ALBR03",
 "best": "2:03.68",
 "age": 60,
 "competition": 18407
 },
 {
-"rank": 186,
+"rank": 187,
 "id": "2015BEUK01",
 "best": "2:03.93",
 "competition": 17793
 },
 {
-"rank": 187,
+"rank": 188,
 "id": "2026STEI20",
 "best": "2:05.42",
 "competition": 18762
 },
 {
-"rank": 188,
+"rank": 189,
 "id": "2024BUSH04",
 "best": "2:05.56",
 "competition": 11005
 },
 {
-"rank": 189,
+"rank": 190,
 "id": "2015ADAM03",
 "best": "2:06.26",
 "competition": 8453
 },
 {
-"rank": 190,
+"rank": 191,
 "id": "2023RITT04",
 "best": "2:06.93",
 "competition": 13266
 },
 {
-"rank": 191,
+"rank": 192,
 "id": "2024POTT03",
 "best": "2:07.74",
 "competition": 13266
 },
 {
-"rank": 192,
+"rank": 193,
 "id": "2023SKJO02",
 "best": "2:07.90",
 "competition": 14010
 },
 {
-"rank": 193,
+"rank": 194,
 "id": "2017CHAR16",
 "best": "2:09.54",
 "competition": 15369
 },
 {
-"rank": 194,
+"rank": 195,
 "id": "2018GILD01",
 "best": "2:11.67",
 "competition": 5369
 },
 {
-"rank": 195,
+"rank": 196,
 "id": "2007DOUT01",
 "best": "2:12.56",
 "competition": 5517
 },
 {
-"rank": 196,
+"rank": 197,
 "id": "2011SALA06",
 "best": "2:13.05",
 "age": 60,
 "competition": 18138
 },
 {
-"rank": 197,
+"rank": 198,
 "id": "2022COCC01",
 "best": "2:13.65",
 "competition": 17636
 },
 {
-"rank": 198,
+"rank": 199,
 "id": "2019CALI06",
 "best": "2:14.66",
 "competition": 8534
 },
 {
-"rank": 199,
+"rank": 200,
 "id": "2023VALV04",
 "best": "2:17.32",
 "competition": 17539
 },
 {
-"rank": 200,
+"rank": 201,
 "id": "2004MCGA01",
 "best": "2:19.77",
 "competition": 11
 },
 {
-"rank": 201,
+"rank": 202,
 "id": "2022WITT01",
 "best": "2:20.57",
 "competition": 16444
 },
 {
-"rank": 202,
+"rank": 203,
 "id": "2006LOUI01",
 "best": "2:20.60",
 "competition": 988
 },
 {
-"rank": 203,
+"rank": 204,
 "id": "2016WEIS05",
 "best": "2:21.37",
 "competition": 12774
 },
 {
-"rank": 204,
+"rank": 205,
 "id": "2024YOUN27",
 "best": "2:21.95",
 "competition": 18845
 },
 {
-"rank": 205,
+"rank": 206,
 "id": "2024VASC01",
 "best": "2:22.48",
 "competition": 12930
 },
 {
-"rank": 206,
+"rank": 207,
 "id": "2023LIUJ12",
 "best": "2:24.00",
 "competition": 18563
 },
 {
-"rank": 208,
+"rank": 209,
 "id": "2024TOPO05",
 "best": "2:24.74",
 "age": 70,
 "competition": 18154
 },
 {
-"rank": 209,
+"rank": 210,
 "id": "2025STUA02",
 "best": "2:24.79",
 "age": 70,
 "competition": 18312
 },
 {
-"rank": 210,
+"rank": 211,
 "id": "2003LARS01",
 "best": "2:25.87",
 "competition": 2240
 },
 {
-"rank": 211,
+"rank": 212,
 "id": "2006NORS01",
 "best": "2:26.58",
 "competition": 440
 },
 {
-"rank": 212,
+"rank": 213,
 "id": "2022MELC01",
 "best": "2:26.80",
 "age": 60,
 "competition": 16713
 },
 {
-"rank": 213,
+"rank": 214,
 "id": "2022KUCA01",
 "best": "2:27.74",
 "age": 60,
 "competition": 18312
 },
 {
-"rank": 214,
+"rank": 215,
 "id": "2016BREW04",
 "best": "2:28.52",
 "competition": 16307
 },
 {
-"rank": 215,
+"rank": 216,
 "id": "2015HASU01",
 "best": "2:28.63",
 "competition": 11727
 },
 {
-"rank": 217,
+"rank": 218,
 "id": "2023PART04",
 "best": "2:33.38",
 "competition": 15986
 },
 {
-"rank": 218,
+"rank": 219,
 "id": "2026REPE01",
 "best": "2:33.89",
 "competition": 18886
 },
 {
-"rank": 219,
+"rank": 220,
 "id": "2023LONG04",
 "best": "2:34.06",
 "age": 60,
 "competition": 16893
 },
 {
-"rank": 220,
+"rank": 221,
 "id": "2023SATK02",
 "best": "2:34.72",
 "competition": 14415
 },
 {
-"rank": 221,
+"rank": 222,
 "id": "2018FOST04",
 "best": "2:35.08",
 "competition": 18185
 },
 {
-"rank": 222,
+"rank": 223,
 "id": "2018HARR01",
 "best": "2:40.51",
 "competition": 5358
 },
 {
-"rank": 223,
+"rank": 224,
 "id": "2009OKED01",
 "best": "2:40.66",
 "competition": 938
 },
 {
-"rank": 224,
+"rank": 225,
 "id": "2014BRED01",
 "best": "2:40.83",
 "competition": 18574
 },
 {
-"rank": 225,
+"rank": 226,
 "id": "2024ITOM01",
 "best": "2:46.99",
 "age": 60,
 "competition": 18351
 },
 {
-"rank": 226,
+"rank": 227,
 "id": "2022MEZL01",
 "best": "2:50.66",
 "competition": 17267
 },
 {
-"rank": 229,
+"rank": 230,
 "id": "2004LUIS03",
 "best": "2:52.45",
 "age": 60,
 "competition": 17265
 },
 {
-"rank": 230,
+"rank": 231,
 "id": "2023PRUV01",
 "best": "2:52.64",
 "competition": 18817
 },
 {
-"rank": 231,
+"rank": 232,
 "id": "2019BOWE05",
 "best": "2:53.47",
 "competition": 12493
 },
 {
-"rank": 232,
+"rank": 233,
 "id": "2005VANH02",
 "best": "2:54.94",
 "competition": 1179
 },
 {
-"rank": 233,
+"rank": 234,
 "id": "2009JOHN07",
 "best": "2:57.41",
 "competition": 599
 },
 {
-"rank": 234,
+"rank": 235,
 "id": "2024GROP01",
 "best": "3:00.23",
 "competition": 15307
 },
 {
-"rank": 235,
+"rank": 236,
 "id": "2023REIN12",
 "best": "3:04.44",
 "age": 60,
 "competition": 18872
 },
 {
-"rank": 236,
+"rank": 237,
 "id": "2016BROS02",
 "best": "3:11.34",
 "age": 60,
 "competition": 5774
 },
 {
-"rank": 237,
+"rank": 238,
 "id": "2015LIMA20",
 "best": "3:16.92",
 "age": 60,
 "competition": 11811
 },
 {
-"rank": 238,
+"rank": 239,
 "id": "2017ENGE03",
 "best": "3:17.55",
 "competition": 13833
 },
 {
-"rank": 239,
+"rank": 240,
 "id": "2026FINK02",
 "best": "3:18.11",
 "competition": 18528
 },
 {
-"rank": 240,
+"rank": 241,
 "id": "2017HART11",
 "best": "3:18.75",
 "age": 60,
 "competition": 8457
 },
 {
-"rank": 241,
+"rank": 242,
 "id": "2022AASE01",
 "best": "3:21.81",
 "competition": 10886
 },
 {
-"rank": 242,
+"rank": 243,
 "id": "2009ARSI01",
 "best": "3:26.82",
 "age": 60,
 "competition": 3809
 },
 {
-"rank": 243,
+"rank": 244,
 "id": "2024CARE03",
 "best": "3:27.56",
 "competition": 14748
 },
 {
-"rank": 244,
+"rank": 245,
 "id": "2011CORM02",
 "best": "3:29.09",
 "competition": 4886
 },
 {
-"rank": 245,
+"rank": 246,
 "id": "2024GRAC04",
 "best": "3:34.15",
 "competition": 18094
 },
 {
-"rank": 246,
+"rank": 247,
 "id": "2005GUST02",
 "best": "3:42.29",
 "competition": 2611
 },
 {
-"rank": 247,
+"rank": 248,
 "id": "2026DUMU01",
 "best": "3:44.39",
 "age": 60,
 "competition": 18722
 },
 {
-"rank": 248,
+"rank": 249,
 "id": "2015STOP01",
 "best": "3:46.72",
 "competition": 10052
 },
 {
-"rank": 249,
+"rank": 250,
 "id": "2021THOM04",
 "best": "4:12.82",
 "competition": 8864
 },
 {
-"rank": 250,
+"rank": 251,
 "id": "2017NABI02",
 "best": "4:25.86",
 "age": 60,
 "competition": 18695
 },
 {
-"rank": 251,
+"rank": 252,
 "id": "2023MILL57",
 "best": "4:29.88",
 "age": 80,
 "competition": 18411
 },
 {
-"rank": 252,
+"rank": 253,
 "id": "2024POPE03",
 "best": "4:33.14",
 "competition": 18772
 },
 {
-"rank": 253,
+"rank": 254,
 "id": "2022STON02",
 "best": "4:39.01",
 "age": 70,
 "competition": 7640
 },
 {
-"rank": 254,
+"rank": 255,
 "id": "2024HYMA01",
 "best": "4:44.99",
 "competition": 16682
 },
 {
-"rank": 256,
+"rank": 257,
 "id": "2016ODEG01",
 "best": "4:58.97",
 "competition": 6283
 },
 {
-"rank": 259,
+"rank": 260,
 "id": "2017HOZS01",
 "best": "6:47.03",
 "competition": 3939
@@ -58670,170 +58682,171 @@ rankings =
 },
 {
 "rank": 58,
+"id": "2018BAUE04",
+"best": "59.96",
+"age": 50,
+"competition": 18936
+},
+{
+"rank": 59,
 "id": "2009ZHAO13",
 "best": "1:00.46",
 "competition": 6248
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2008LAUR01",
 "best": "1:00.61",
 "competition": 18522
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2013LKHA01",
 "best": "1:00.69",
 "competition": 5200
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2017PODZ01",
 "best": "1:00.71",
 "competition": 9579
 },
 {
-"rank": 62,
+"rank": 63,
 "id": "2017MORI03",
 "best": "1:00.91",
 "competition": 14987
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2018YOOS01",
 "best": "1:00.92",
 "competition": 15307
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2012MENG02",
 "best": "1:01.04",
 "competition": 2374
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2014PACE01",
 "best": "1:01.06",
 "competition": 8169
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2018COOP06",
 "best": "1:01.25",
 "competition": 9865
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2022KROK02",
 "best": "1:01.38",
 "competition": 16691
 },
 {
-"rank": 68,
+"rank": 69,
 "id": "2023WAMA01",
 "best": "1:01.70",
 "competition": 13983
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2022CHAI09",
 "best": "1:01.75",
 "competition": 17844
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2008MERL01",
 "best": "1:01.78",
 "competition": 12775
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2016LECO01",
 "best": "1:01.94",
 "competition": 16258
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2015MAPP01",
 "best": "1:02.08",
 "competition": 12118
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2017ASMU01",
 "best": "1:02.08",
 "age": 50,
 "competition": 16924
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2012PLAC01",
 "best": "1:02.20",
 "age": 50,
 "competition": 14317
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2006GALE01",
 "best": "1:02.45",
 "competition": 5376
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2007BARR01",
 "best": "1:02.62",
 "competition": 18286
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2022HAUS03",
 "best": "1:02.64",
 "age": 50,
 "competition": 17536
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2022SYVE02",
 "best": "1:02.93",
 "competition": 13553
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2009TIRA01",
 "best": "1:03.14",
 "competition": 5288
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2015BOSW01",
 "best": "1:03.23",
 "age": 50,
 "competition": 7621
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2017BONI01",
 "best": "1:03.27",
 "age": 50,
 "competition": 17444
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2017TAKA06",
 "best": "1:03.43",
 "competition": 6348
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2003VAND01",
 "best": "1:03.54",
 "competition": 18206
-},
-{
-"rank": 84,
-"id": "2018BAUE04",
-"best": "1:03.56",
-"competition": 11928
 },
 {
 "rank": 85,
@@ -61525,1044 +61538,1050 @@ rankings =
 },
 {
 "rank": 3,
+"id": "2016HOUG03",
+"best": "53.95",
+"competition": 18936
+},
+{
+"rank": 4,
 "id": "2011WRIG01",
 "best": "56.03",
 "competition": 9655
 },
 {
-"rank": 4,
+"rank": 5,
 "id": "2005KOSE01",
 "best": "58.06",
 "competition": 16067
 },
 {
-"rank": 5,
+"rank": 6,
 "id": "2010HEIL02",
 "best": "58.33",
 "competition": 15307
 },
 {
-"rank": 6,
+"rank": 7,
 "id": "2012HINO01",
 "best": "59.77",
 "competition": 16521
 },
 {
-"rank": 7,
+"rank": 8,
+"id": "2018BAUE04",
+"best": "59.96",
+"competition": 18936
+},
+{
+"rank": 9,
 "id": "2017ASMU01",
 "best": "1:02.08",
 "competition": 16924
 },
 {
-"rank": 8,
+"rank": 10,
 "id": "2012PLAC01",
 "best": "1:02.20",
 "competition": 14317
 },
 {
-"rank": 9,
+"rank": 11,
 "id": "2018YOOS01",
 "best": "1:02.56",
 "competition": 16322
 },
 {
-"rank": 10,
+"rank": 12,
 "id": "2022HAUS03",
 "best": "1:02.64",
 "competition": 17536
 },
 {
-"rank": 11,
+"rank": 13,
 "id": "2015BOSW01",
 "best": "1:03.23",
 "competition": 7621
 },
 {
-"rank": 12,
+"rank": 14,
 "id": "2017BONI01",
 "best": "1:03.27",
 "competition": 17444
 },
 {
-"rank": 13,
-"id": "2018BAUE04",
-"best": "1:03.75",
-"competition": 18274
-},
-{
-"rank": 14,
+"rank": 15,
 "id": "2014PACE01",
 "best": "1:04.14",
 "competition": 12812
 },
 {
-"rank": 15,
+"rank": 16,
 "id": "2015RIVE05",
 "best": "1:05.20",
 "competition": 7678
 },
 {
-"rank": 16,
+"rank": 17,
 "id": "2009TIRA01",
 "best": "1:06.37",
 "competition": 8189
 },
 {
-"rank": 17,
+"rank": 18,
 "id": "2020JOHN02",
 "best": "1:06.93",
 "competition": 17377
 },
 {
-"rank": 18,
+"rank": 19,
 "id": "2017TABA02",
 "best": "1:06.94",
 "competition": 18380
 },
 {
-"rank": 19,
+"rank": 20,
 "id": "2023SHAW10",
 "best": "1:07.28",
 "competition": 18887
 },
 {
-"rank": 20,
+"rank": 21,
 "id": "2019MEDI04",
 "best": "1:07.57",
 "competition": 15981
 },
 {
-"rank": 21,
+"rank": 22,
 "id": "2010COAT01",
 "best": "1:08.22",
 "competition": 9165
 },
 {
-"rank": 22,
+"rank": 23,
 "id": "2022CHAP01",
 "best": "1:08.92",
 "competition": 18275
 },
 {
-"rank": 23,
+"rank": 24,
 "id": "2018TAHO01",
 "best": "1:09.27",
 "competition": 17403
 },
 {
-"rank": 24,
+"rank": 25,
 "id": "2014VIGN02",
 "best": "1:09.85",
 "competition": 5368
 },
 {
-"rank": 25,
+"rank": 26,
 "id": "2016POPO02",
 "best": "1:09.87",
 "competition": 4569
 },
 {
-"rank": 26,
+"rank": 27,
 "id": "2022STEE06",
 "best": "1:09.99",
 "competition": 17509
 },
 {
-"rank": 27,
+"rank": 28,
 "id": "2019BLAC02",
 "best": "1:10.80",
 "competition": 8939
 },
 {
-"rank": 28,
+"rank": 29,
 "id": "2006KASP02",
 "best": "1:10.84",
 "competition": 18658
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2021RIED01",
 "best": "1:10.95",
 "competition": 15599
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2021DOYL02",
 "best": "1:11.25",
 "competition": 12840
 },
 {
-"rank": 31,
+"rank": 32,
 "id": "2023LEEY01",
 "best": "1:11.35",
 "competition": 17266
 },
 {
-"rank": 32,
+"rank": 33,
 "id": "2003DENN01",
 "best": "1:11.69",
 "competition": 1145
 },
 {
-"rank": 33,
+"rank": 34,
 "id": "2022FURS03",
 "best": "1:11.77",
 "competition": 18388
 },
 {
-"rank": 34,
+"rank": 35,
 "id": "2010HAMA03",
 "best": "1:11.95",
 "competition": 15224
 },
 {
-"rank": 35,
+"rank": 36,
 "id": "2017KITA01",
 "best": "1:12.01",
 "competition": 11835
 },
 {
-"rank": 36,
+"rank": 37,
 "id": "2022GRAY04",
 "best": "1:12.73",
 "competition": 17674
 },
 {
-"rank": 37,
+"rank": 38,
 "id": "2012PETR01",
 "best": "1:12.98",
 "competition": 14483
 },
 {
-"rank": 39,
+"rank": 40,
 "id": "2023JOHN07",
 "best": "1:13.97",
 "competition": 15450
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2015HARR03",
 "best": "1:14.00",
 "competition": 10602
 },
 {
-"rank": 41,
+"rank": 42,
 "id": "2024STRO05",
 "best": "1:14.07",
 "competition": 17077
 },
 {
-"rank": 42,
+"rank": 43,
 "id": "2016LECO01",
 "best": "1:14.09",
 "competition": 18881
 },
 {
-"rank": 43,
+"rank": 44,
 "id": "2018SMIT42",
 "best": "1:14.74",
 "competition": 17371
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2007HUGH01",
 "best": "1:14.86",
 "age": 60,
 "competition": 11102
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2017FREG01",
 "best": "1:15.92",
 "competition": 18335
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2011BOIS01",
 "best": "1:16.65",
 "competition": 18081
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2024FALA01",
 "best": "1:16.75",
 "competition": 18217
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2019GOKE01",
 "best": "1:16.92",
 "age": 60,
 "competition": 16447
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2017HESS02",
 "best": "1:17.32",
 "competition": 9129
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2015REYE08",
 "best": "1:18.30",
 "competition": 13107
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2015KIMH04",
 "best": "1:18.73",
 "competition": 17422
 },
 {
-"rank": 52,
+"rank": 53,
 "id": "2019POLL04",
 "best": "1:19.05",
 "competition": 16657
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2022ERNS02",
 "best": "1:19.30",
 "competition": 18716
 },
 {
-"rank": 54,
+"rank": 55,
 "id": "2007OEYM01",
 "best": "1:19.89",
 "age": 60,
 "competition": 15048
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2018HOSH02",
 "best": "1:19.97",
 "competition": 14987
 },
 {
-"rank": 57,
+"rank": 58,
 "id": "2023LEES22",
 "best": "1:20.02",
 "competition": 17881
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2018SCHU17",
 "best": "1:21.06",
 "competition": 11358
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2018SACH03",
 "best": "1:21.10",
 "competition": 12734
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2013DEAR01",
 "best": "1:21.19",
 "competition": 14346
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2012ANGD01",
 "best": "1:21.48",
 "competition": 9466
 },
 {
-"rank": 62,
+"rank": 63,
 "id": "2017THOR06",
 "best": "1:22.54",
 "competition": 10143
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2017REZH01",
 "best": "1:23.08",
 "competition": 14002
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2012HAMA02",
 "best": "1:23.49",
 "competition": 18351
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2018SANG01",
 "best": "1:23.82",
 "competition": 9551
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2018GUTI13",
 "best": "1:24.10",
 "competition": 8025
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2016FRIS02",
 "best": "1:25.01",
 "competition": 13403
 },
 {
-"rank": 68,
+"rank": 69,
 "id": "2022MIHO01",
 "best": "1:25.21",
 "competition": 18718
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2019KUCA01",
 "best": "1:25.23",
 "age": 60,
 "competition": 16993
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2018MART35",
 "best": "1:25.59",
 "competition": 17044
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2007YULH01",
 "best": "1:25.88",
 "competition": 10676
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2025JENZ01",
 "best": "1:26.87",
 "competition": 18471
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2017GRIS03",
 "best": "1:27.97",
 "competition": 7652
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2023MONE01",
 "best": "1:28.60",
 "age": 60,
 "competition": 17508
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2021DODS01",
 "best": "1:28.89",
 "competition": 18183
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2020JOHA02",
 "best": "1:30.55",
 "competition": 15040
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2015GOSL01",
 "best": "1:32.23",
 "competition": 4656
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2023LEEJ22",
 "best": "1:32.28",
 "competition": 17881
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2019SLES02",
 "best": "1:32.55",
 "competition": 17989
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2023LEMO04",
 "best": "1:33.04",
 "competition": 18572
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2019RAND02",
 "best": "1:33.98",
 "competition": 12686
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2021CAPI01",
 "best": "1:34.13",
 "competition": 17176
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2021KAWA01",
 "best": "1:34.99",
 "competition": 15224
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2011ZAKR01",
 "best": "1:35.19",
 "competition": 17090
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2022STAN01",
 "best": "1:36.17",
 "competition": 14923
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2023PUGH01",
 "best": "1:36.69",
 "competition": 14676
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2017DAOU01",
 "best": "1:38.77",
 "competition": 16219
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2018GILL07",
 "best": "1:39.11",
 "competition": 17002
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2017UEDA02",
 "best": "1:40.43",
 "competition": 16067
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2022RICH09",
 "best": "1:40.49",
 "competition": 15594
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2023EHUR01",
 "best": "1:41.07",
 "competition": 17090
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2024ORGE01",
 "best": "1:42.41",
 "competition": 16080
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2015TAYL04",
 "best": "1:42.83",
 "age": 60,
 "competition": 18090
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2013HUBH01",
 "best": "1:43.28",
 "competition": 5890
 },
 {
-"rank": 99,
+"rank": 100,
 "id": "2024LUIG02",
 "best": "1:44.19",
 "competition": 15359
 },
 {
-"rank": 100,
+"rank": 101,
 "id": "2024CLAR01",
 "best": "1:44.50",
 "competition": 16974
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2013MESA01",
 "best": "1:44.73",
 "competition": 17639
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2024SCHU10",
 "best": "1:44.76",
 "competition": 16544
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2024FOST07",
 "best": "1:45.53",
 "competition": 16163
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2021HUGO01",
 "best": "1:46.06",
 "age": 60,
 "competition": 14781
 },
 {
-"rank": 105,
+"rank": 106,
 "id": "2018COOK04",
 "best": "1:47.37",
 "age": 60,
 "competition": 18093
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2022CHAM03",
 "best": "1:48.57",
 "competition": 18584
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2019AGUE01",
 "best": "1:50.09",
 "competition": 8539
 },
 {
-"rank": 108,
+"rank": 109,
 "id": "2017ROSS10",
 "best": "1:50.55",
 "competition": 8445
 },
 {
-"rank": 109,
+"rank": 110,
 "id": "2023AZEV07",
 "best": "1:50.95",
 "competition": 17983
 },
 {
-"rank": 110,
+"rank": 111,
 "id": "2017MEGA01",
 "best": "1:51.12",
 "age": 60,
 "competition": 13083
 },
 {
-"rank": 111,
+"rank": 112,
 "id": "2019WAIT02",
 "best": "1:51.86",
 "competition": 17441
 },
 {
-"rank": 112,
+"rank": 113,
 "id": "2023MROZ03",
 "best": "1:52.27",
 "competition": 15364
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2005ISHI01",
 "best": "1:52.30",
 "competition": 611
 },
 {
-"rank": 114,
+"rank": 115,
 "id": "2024PINT18",
 "best": "1:52.72",
 "competition": 18887
 },
 {
-"rank": 115,
+"rank": 116,
 "id": "2021TELF01",
 "best": "1:54.96",
 "competition": 12865
 },
 {
-"rank": 116,
+"rank": 117,
 "id": "2022REEH01",
 "best": "1:56.56",
 "competition": 10712
 },
 {
-"rank": 117,
+"rank": 118,
 "id": "2018WIRZ01",
 "best": "1:57.30",
 "age": 60,
 "competition": 16656
 },
 {
-"rank": 118,
+"rank": 119,
 "id": "2017CREA01",
 "best": "1:57.58",
 "competition": 5177
 },
 {
-"rank": 119,
+"rank": 120,
 "id": "2023DUBI01",
 "best": "1:57.67",
 "competition": 17578
 },
 {
-"rank": 120,
+"rank": 121,
 "id": "2023NABA01",
 "best": "1:58.84",
 "competition": 15082
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2022RORI01",
 "best": "1:59.21",
 "competition": 17267
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2008BERG04",
 "best": "1:59.26",
 "age": 70,
 "competition": 17954
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2021SPIE02",
 "best": "2:00.08",
 "age": 60,
 "competition": 15883
 },
 {
-"rank": 124,
+"rank": 125,
 "id": "2022RUSH01",
 "best": "2:01.22",
 "competition": 17597
 },
 {
-"rank": 125,
+"rank": 126,
 "id": "2023NASA01",
 "best": "2:01.51",
 "competition": 17092
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2017NOVA05",
 "best": "2:01.73",
 "competition": 13175
 },
 {
-"rank": 127,
+"rank": 128,
 "id": "2022ALAZ01",
 "best": "2:02.91",
 "competition": 18295
 },
 {
-"rank": 128,
+"rank": 129,
 "id": "2016ESCR01",
 "best": "2:03.63",
 "competition": 5349
 },
 {
-"rank": 130,
+"rank": 131,
 "id": "2023DARM01",
 "best": "2:05.28",
 "competition": 14615
 },
 {
-"rank": 132,
+"rank": 133,
 "id": "2022LIMK02",
 "best": "2:06.51",
 "competition": 15247
 },
 {
-"rank": 133,
+"rank": 134,
 "id": "2024MARK03",
 "best": "2:07.70",
 "competition": 14440
 },
 {
-"rank": 134,
+"rank": 135,
 "id": "2024KONI03",
 "best": "2:08.94",
 "competition": 17484
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2017BROW09",
 "best": "2:09.59",
 "competition": 5605
 },
 {
-"rank": 136,
+"rank": 137,
 "id": "2023FROH03",
 "best": "2:09.90",
 "competition": 18918
 },
 {
-"rank": 137,
+"rank": 138,
 "id": "2018DECO03",
 "best": "2:10.88",
 "age": 60,
 "competition": 8315
 },
 {
-"rank": 138,
+"rank": 139,
 "id": "2017TAKA02",
 "best": "2:10.96",
 "age": 60,
 "competition": 15224
 },
 {
-"rank": 139,
+"rank": 140,
 "id": "2013ANDE01",
 "best": "2:12.51",
 "competition": 4284
 },
 {
-"rank": 140,
+"rank": 141,
 "id": "2005ASPE01",
 "best": "2:13.07",
 "competition": 2070
 },
 {
-"rank": 142,
+"rank": 143,
 "id": "2012ONOS01",
 "best": "2:15.00",
 "competition": 2646
 },
 {
-"rank": 143,
+"rank": 144,
 "id": "2024SIME02",
 "best": "2:15.35",
 "competition": 18796
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2020BRAN04",
 "best": "2:15.40",
 "competition": 17090
 },
 {
-"rank": 145,
+"rank": 146,
 "id": "2022KOGU01",
 "best": "2:17.94",
 "competition": 18276
 },
 {
-"rank": 146,
+"rank": 147,
 "id": "2017GEES01",
 "best": "2:19.07",
 "competition": 12865
 },
 {
-"rank": 147,
+"rank": 148,
 "id": "2025JANS08",
 "best": "2:19.62",
 "competition": 18150
 },
 {
-"rank": 148,
+"rank": 149,
 "id": "2016STIN01",
 "best": "2:21.91",
 "competition": 8322
 },
 {
-"rank": 149,
+"rank": 150,
 "id": "2018BENN01",
 "best": "2:22.08",
 "age": 60,
 "competition": 15120
 },
 {
-"rank": 150,
+"rank": 151,
 "id": "2023ALBR03",
 "best": "2:27.68",
 "age": 60,
 "competition": 18872
 },
 {
-"rank": 151,
+"rank": 152,
 "id": "2024MADD03",
 "best": "2:28.47",
 "competition": 18636
 },
 {
-"rank": 152,
+"rank": 153,
 "id": "2021ASAN01",
 "best": "2:29.02",
 "competition": 15224
 },
 {
-"rank": 153,
+"rank": 154,
 "id": "2014JUNH01",
 "best": "2:31.52",
 "competition": 10781
 },
 {
-"rank": 155,
+"rank": 156,
 "id": "2022MELC01",
 "best": "2:34.51",
 "age": 60,
 "competition": 16713
 },
 {
-"rank": 156,
+"rank": 157,
 "id": "2007DOUT01",
 "best": "2:35.84",
 "competition": 5829
 },
 {
-"rank": 157,
+"rank": 158,
 "id": "2015BEUK01",
 "best": "2:37.15",
 "competition": 14689
 },
 {
-"rank": 158,
+"rank": 159,
 "id": "2024HENS05",
 "best": "2:37.69",
 "competition": 18071
 },
 {
-"rank": 159,
+"rank": 160,
 "id": "2026STEI20",
 "best": "2:39.00",
 "competition": 18543
 },
 {
-"rank": 160,
+"rank": 161,
 "id": "2025STUA02",
 "best": "2:39.82",
 "age": 70,
 "competition": 18312
 },
 {
-"rank": 161,
+"rank": 162,
 "id": "2022KUCA01",
 "best": "2:41.48",
 "age": 60,
 "competition": 18312
 },
 {
-"rank": 162,
+"rank": 163,
 "id": "2011SALA06",
 "best": "2:41.49",
 "competition": 5218
 },
 {
-"rank": 163,
+"rank": 164,
 "id": "2006LOUI01",
 "best": "2:41.50",
 "competition": 988
 },
 {
-"rank": 164,
+"rank": 165,
 "id": "2024TOPO05",
 "best": "2:44.52",
 "age": 70,
 "competition": 18154
 },
 {
-"rank": 165,
+"rank": 166,
 "id": "2003MITT01",
 "best": "2:44.78",
 "competition": 2
 },
 {
-"rank": 166,
+"rank": 167,
 "id": "2004MCGA01",
 "best": "2:51.00",
 "competition": 66
 },
 {
-"rank": 167,
+"rank": 168,
 "id": "2016BALA16",
 "best": "2:51.77",
 "competition": 18660
 },
 {
-"rank": 168,
+"rank": 169,
 "id": "2006NORS01",
 "best": "2:59.37",
 "competition": 91
 },
 {
-"rank": 169,
+"rank": 170,
 "id": "2022HUIC01",
 "best": "3:00.18",
 "competition": 12617
 },
 {
-"rank": 170,
+"rank": 171,
 "id": "2003LARS01",
 "best": "3:02.36",
 "competition": 1631
 },
 {
-"rank": 171,
+"rank": 172,
 "id": "2022MEZL01",
 "best": "3:04.33",
 "competition": 17267
 },
 {
-"rank": 172,
+"rank": 173,
 "id": "2024YOUN27",
 "best": "3:07.67",
 "competition": 18100
 },
 {
-"rank": 173,
+"rank": 174,
 "id": "2018FOST04",
 "best": "3:10.07",
 "competition": 18185
 },
 {
-"rank": 174,
+"rank": 175,
 "id": "2009OKED01",
 "best": "3:24.08",
 "competition": 938
 },
 {
-"rank": 175,
+"rank": 176,
 "id": "2005VANH02",
 "best": "3:26.93",
 "competition": 1179
 },
 {
-"rank": 176,
+"rank": 177,
 "id": "2023PART04",
 "best": "3:31.08",
 "competition": 15986
 },
 {
-"rank": 177,
+"rank": 178,
 "id": "2009ARSI01",
 "best": "3:49.87",
 "age": 60,
 "competition": 3809
 },
 {
-"rank": 178,
+"rank": 179,
 "id": "2022WITT01",
 "best": "4:12.47",
 "competition": 16444
 },
 {
-"rank": 179,
+"rank": 180,
 "id": "2015LIMA20",
 "best": "4:12.62",
 "age": 60,
 "competition": 6643
 },
 {
-"rank": 180,
+"rank": 181,
 "id": "2017HART11",
 "best": "4:25.60",
 "age": 60,
 "competition": 8457
 },
 {
-"rank": 181,
+"rank": 182,
 "id": "2017NABI02",
 "best": "5:09.03",
 "age": 60,
 "competition": 18695
 },
 {
-"rank": 182,
+"rank": 183,
 "id": "2023MILL57",
 "best": "5:29.01",
 "age": 80,
@@ -65891,988 +65910,994 @@ rankings =
 },
 {
 "rank": 3,
+"id": "2016HOUG03",
+"best": "1:29.89",
+"competition": 18936
+},
+{
+"rank": 4,
 "id": "2005KOSE01",
 "best": "1:31.20",
 "competition": 15250
 },
 {
-"rank": 4,
+"rank": 5,
 "id": "2011WRIG01",
 "best": "1:31.68",
 "competition": 12101
 },
 {
-"rank": 5,
+"rank": 6,
 "id": "2010HEIL02",
 "best": "1:33.23",
 "competition": 18528
 },
 {
-"rank": 6,
+"rank": 7,
 "id": "2017ASMU01",
 "best": "1:42.56",
 "competition": 14789
 },
 {
-"rank": 7,
+"rank": 8,
 "id": "2018BAUE04",
 "best": "1:44.89",
 "competition": 15889
 },
 {
-"rank": 8,
+"rank": 9,
 "id": "2023JOHN07",
 "best": "1:46.40",
 "competition": 16553
 },
 {
-"rank": 9,
+"rank": 10,
 "id": "2017TABA02",
 "best": "1:46.93",
 "competition": 15156
 },
 {
-"rank": 10,
+"rank": 11,
 "id": "2015RIVE05",
 "best": "1:53.60",
 "competition": 5576
 },
 {
-"rank": 11,
+"rank": 12,
 "id": "2007HUGH01",
 "best": "1:57.44",
 "competition": 1174
 },
 {
-"rank": 12,
+"rank": 13,
 "id": "2016AMBE02",
 "best": "1:58.30",
 "competition": 10467
 },
 {
-"rank": 13,
+"rank": 14,
 "id": "2022HAUS03",
 "best": "1:59.06",
 "competition": 18528
 },
 {
-"rank": 14,
+"rank": 15,
 "id": "2023LEEY01",
 "best": "2:00.40",
 "competition": 16774
 },
 {
-"rank": 15,
+"rank": 16,
 "id": "2014VIGN02",
 "best": "2:01.19",
 "competition": 6494
 },
 {
-"rank": 16,
+"rank": 17,
 "id": "2018SCHU17",
 "best": "2:01.37",
 "competition": 18872
 },
 {
-"rank": 17,
+"rank": 18,
 "id": "2012PLAC01",
 "best": "2:02.75",
 "competition": 14754
 },
 {
-"rank": 18,
+"rank": 19,
 "id": "2021RIED01",
 "best": "2:04.27",
 "competition": 12543
 },
 {
-"rank": 19,
+"rank": 20,
 "id": "2017HESS02",
 "best": "2:04.36",
 "competition": 8948
 },
 {
-"rank": 20,
+"rank": 21,
 "id": "2018SACH03",
 "best": "2:06.07",
 "competition": 14422
 },
 {
-"rank": 20,
+"rank": 21,
 "id": "2022FURS03",
 "best": "2:06.07",
 "competition": 17005
 },
 {
-"rank": 22,
+"rank": 23,
 "id": "2015BOSW01",
 "best": "2:07.32",
 "competition": 8252
 },
 {
-"rank": 24,
+"rank": 25,
 "id": "2021DOYL02",
 "best": "2:07.80",
 "competition": 13691
 },
 {
-"rank": 25,
+"rank": 26,
 "id": "2015KIMH04",
 "best": "2:09.29",
 "competition": 18649
 },
 {
-"rank": 26,
+"rank": 27,
 "id": "2011ZAKR01",
 "best": "2:09.76",
 "competition": 17590
 },
 {
-"rank": 27,
+"rank": 28,
 "id": "2018HOSH02",
 "best": "2:10.30",
 "competition": 14764
 },
 {
-"rank": 28,
+"rank": 29,
 "id": "2009OKAM01",
 "best": "2:10.56",
 "competition": 8803
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2003DENN01",
 "best": "2:10.73",
 "competition": 5200
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2009TIRA01",
 "best": "2:11.18",
 "competition": 9782
 },
 {
-"rank": 32,
+"rank": 33,
 "id": "2013HUBH01",
 "best": "2:13.78",
 "competition": 8948
 },
 {
-"rank": 33,
+"rank": 34,
 "id": "2021KAWA01",
 "best": "2:14.52",
 "competition": 16124
 },
 {
-"rank": 34,
+"rank": 35,
 "id": "2016LECO01",
 "best": "2:14.61",
 "competition": 18881
 },
 {
-"rank": 35,
+"rank": 36,
 "id": "2022ERNS02",
 "best": "2:15.41",
 "competition": 18716
 },
 {
-"rank": 36,
+"rank": 37,
 "id": "2023SHAW10",
 "best": "2:15.67",
 "competition": 18887
 },
 {
-"rank": 37,
+"rank": 38,
 "id": "2018SMIT42",
 "best": "2:15.98",
 "competition": 12972
 },
 {
-"rank": 38,
+"rank": 39,
 "id": "2019GOKE01",
 "best": "2:16.36",
 "age": 60,
 "competition": 14315
 },
 {
-"rank": 39,
+"rank": 40,
 "id": "2019BLAC02",
 "best": "2:17.70",
 "competition": 8043
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2024FALA01",
 "best": "2:18.64",
 "competition": 17733
 },
 {
-"rank": 41,
+"rank": 42,
 "id": "2017BONI01",
 "best": "2:19.34",
 "competition": 17444
 },
 {
-"rank": 42,
+"rank": 43,
 "id": "2012HAMA02",
 "best": "2:20.20",
 "competition": 16124
 },
 {
-"rank": 43,
+"rank": 44,
 "id": "2013DEAR01",
 "best": "2:20.60",
 "competition": 15873
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2016POPO02",
 "best": "2:20.90",
 "competition": 4569
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2022CHAP01",
 "best": "2:21.01",
 "competition": 12757
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2019KUCA01",
 "best": "2:22.47",
 "age": 60,
 "competition": 18919
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2022MIHO01",
 "best": "2:22.64",
 "competition": 16495
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2018SANG01",
 "best": "2:23.44",
 "competition": 15990
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2017KITA01",
 "best": "2:25.55",
 "competition": 12657
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2025JENZ01",
 "best": "2:27.84",
 "competition": 18176
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2016FRIS02",
 "best": "2:28.93",
 "competition": 7750
 },
 {
-"rank": 52,
+"rank": 53,
 "id": "2022GRAY04",
 "best": "2:29.14",
 "competition": 16266
 },
 {
-"rank": 54,
+"rank": 55,
 "id": "2021DODS01",
 "best": "2:30.30",
 "competition": 13162
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2007YULH01",
 "best": "2:31.55",
 "competition": 10131
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2018GUTI13",
 "best": "2:32.66",
 "competition": 8250
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2024MARK03",
 "best": "2:33.44",
 "competition": 14897
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2023LEMO04",
 "best": "2:34.71",
 "competition": 18572
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2012PETR01",
 "best": "2:35.07",
 "competition": 17446
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2013COPP01",
 "best": "2:35.55",
 "competition": 15986
 },
 {
-"rank": 62,
+"rank": 63,
 "id": "2005THOM01",
 "best": "2:38.60",
 "competition": 2449
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2023LEES22",
 "best": "2:39.91",
 "competition": 18402
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2020JOHA02",
 "best": "2:40.67",
 "competition": 14781
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2012ANGD01",
 "best": "2:41.68",
 "competition": 14713
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2017THOR06",
 "best": "2:43.28",
 "competition": 12515
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2018MART35",
 "best": "2:43.70",
 "competition": 17236
 },
 {
-"rank": 68,
+"rank": 69,
 "id": "2019POLL04",
 "best": "2:45.00",
 "competition": 16657
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2017UEDA02",
 "best": "2:45.29",
 "competition": 16364
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2017FREG01",
 "best": "2:45.93",
 "competition": 18335
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2011BOIS01",
 "best": "2:47.52",
 "competition": 18718
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2022ALAZ01",
 "best": "2:47.64",
 "competition": 18295
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2018GILL07",
 "best": "2:50.12",
 "competition": 17002
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2024ORGE01",
 "best": "2:53.73",
 "competition": 18651
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2017DAOU01",
 "best": "2:54.78",
 "competition": 15631
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2023PUGH01",
 "best": "2:57.03",
 "competition": 13284
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2024ANDR35",
 "best": "2:57.71",
 "competition": 16924
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2023NABA01",
 "best": "2:59.73",
 "competition": 18035
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2023EHUR01",
 "best": "3:01.62",
 "competition": 18857
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2015HARR03",
 "best": "3:02.06",
 "competition": 13627
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2023MONE01",
 "best": "3:02.15",
 "age": 60,
 "competition": 17508
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2022STEE06",
 "best": "3:03.75",
 "competition": 12370
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2017BROW09",
 "best": "3:04.66",
 "competition": 5605
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2022COCC01",
 "best": "3:05.40",
 "competition": 12715
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2015TAYL04",
 "best": "3:05.69",
 "competition": 10447
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2021SPIE02",
 "best": "3:06.74",
 "competition": 12581
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2024LUIG02",
 "best": "3:07.76",
 "competition": 15136
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2024CLAR01",
 "best": "3:08.34",
 "competition": 17571
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2007OEYM01",
 "best": "3:08.35",
 "age": 60,
 "competition": 15876
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2021HUGO01",
 "best": "3:08.92",
 "age": 60,
 "competition": 13899
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2014PACE01",
 "best": "3:09.01",
 "competition": 12812
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2018COOK04",
 "best": "3:09.19",
 "age": 60,
 "competition": 18154
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2019RAND02",
 "best": "3:10.71",
 "competition": 12867
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2024PINT18",
 "best": "3:11.04",
 "competition": 18887
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2023NASA01",
 "best": "3:12.85",
 "competition": 16423
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2024SCHU10",
 "best": "3:15.23",
 "competition": 14476
 },
 {
-"rank": 99,
+"rank": 100,
 "id": "2024KONI03",
 "best": "3:15.39",
 "competition": 18361
 },
 {
-"rank": 100,
+"rank": 101,
 "id": "2026SUND05",
 "best": "3:19.39",
 "competition": 18713
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2013MESA01",
 "best": "3:20.30",
 "competition": 17639
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2008BERG04",
 "best": "3:20.76",
 "age": 70,
 "competition": 18295
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2019WAIT02",
 "best": "3:21.59",
 "competition": 15013
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2017ROSS10",
 "best": "3:23.97",
 "age": 60,
 "competition": 18476
 },
 {
-"rank": 105,
+"rank": 106,
 "id": "2017GEES01",
 "best": "3:24.57",
 "competition": 12865
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2019AGUE01",
 "best": "3:24.99",
 "competition": 9521
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2023DUBI01",
 "best": "3:25.90",
 "competition": 17868
 },
 {
-"rank": 108,
+"rank": 109,
 "id": "2007BERR01",
 "best": "3:27.18",
 "competition": 264
 },
 {
-"rank": 109,
+"rank": 110,
 "id": "2018BENN01",
 "best": "3:27.81",
 "age": 60,
 "competition": 15205
 },
 {
-"rank": 111,
+"rank": 112,
 "id": "2022STAN01",
 "best": "3:32.39",
 "competition": 17761
 },
 {
-"rank": 112,
+"rank": 113,
 "id": "2023DARM01",
 "best": "3:33.66",
 "competition": 15136
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2015GOSL01",
 "best": "3:34.85",
 "competition": 4855
 },
 {
-"rank": 114,
+"rank": 115,
 "id": "2024MUNO17",
 "best": "3:35.09",
 "competition": 18094
 },
 {
-"rank": 115,
+"rank": 116,
 "id": "2021CAPI01",
 "best": "3:36.94",
 "competition": 18391
 },
 {
-"rank": 116,
+"rank": 117,
 "id": "2023LEEJ22",
 "best": "3:39.46",
 "competition": 17881
 },
 {
-"rank": 117,
+"rank": 118,
 "id": "2025HARF03",
 "best": "3:40.20",
 "competition": 18583
 },
 {
-"rank": 118,
+"rank": 119,
 "id": "2015REYE08",
 "best": "3:43.12",
 "competition": 9204
 },
 {
-"rank": 119,
+"rank": 120,
 "id": "2022RORI01",
 "best": "3:45.63",
 "competition": 17267
 },
 {
-"rank": 120,
+"rank": 121,
 "id": "2023LIUJ12",
 "best": "3:52.30",
 "competition": 18563
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2018DECO03",
 "best": "3:52.90",
 "age": 60,
 "competition": 15136
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2013ANDE01",
 "best": "3:55.85",
 "competition": 5017
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2021FOJT01",
 "best": "3:57.25",
 "competition": 12239
 },
 {
-"rank": 124,
+"rank": 125,
 "id": "2024FOST07",
 "best": "3:58.64",
 "competition": 13923
 },
 {
-"rank": 125,
+"rank": 126,
 "id": "2017NOVA05",
 "best": "4:01.14",
 "competition": 15999
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2024FURR01",
 "best": "4:03.17",
 "competition": 18844
 },
 {
-"rank": 127,
+"rank": 128,
 "id": "2003MITT01",
 "best": "4:04.55",
 "competition": 181
 },
 {
-"rank": 128,
+"rank": 129,
 "id": "2022RUSH01",
 "best": "4:05.84",
 "competition": 13603
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2025GLOW01",
 "best": "4:06.53",
 "competition": 18570
 },
 {
-"rank": 130,
+"rank": 131,
 "id": "2025STUA02",
 "best": "4:09.01",
 "age": 70,
 "competition": 18919
 },
 {
-"rank": 131,
+"rank": 132,
 "id": "2006NORS01",
 "best": "4:16.00",
 "competition": 396
 },
 {
-"rank": 132,
+"rank": 133,
 "id": "2023BAYJ01",
 "best": "4:16.40",
 "competition": 17992
 },
 {
-"rank": 133,
+"rank": 134,
 "id": "2023LONG04",
 "best": "4:21.51",
 "age": 60,
 "competition": 16893
 },
 {
-"rank": 134,
+"rank": 135,
 "id": "2005ISHI01",
 "best": "4:23.56",
 "competition": 356
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2022REEH01",
 "best": "4:23.94",
 "competition": 11576
 },
 {
-"rank": 136,
+"rank": 137,
 "id": "2023KUIJ01",
 "best": "4:24.14",
 "age": 60,
 "competition": 14851
 },
 {
-"rank": 137,
+"rank": 138,
 "id": "2014RIEM01",
 "best": "4:24.32",
 "competition": 18332
 },
 {
-"rank": 138,
+"rank": 139,
 "id": "2015BEUK01",
 "best": "4:24.55",
 "competition": 15483
 },
 {
-"rank": 139,
+"rank": 140,
 "id": "2011SALA06",
 "best": "4:25.09",
 "age": 60,
 "competition": 12999
 },
 {
-"rank": 140,
+"rank": 141,
 "id": "2022AASE01",
 "best": "4:26.13",
 "age": 60,
 "competition": 17673
 },
 {
-"rank": 141,
+"rank": 142,
 "id": "2017CHAR16",
 "best": "4:29.17",
 "competition": 18008
 },
 {
-"rank": 142,
+"rank": 143,
 "id": "2015LIMA20",
 "best": "4:34.76",
 "age": 70,
 "competition": 17298
 },
 {
-"rank": 143,
+"rank": 144,
 "id": "2023RITT04",
 "best": "4:36.55",
 "competition": 13266
 },
 {
-"rank": 146,
+"rank": 147,
 "id": "2009JOHN07",
 "best": "4:39.81",
 "competition": 599
 },
 {
-"rank": 147,
+"rank": 148,
 "id": "2022LIMK02",
 "best": "4:42.41",
 "competition": 16716
 },
 {
-"rank": 148,
+"rank": 149,
 "id": "2024POTT03",
 "best": "4:44.46",
 "competition": 13266
 },
 {
-"rank": 149,
+"rank": 150,
 "id": "2021TELF01",
 "best": "4:46.10",
 "competition": 12810
 },
 {
-"rank": 150,
+"rank": 151,
 "id": "2018LAMU01",
 "best": "4:46.54",
 "competition": 12084
 },
 {
-"rank": 151,
+"rank": 152,
 "id": "2023SALV03",
 "best": "4:47.71",
 "competition": 15770
 },
 {
-"rank": 152,
+"rank": 153,
 "id": "2013BRAN01",
 "best": "4:52.65",
 "competition": 1249
 },
 {
-"rank": 153,
+"rank": 154,
 "id": "2017CREA01",
 "best": "4:58.26",
 "competition": 4318
 },
 {
-"rank": 154,
+"rank": 155,
 "id": "2024ITOM01",
 "best": "4:59.91",
 "age": 60,
 "competition": 16124
 },
 {
-"rank": 155,
+"rank": 156,
 "id": "2015REYN07",
 "best": "5:02.00",
 "competition": 6154
 },
 {
-"rank": 156,
+"rank": 157,
 "id": "2007DOUT01",
 "best": "5:23.14",
 "competition": 3960
 },
 {
-"rank": 157,
+"rank": 158,
 "id": "2016BROS02",
 "best": "5:28.02",
 "age": 60,
 "competition": 6335
 },
 {
-"rank": 158,
+"rank": 159,
 "id": "2024TOPO05",
 "best": "5:31.06",
 "age": 70,
 "competition": 18154
 },
 {
-"rank": 159,
+"rank": 160,
 "id": "2016BREW04",
 "best": "5:46.38",
 "competition": 17339
 },
 {
-"rank": 160,
+"rank": 161,
 "id": "2023SKJO02",
 "best": "5:47.31",
 "competition": 14010
 },
 {
-"rank": 161,
+"rank": 162,
 "id": "2006LOUI01",
 "best": "5:54.88",
 "competition": 659
 },
 {
-"rank": 162,
+"rank": 163,
 "id": "2018FOST04",
 "best": "6:00.01",
 "competition": 18185
 },
 {
-"rank": 163,
+"rank": 164,
 "id": "2003LARS01",
 "best": "6:05.28",
 "competition": 1506
 },
 {
-"rank": 164,
+"rank": 165,
 "id": "2025LEIB02",
 "best": "6:28.01",
 "age": 70,
 "competition": 14658
 },
 {
-"rank": 165,
+"rank": 166,
 "id": "2022KOGU01",
 "best": "6:39.80",
 "competition": 18276
 },
 {
-"rank": 166,
+"rank": 167,
 "id": "2023AZEV07",
 "best": "6:42.11",
 "competition": 15203
 },
 {
-"rank": 167,
+"rank": 168,
 "id": "2011CORM02",
 "best": "6:53.08",
 "competition": 2308
 },
 {
-"rank": 168,
+"rank": 169,
 "id": "2016BALA16",
 "best": "7:15.02",
 "competition": 18660
 },
 {
-"rank": 169,
+"rank": 170,
 "id": "2022STON02",
 "best": "7:26.66",
 "age": 70,
 "competition": 7713
 },
 {
-"rank": 172,
+"rank": 173,
 "id": "2024GRAC04",
 "best": "9:51.75",
 "competition": 18094
 },
 {
-"rank": 173,
+"rank": 174,
 "id": "2023REIN12",
 "best": "9:54.54",
 "age": 60,
 "competition": 18528
 },
 {
-"rank": 174,
+"rank": 175,
 "id": "2023MILL57",
 "best": "11:50.00",
 "age": 80,
@@ -69063,545 +69088,551 @@ rankings =
 },
 {
 "rank": 4,
+"id": "2016HOUG03",
+"best": "1:38.75",
+"competition": 18936
+},
+{
+"rank": 5,
 "id": "2011WRIG01",
 "best": "1:40.75",
 "competition": 12101
 },
 {
-"rank": 5,
+"rank": 6,
 "id": "2018BAUE04",
 "best": "1:51.50",
 "competition": 18274
 },
 {
-"rank": 6,
+"rank": 7,
 "id": "2010HEIL02",
 "best": "1:52.79",
 "competition": 18528
 },
 {
-"rank": 7,
+"rank": 8,
 "id": "2017ASMU01",
 "best": "1:56.06",
 "competition": 16543
 },
 {
-"rank": 8,
+"rank": 9,
 "id": "2023JOHN07",
 "best": "2:01.53",
 "competition": 13627
 },
 {
-"rank": 9,
+"rank": 10,
 "id": "2017TABA02",
 "best": "2:06.67",
 "competition": 15156
 },
 {
-"rank": 10,
+"rank": 11,
 "id": "2022HAUS03",
 "best": "2:07.36",
 "competition": 18652
 },
 {
-"rank": 11,
+"rank": 12,
 "id": "2015RIVE05",
 "best": "2:07.46",
 "competition": 7678
 },
 {
-"rank": 12,
+"rank": 13,
 "id": "2016AMBE02",
 "best": "2:09.37",
 "competition": 9977
 },
 {
-"rank": 13,
+"rank": 14,
 "id": "2017HESS02",
 "best": "2:11.17",
 "competition": 8948
 },
 {
-"rank": 14,
+"rank": 15,
 "id": "2007HUGH01",
 "best": "2:11.18",
 "age": 60,
 "competition": 10894
 },
 {
-"rank": 15,
+"rank": 16,
 "id": "2018SCHU17",
 "best": "2:13.98",
 "competition": 18528
 },
 {
-"rank": 16,
+"rank": 17,
 "id": "2023LEEY01",
 "best": "2:16.37",
 "competition": 16774
 },
 {
-"rank": 17,
+"rank": 18,
 "id": "2021RIED01",
 "best": "2:18.33",
 "competition": 14571
 },
 {
-"rank": 18,
+"rank": 19,
 "id": "2014VIGN02",
 "best": "2:18.72",
 "competition": 5368
 },
 {
-"rank": 20,
+"rank": 21,
 "id": "2012PLAC01",
 "best": "2:20.75",
 "competition": 14754
 },
 {
-"rank": 22,
+"rank": 23,
 "id": "2015KIMH04",
 "best": "2:22.33",
 "competition": 18649
 },
 {
-"rank": 23,
+"rank": 24,
 "id": "2018SACH03",
 "best": "2:22.53",
 "competition": 14422
 },
 {
-"rank": 24,
+"rank": 25,
 "id": "2021KAWA01",
 "best": "2:23.63",
 "competition": 16124
 },
 {
-"rank": 25,
+"rank": 26,
 "id": "2009TIRA01",
 "best": "2:24.88",
 "competition": 7993
 },
 {
-"rank": 26,
+"rank": 27,
 "id": "2012HAMA02",
 "best": "2:25.32",
 "competition": 16124
 },
 {
-"rank": 27,
+"rank": 28,
 "id": "2021DOYL02",
 "best": "2:25.95",
 "competition": 17857
 },
 {
-"rank": 28,
+"rank": 29,
 "id": "2015BOSW01",
 "best": "2:27.31",
 "competition": 12498
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2017BONI01",
 "best": "2:27.50",
 "competition": 17089
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2019BLAC02",
 "best": "2:27.67",
 "competition": 7820
 },
 {
-"rank": 31,
+"rank": 32,
 "id": "2022ERNS02",
 "best": "2:28.74",
 "competition": 18716
 },
 {
-"rank": 32,
+"rank": 33,
 "id": "2018SMIT42",
 "best": "2:30.43",
 "competition": 17371
 },
 {
-"rank": 33,
+"rank": 34,
 "id": "2018HOSH02",
 "best": "2:31.61",
 "competition": 12657
 },
 {
-"rank": 34,
+"rank": 35,
 "id": "2022FURS03",
 "best": "2:33.09",
 "competition": 18388
 },
 {
-"rank": 35,
+"rank": 36,
 "id": "2019GOKE01",
 "best": "2:33.68",
 "competition": 13859
 },
 {
-"rank": 36,
+"rank": 37,
 "id": "2019KUCA01",
 "best": "2:35.14",
 "age": 60,
 "competition": 18064
 },
 {
-"rank": 37,
+"rank": 38,
 "id": "2022CHAP01",
 "best": "2:36.66",
 "competition": 13083
 },
 {
-"rank": 38,
+"rank": 39,
 "id": "2017KITA01",
 "best": "2:41.33",
 "competition": 12657
 },
 {
-"rank": 39,
+"rank": 40,
 "id": "2007YULH01",
 "best": "2:42.26",
 "competition": 10676
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2011ZAKR01",
 "best": "2:42.38",
 "competition": 17090
 },
 {
-"rank": 41,
+"rank": 42,
 "id": "2013HUBH01",
 "best": "2:42.68",
 "competition": 8948
 },
 {
-"rank": 42,
+"rank": 43,
 "id": "2003DENN01",
 "best": "2:42.88",
 "competition": 6747
 },
 {
-"rank": 43,
+"rank": 44,
 "id": "2022GRAY04",
 "best": "2:43.84",
 "competition": 18651
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2013DEAR01",
 "best": "2:44.08",
 "competition": 15873
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2023LEMO04",
 "best": "2:47.31",
 "competition": 18572
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2024FALA01",
 "best": "2:47.40",
 "competition": 17733
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2022MIHO01",
 "best": "2:49.79",
 "competition": 16495
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2021DODS01",
 "best": "2:50.31",
 "competition": 12522
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2018SANG01",
 "best": "2:50.98",
 "competition": 12813
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2024MARK03",
 "best": "2:54.86",
 "competition": 14089
 },
 {
-"rank": 52,
+"rank": 53,
 "id": "2016FRIS02",
 "best": "2:56.01",
 "competition": 7750
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2018MART35",
 "best": "2:57.12",
 "competition": 17236
 },
 {
-"rank": 54,
+"rank": 55,
 "id": "2023SHAW10",
 "best": "2:57.97",
 "competition": 18887
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2023LEES22",
 "best": "2:59.20",
 "competition": 16537
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2022ALAZ01",
 "best": "3:03.04",
 "competition": 18295
 },
 {
-"rank": 57,
+"rank": 58,
 "id": "2024ANDR35",
 "best": "3:03.05",
 "competition": 16924
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2017DAOU01",
 "best": "3:04.52",
 "competition": 18335
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2013COPP01",
 "best": "3:05.60",
 "competition": 15986
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2020JOHA02",
 "best": "3:08.14",
 "competition": 14781
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2017THOR06",
 "best": "3:12.89",
 "competition": 12515
 },
 {
-"rank": 62,
+"rank": 63,
 "id": "2017FREG01",
 "best": "3:13.13",
 "competition": 18335
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2023PUGH01",
 "best": "3:14.37",
 "competition": 17033
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2017UEDA02",
 "best": "3:15.04",
 "competition": 16759
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2023EHUR01",
 "best": "3:16.51",
 "competition": 18857
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2023MONE01",
 "best": "3:19.25",
 "age": 60,
 "competition": 17508
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2011BOIS01",
 "best": "3:20.30",
 "competition": 18081
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2022COCC01",
 "best": "3:21.58",
 "competition": 12715
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2018GILL07",
 "best": "3:21.59",
 "competition": 17002
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2023NABA01",
 "best": "3:25.29",
 "competition": 14167
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2018COOK04",
 "best": "3:31.67",
 "age": 60,
 "competition": 18154
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2007OEYM01",
 "best": "3:34.35",
 "age": 60,
 "competition": 15876
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2021HUGO01",
 "best": "3:36.64",
 "age": 60,
 "competition": 10943
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2021SPIE02",
 "best": "3:36.95",
 "age": 60,
 "competition": 15883
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2017BROW09",
 "best": "3:40.47",
 "competition": 3891
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2015TAYL04",
 "best": "3:41.84",
 "competition": 9577
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2013MESA01",
 "best": "3:48.20",
 "competition": 17639
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2026SUND05",
 "best": "3:48.43",
 "competition": 18713
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2008BERG04",
 "best": "3:52.22",
 "age": 70,
 "competition": 18295
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2017GEES01",
 "best": "3:52.67",
 "competition": 12865
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2023DUBI01",
 "best": "3:54.30",
 "competition": 16216
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2013ANDE01",
 "best": "3:58.81",
 "competition": 5017
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2017ROSS10",
 "best": "3:59.05",
 "age": 60,
 "competition": 18476
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2024FOST07",
 "best": "4:20.28",
 "competition": 13923
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2014RIEM01",
 "best": "4:47.94",
 "competition": 18332
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2005ISHI01",
 "best": "4:53.69",
 "competition": 356
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2006NORS01",
 "best": "5:01.49",
 "competition": 646
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2007BERR01",
 "best": "5:11.17",
 "competition": 171
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2017CHAR16",
 "best": "5:39.58",
 "competition": 18008
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2024ITOM01",
 "best": "5:54.49",
 "age": 60,
 "competition": 16124
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2011SALA06",
 "best": "6:11.93",
 "age": 60,
 "competition": 9565
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2006LOUI01",
 "best": "6:57.42",
 "competition": 659
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2003LARS01",
 "best": "6:59.50",
 "competition": 1506
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2018FOST04",
 "best": "7:06.93",
 "competition": 18185
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2011CORM02",
 "best": "9:32.99",
 "competition": 1953
@@ -70029,66 +70060,66 @@ rankings =
 },
 {
 "rank": 45,
+"id": "2022HAUS03",
+"best": "3:29.25",
+"age": 50,
+"competition": 18936
+},
+{
+"rank": 46,
 "id": "2003LIDO01",
 "best": "3:31.52",
 "competition": 13719
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2014SUNG01",
 "best": "3:34.95",
 "competition": 5755
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2017LAWR04",
 "best": "3:35.39",
 "competition": 16180
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2008NIEL01",
 "best": "3:37.22",
 "competition": 15982
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2007HUGH01",
 "best": "3:37.48",
 "age": 60,
 "competition": 18664
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2010GRAC02",
 "best": "3:37.62",
 "competition": 16351
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2018SCHU17",
 "best": "3:40.67",
 "age": 50,
 "competition": 18528
 },
 {
-"rank": 52,
+"rank": 53,
 "id": "2023GOGL01",
 "best": "3:42.36",
 "competition": 18396
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2008COUR01",
 "best": "3:42.78",
 "competition": 1613
-},
-{
-"rank": 54,
-"id": "2022HAUS03",
-"best": "3:42.93",
-"age": 50,
-"competition": 18455
 },
 {
 "rank": 55,
@@ -70852,66 +70883,66 @@ rankings =
 },
 {
 "rank": 186,
+"id": "2024KONI03",
+"best": "5:53.74",
+"age": 50,
+"competition": 18936
+},
+{
+"rank": 187,
 "id": "2016GREE02",
 "best": "5:53.82",
 "competition": 8691
 },
 {
-"rank": 186,
+"rank": 187,
 "id": "2006PIRZ01",
 "best": "5:53.82",
 "competition": 6778
 },
 {
-"rank": 186,
+"rank": 187,
 "id": "2026MARZ06",
 "best": "5:53.82",
 "competition": 18528
 },
 {
-"rank": 190,
+"rank": 191,
 "id": "2013MORA10",
 "best": "5:56.82",
 "competition": 3977
 },
 {
-"rank": 191,
+"rank": 192,
 "id": "2024BUTL01",
 "best": "5:58.06",
 "competition": 17869
 },
 {
-"rank": 192,
+"rank": 193,
 "id": "2018SANG01",
 "best": "5:58.14",
 "age": 50,
 "competition": 15990
 },
 {
-"rank": 193,
+"rank": 194,
 "id": "2021HOLE01",
 "best": "5:58.31",
 "competition": 13748
 },
 {
-"rank": 194,
+"rank": 195,
 "id": "2018CUME02",
 "best": "5:58.82",
 "competition": 6597
 },
 {
-"rank": 195,
+"rank": 196,
 "id": "2021HUGO01",
 "best": "5:58.87",
 "age": 60,
 "competition": 10463
-},
-{
-"rank": 196,
-"id": "2024KONI03",
-"best": "6:01.80",
-"age": 50,
-"competition": 17154
 },
 {
 "rank": 197,
@@ -71562,559 +71593,565 @@ rankings =
 },
 {
 "rank": 4,
+"id": "2016HOUG03",
+"best": "3:02.60",
+"competition": 18936
+},
+{
+"rank": 5,
 "id": "2018BAUE04",
 "best": "3:05.05",
 "competition": 16133
 },
 {
-"rank": 5,
+"rank": 6,
 "id": "2003BRUC01",
 "best": "3:17.61",
 "competition": 6338
 },
 {
-"rank": 6,
+"rank": 7,
 "id": "2017TABA02",
 "best": "3:22.95",
 "competition": 17057
 },
 {
-"rank": 7,
+"rank": 8,
 "id": "2010HEIL02",
 "best": "3:23.71",
 "competition": 12982
 },
 {
-"rank": 8,
+"rank": 9,
 "id": "2017ASMU01",
 "best": "3:25.06",
 "competition": 17816
 },
 {
-"rank": 9,
+"rank": 10,
+"id": "2022HAUS03",
+"best": "3:29.25",
+"competition": 18936
+},
+{
+"rank": 11,
 "id": "2007HUGH01",
 "best": "3:37.48",
 "age": 60,
 "competition": 18664
 },
 {
-"rank": 10,
+"rank": 12,
 "id": "2018SCHU17",
 "best": "3:40.67",
 "competition": 18528
 },
 {
-"rank": 11,
-"id": "2022HAUS03",
-"best": "3:42.93",
-"competition": 18455
-},
-{
-"rank": 12,
+"rank": 13,
 "id": "2016AMBE02",
 "best": "3:50.99",
 "competition": 18491
 },
 {
-"rank": 13,
+"rank": 14,
 "id": "2017HESS02",
 "best": "3:54.02",
 "competition": 9129
 },
 {
-"rank": 14,
+"rank": 15,
 "id": "2012HAMA02",
 "best": "4:01.12",
 "competition": 16124
 },
 {
-"rank": 15,
+"rank": 16,
 "id": "2023JOHN07",
 "best": "4:03.02",
 "competition": 17131
 },
 {
-"rank": 16,
+"rank": 17,
 "id": "2019KUCA01",
 "best": "4:08.36",
 "age": 60,
 "competition": 18312
 },
 {
-"rank": 17,
+"rank": 18,
 "id": "2023LEEY01",
 "best": "4:10.64",
 "competition": 17266
 },
 {
-"rank": 18,
+"rank": 19,
 "id": "2019GOKE01",
 "best": "4:10.82",
 "age": 60,
 "competition": 16447
 },
 {
-"rank": 19,
+"rank": 20,
 "id": "2013HUBH01",
 "best": "4:14.53",
 "competition": 8948
 },
 {
-"rank": 20,
+"rank": 21,
 "id": "2021RIED01",
 "best": "4:18.48",
 "competition": 17382
 },
 {
-"rank": 21,
+"rank": 22,
 "id": "2014VIGN02",
 "best": "4:22.77",
 "competition": 5368
 },
 {
-"rank": 22,
+"rank": 23,
 "id": "2018SACH03",
 "best": "4:24.45",
 "competition": 14422
 },
 {
-"rank": 23,
+"rank": 24,
 "id": "2022FURS03",
 "best": "4:27.24",
 "competition": 15209
 },
 {
-"rank": 24,
+"rank": 25,
 "id": "2021DODS01",
 "best": "4:27.28",
 "competition": 13774
 },
 {
-"rank": 25,
+"rank": 26,
 "id": "2018SMIT42",
 "best": "4:32.66",
 "competition": 17853
 },
 {
-"rank": 26,
+"rank": 27,
 "id": "2012PLAC01",
 "best": "4:35.14",
 "competition": 9665
 },
 {
-"rank": 27,
+"rank": 28,
 "id": "2024MARK03",
 "best": "4:36.49",
 "competition": 17745
 },
 {
-"rank": 28,
+"rank": 29,
 "id": "2011ZAKR01",
 "best": "4:37.02",
 "competition": 17090
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2021DOYL02",
 "best": "4:38.29",
 "competition": 13541
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2023NABA01",
 "best": "4:40.82",
 "competition": 16523
 },
 {
-"rank": 31,
+"rank": 32,
 "id": "2015KIMH04",
 "best": "4:41.20",
 "competition": 16305
 },
 {
-"rank": 33,
+"rank": 34,
 "id": "2018HOSH02",
 "best": "4:44.97",
 "competition": 15224
 },
 {
-"rank": 34,
+"rank": 35,
 "id": "2013DEAR01",
 "best": "4:47.47",
 "competition": 14346
 },
 {
-"rank": 35,
+"rank": 36,
 "id": "2025JENZ01",
 "best": "4:48.86",
 "competition": 18176
 },
 {
-"rank": 36,
+"rank": 37,
 "id": "2012PETR01",
 "best": "4:49.76",
 "competition": 14857
 },
 {
-"rank": 37,
+"rank": 38,
 "id": "2017BONI01",
 "best": "4:51.61",
 "competition": 17444
 },
 {
-"rank": 38,
+"rank": 39,
 "id": "2017KITA01",
 "best": "4:53.87",
 "competition": 17476
 },
 {
-"rank": 39,
+"rank": 40,
 "id": "2009TIRA01",
 "best": "4:56.64",
 "competition": 7900
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2021KAWA01",
 "best": "5:00.47",
 "competition": 16124
 },
 {
-"rank": 41,
+"rank": 42,
 "id": "2015GOSL01",
 "best": "5:07.76",
 "competition": 5074
 },
 {
-"rank": 42,
+"rank": 43,
 "id": "2007YULH01",
 "best": "5:10.43",
 "competition": 13743
 },
 {
-"rank": 43,
+"rank": 44,
 "id": "2024FALA01",
 "best": "5:11.80",
 "competition": 17567
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2015BOSW01",
 "best": "5:11.99",
 "competition": 12716
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2005THOM01",
 "best": "5:12.90",
 "competition": 2449
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2022MIHO01",
 "best": "5:13.30",
 "competition": 18081
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2016FRIS02",
 "best": "5:14.81",
 "competition": 11576
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2017UEDA02",
 "best": "5:20.16",
 "competition": 17476
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2015RIVE05",
 "best": "5:38.26",
 "competition": 4994
 },
 {
-"rank": 52,
+"rank": 53,
 "id": "2013COPP01",
 "best": "5:44.25",
 "competition": 15124
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2024ANDR35",
 "best": "5:52.38",
 "competition": 16924
 },
 {
-"rank": 54,
+"rank": 55,
+"id": "2024KONI03",
+"best": "5:53.74",
+"competition": 18936
+},
+{
+"rank": 56,
 "id": "2018SANG01",
 "best": "5:58.14",
 "competition": 15990
 },
 {
-"rank": 55,
+"rank": 57,
 "id": "2021HUGO01",
 "best": "5:58.87",
 "age": 60,
 "competition": 10463
 },
 {
-"rank": 56,
-"id": "2024KONI03",
-"best": "6:01.80",
-"competition": 17154
-},
-{
-"rank": 57,
+"rank": 58,
 "id": "2017DAOU01",
 "best": "6:09.42",
 "competition": 15631
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2023DUBI01",
 "best": "6:09.80",
 "competition": 17989
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2018COOK04",
 "best": "6:10.15",
 "age": 60,
 "competition": 18093
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2020JOHA02",
 "best": "6:12.82",
 "competition": 13796
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2013MESA01",
 "best": "6:16.88",
 "competition": 17639
 },
 {
-"rank": 62,
+"rank": 63,
 "id": "2017BROW09",
 "best": "6:22.97",
 "competition": 5605
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2023PUGH01",
 "best": "6:28.82",
 "competition": 14315
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2019WAIT02",
 "best": "6:30.34",
 "competition": 17275
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2003LEEJ01",
 "best": "6:33.27",
 "competition": 18266
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2021SPIE02",
 "best": "6:37.84",
 "age": 60,
 "competition": 14851
 },
 {
-"rank": 68,
+"rank": 69,
 "id": "2024FOST07",
 "best": "6:47.91",
 "competition": 13923
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2023DARM01",
 "best": "6:53.45",
 "competition": 15136
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2018GILL07",
 "best": "6:56.49",
 "competition": 17002
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2017ROSS10",
 "best": "7:00.35",
 "competition": 16824
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2003DENN01",
 "best": "7:01.31",
 "age": 60,
 "competition": 10976
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2008BERG04",
 "best": "7:19.04",
 "age": 70,
 "competition": 17499
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2021FOJT01",
 "best": "7:23.83",
 "age": 60,
 "competition": 18865
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2025STUA02",
 "best": "7:30.28",
 "age": 70,
 "competition": 18312
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2018MART35",
 "best": "7:35.43",
 "competition": 17236
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2024CLAR01",
 "best": "7:49.94",
 "competition": 16571
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2023EHUR01",
 "best": "7:51.99",
 "competition": 18543
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2006NORS01",
 "best": "8:00.28",
 "competition": 1554
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2022AASE01",
 "best": "8:12.89",
 "competition": 11668
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2015LIMA20",
 "best": "8:16.07",
 "age": 70,
 "competition": 17298
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2023LIUJ12",
 "best": "8:26.08",
 "competition": 17285
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2017NOVA05",
 "best": "8:36.06",
 "competition": 15524
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2022RORI01",
 "best": "8:37.56",
 "competition": 17267
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2007BERR01",
 "best": "8:57.06",
 "competition": 260
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2017FIND02",
 "best": "8:57.45",
 "competition": 17154
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2023RITT04",
 "best": "8:57.88",
 "competition": 14463
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2017GEES01",
 "best": "9:30.94",
 "competition": 8284
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2024MUNO17",
 "best": "9:39.25",
 "competition": 17752
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2024POTT03",
 "best": "9:54.61",
 "competition": 14009
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2023LONG04",
 "best": "11:18.00",
 "age": 60,
 "competition": 16893
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2014RIEM01",
 "best": "11:25.00",
 "competition": 17190
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2022MEZL01",
 "best": "11:28.00",
 "competition": 17267
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2022LIMK02",
 "best": "11:49.00",
 "competition": 13688
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2017CHAR16",
 "best": "13:12.00",
 "competition": 17533
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2011CORM02",
 "best": "16:08.00",
 "competition": 2350
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2024TOPO05",
 "best": "20:59.00",
 "age": 70,
 "competition": 15594
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2023MILL57",
 "best": "25:49.00",
 "age": 80,
@@ -72627,53 +72664,53 @@ rankings =
 },
 {
 "rank": 52,
+"id": "2022HAUS03",
+"best": "3:59.39",
+"age": 50,
+"competition": 18936
+},
+{
+"rank": 53,
 "id": "2018DUBI04",
 "best": "4:00.22",
 "competition": 17578
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2014GOME07",
 "best": "4:02.09",
 "competition": 10128
 },
 {
-"rank": 54,
+"rank": 55,
 "id": "2023BEDO03",
 "best": "4:03.81",
 "competition": 16812
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2010GRAC02",
 "best": "4:04.72",
 "competition": 16351
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2023RATH05",
 "best": "4:04.79",
 "competition": 18394
 },
 {
-"rank": 57,
+"rank": 58,
 "id": "2023KUSA03",
 "best": "4:05.54",
 "competition": 17476
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2007HUGH01",
 "best": "4:06.70",
 "age": 60,
 "competition": 18664
-},
-{
-"rank": 59,
-"id": "2022HAUS03",
-"best": "4:06.94",
-"age": 50,
-"competition": 18455
 },
 {
 "rank": 60,
@@ -73530,338 +73567,344 @@ rankings =
 },
 {
 "rank": 4,
+"id": "2016HOUG03",
+"best": "3:19.35",
+"competition": 18936
+},
+{
+"rank": 5,
 "id": "2018BAUE04",
 "best": "3:22.98",
 "competition": 17458
 },
 {
-"rank": 5,
+"rank": 6,
 "id": "2003BRUC01",
 "best": "3:32.45",
 "competition": 4878
 },
 {
-"rank": 6,
+"rank": 7,
 "id": "2017ASMU01",
 "best": "3:46.98",
 "competition": 16924
 },
 {
-"rank": 7,
+"rank": 8,
 "id": "2010HEIL02",
 "best": "3:49.86",
 "competition": 18081
 },
 {
-"rank": 8,
+"rank": 9,
 "id": "2018SCHU17",
 "best": "3:53.21",
 "competition": 18528
 },
 {
-"rank": 9,
+"rank": 10,
 "id": "2017TABA02",
 "best": "3:54.86",
 "competition": 17897
 },
 {
-"rank": 10,
+"rank": 11,
+"id": "2022HAUS03",
+"best": "3:59.39",
+"competition": 18936
+},
+{
+"rank": 12,
 "id": "2007HUGH01",
 "best": "4:06.70",
 "age": 60,
 "competition": 18664
 },
 {
-"rank": 11,
-"id": "2022HAUS03",
-"best": "4:06.94",
-"competition": 18455
-},
-{
-"rank": 12,
+"rank": 13,
 "id": "2017HESS02",
 "best": "4:08.00",
 "competition": 8948
 },
 {
-"rank": 13,
+"rank": 14,
 "id": "2023LEEY01",
 "best": "4:23.52",
 "competition": 16537
 },
 {
-"rank": 14,
+"rank": 15,
 "id": "2019GOKE01",
 "best": "4:27.32",
 "age": 60,
 "competition": 16447
 },
 {
-"rank": 15,
+"rank": 16,
 "id": "2021RIED01",
 "best": "4:35.40",
 "competition": 14615
 },
 {
-"rank": 16,
+"rank": 17,
 "id": "2023JOHN07",
 "best": "4:38.25",
 "competition": 16553
 },
 {
-"rank": 17,
+"rank": 18,
 "id": "2012HAMA02",
 "best": "4:45.00",
 "competition": 17476
 },
 {
-"rank": 18,
+"rank": 19,
 "id": "2022FURS03",
 "best": "4:46.60",
 "competition": 14135
 },
 {
-"rank": 19,
+"rank": 20,
 "id": "2011ZAKR01",
 "best": "4:48.36",
 "competition": 17090
 },
 {
-"rank": 20,
+"rank": 21,
 "id": "2018SMIT42",
 "best": "4:49.54",
 "competition": 17853
 },
 {
-"rank": 21,
+"rank": 22,
 "id": "2018SACH03",
 "best": "4:49.61",
 "competition": 11758
 },
 {
-"rank": 22,
+"rank": 23,
 "id": "2017KITA01",
 "best": "4:55.79",
 "competition": 17476
 },
 {
-"rank": 23,
+"rank": 24,
 "id": "2025JENZ01",
 "best": "4:57.36",
 "competition": 18176
 },
 {
-"rank": 24,
+"rank": 25,
 "id": "2024MARK03",
 "best": "4:57.64",
 "competition": 18168
 },
 {
-"rank": 25,
+"rank": 26,
 "id": "2018HOSH02",
 "best": "5:01.08",
 "competition": 15224
 },
 {
-"rank": 27,
+"rank": 28,
 "id": "2013HUBH01",
 "best": "5:01.65",
 "competition": 5890
 },
 {
-"rank": 28,
+"rank": 29,
 "id": "2019KUCA01",
 "best": "5:02.68",
 "age": 60,
 "competition": 18312
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2012PLAC01",
 "best": "5:04.00",
 "competition": 16812
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2021KAWA01",
 "best": "5:08.49",
 "competition": 16124
 },
 {
-"rank": 31,
+"rank": 32,
 "id": "2012PETR01",
 "best": "5:10.00",
 "competition": 14857
 },
 {
-"rank": 32,
+"rank": 33,
 "id": "2021DOYL02",
 "best": "5:16.89",
 "competition": 13541
 },
 {
-"rank": 33,
+"rank": 34,
 "id": "2024FALA01",
 "best": "5:20.17",
 "competition": 17567
 },
 {
-"rank": 34,
+"rank": 35,
 "id": "2015BOSW01",
 "best": "5:29.02",
 "competition": 12716
 },
 {
-"rank": 35,
+"rank": 36,
 "id": "2022MIHO01",
 "best": "5:30.22",
 "competition": 18081
 },
 {
-"rank": 36,
+"rank": 37,
 "id": "2021DODS01",
 "best": "5:31.92",
 "competition": 11857
 },
 {
-"rank": 37,
+"rank": 38,
 "id": "2017UEDA02",
 "best": "5:36.12",
 "competition": 17476
 },
 {
-"rank": 38,
+"rank": 39,
 "id": "2023NABA01",
 "best": "5:47.56",
 "competition": 16523
 },
 {
-"rank": 39,
+"rank": 40,
 "id": "2007YULH01",
 "best": "5:48.32",
 "competition": 13743
 },
 {
-"rank": 41,
+"rank": 42,
 "id": "2013COPP01",
 "best": "6:16.93",
 "competition": 15124
 },
 {
-"rank": 42,
+"rank": 43,
 "id": "2021HUGO01",
 "best": "6:17.72",
 "age": 60,
 "competition": 10463
 },
 {
-"rank": 43,
+"rank": 44,
 "id": "2018COOK04",
 "best": "6:20.30",
 "age": 60,
 "competition": 18093
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2018SANG01",
 "best": "6:21.93",
 "competition": 15990
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2015GOSL01",
 "best": "6:29.14",
 "competition": 5945
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2013MESA01",
 "best": "6:32.53",
 "competition": 17639
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2024KONI03",
 "best": "6:49.39",
 "competition": 18041
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2023PUGH01",
 "best": "6:50.80",
 "competition": 14315
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2017BROW09",
 "best": "6:54.60",
 "competition": 5605
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2021SPIE02",
 "best": "7:02.03",
 "age": 60,
 "competition": 16279
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2023DUBI01",
 "best": "7:04.67",
 "competition": 17578
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2017DAOU01",
 "best": "7:05.43",
 "competition": 15631
 },
 {
-"rank": 54,
+"rank": 55,
 "id": "2023DARM01",
 "best": "7:28.88",
 "competition": 15870
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2008BERG04",
 "best": "7:47.62",
 "age": 70,
 "competition": 17499
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2019WAIT02",
 "best": "7:52.78",
 "competition": 17275
 },
 {
-"rank": 57,
+"rank": 58,
 "id": "2023EHUR01",
 "best": "7:57.04",
 "competition": 18543
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2017ROSS10",
 "best": "8:22.10",
 "age": 60,
 "competition": 18433
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2022AASE01",
 "best": "8:23.98",
 "competition": 11668
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2020JOHA02",
 "best": "8:40.06",
 "competition": 9244
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2017NOVA05",
 "best": "9:10.26",
 "competition": 12490
@@ -74721,16 +74764,16 @@ rankings =
 },
 {
 "rank": 127,
+"id": "2022SCHA03",
+"best": "8:02.64",
+"competition": 18936
+},
+{
+"rank": 128,
 "id": "2007YULH01",
 "best": "8:02.95",
 "age": 50,
 "competition": 9289
-},
-{
-"rank": 128,
-"id": "2022SCHA03",
-"best": "8:04.48",
-"competition": 18652
 },
 {
 "rank": 129,
@@ -75469,458 +75512,464 @@ rankings =
 },
 {
 "rank": 4,
+"id": "2016HOUG03",
+"best": "4:35.28",
+"competition": 18936
+},
+{
+"rank": 5,
 "id": "2016AMBE02",
 "best": "4:57.00",
 "competition": 9677
 },
 {
-"rank": 5,
+"rank": 6,
 "id": "2018BAUE04",
 "best": "4:59.47",
 "competition": 14615
 },
 {
-"rank": 6,
+"rank": 7,
 "id": "2010HEIL02",
 "best": "5:02.00",
 "competition": 14279
 },
 {
-"rank": 7,
+"rank": 8,
 "id": "2018SCHU17",
 "best": "5:17.04",
 "competition": 18528
 },
 {
-"rank": 8,
+"rank": 9,
 "id": "2017ASMU01",
 "best": "5:18.88",
 "competition": 16924
 },
 {
-"rank": 9,
+"rank": 10,
 "id": "2017HESS02",
 "best": "5:25.58",
 "competition": 8948
 },
 {
-"rank": 10,
+"rank": 11,
 "id": "2017TABA02",
 "best": "5:27.73",
 "competition": 17057
 },
 {
-"rank": 11,
+"rank": 12,
 "id": "2007HUGH01",
 "best": "5:50.78",
 "age": 60,
 "competition": 18664
 },
 {
-"rank": 12,
+"rank": 13,
 "id": "2003BRUC01",
 "best": "5:53.60",
 "competition": 12981
 },
 {
-"rank": 13,
+"rank": 14,
 "id": "2012HAMA02",
 "best": "6:09.06",
 "competition": 16124
 },
 {
-"rank": 14,
+"rank": 15,
 "id": "2014VIGN02",
 "best": "6:17.02",
 "competition": 5207
 },
 {
-"rank": 15,
+"rank": 16,
 "id": "2013HUBH01",
 "best": "6:22.65",
 "competition": 7958
 },
 {
-"rank": 16,
+"rank": 17,
 "id": "2012PLAC01",
 "best": "6:23.99",
 "competition": 7436
 },
 {
-"rank": 17,
+"rank": 18,
 "id": "2024MARK03",
 "best": "6:28.38",
 "competition": 14899
 },
 {
-"rank": 18,
+"rank": 19,
 "id": "2023LEEY01",
 "best": "6:37.82",
 "competition": 17477
 },
 {
-"rank": 19,
+"rank": 20,
 "id": "2022FURS03",
 "best": "6:38.61",
 "competition": 18081
 },
 {
-"rank": 20,
+"rank": 21,
 "id": "2022HAUS03",
 "best": "6:41.42",
 "competition": 18361
 },
 {
-"rank": 21,
+"rank": 22,
 "id": "2018SACH03",
 "best": "6:45.94",
 "competition": 14422
 },
 {
-"rank": 22,
+"rank": 23,
 "id": "2015KIMH04",
 "best": "6:48.74",
 "competition": 17477
 },
 {
-"rank": 23,
+"rank": 24,
 "id": "2021RIED01",
 "best": "6:48.93",
 "competition": 14615
 },
 {
-"rank": 24,
+"rank": 25,
 "id": "2011ZAKR01",
 "best": "6:50.14",
 "competition": 17090
 },
 {
-"rank": 25,
+"rank": 26,
 "id": "2023JOHN07",
 "best": "6:54.32",
 "competition": 15583
 },
 {
-"rank": 26,
+"rank": 27,
 "id": "2019GOKE01",
 "best": "6:55.23",
 "age": 60,
 "competition": 18441
 },
 {
-"rank": 27,
+"rank": 28,
 "id": "2025JENZ01",
 "best": "7:00.99",
 "competition": 18176
 },
 {
-"rank": 28,
+"rank": 29,
 "id": "2018HOSH02",
 "best": "7:16.75",
 "competition": 14238
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2021DODS01",
 "best": "7:24.52",
 "competition": 12522
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2019KUCA01",
 "best": "7:27.75",
 "age": 60,
 "competition": 17358
 },
 {
-"rank": 31,
+"rank": 32,
 "id": "2021KAWA01",
 "best": "7:37.87",
 "competition": 14238
 },
 {
-"rank": 32,
+"rank": 33,
 "id": "2007YULH01",
 "best": "8:02.95",
 "competition": 9289
 },
 {
-"rank": 33,
+"rank": 34,
 "id": "2017KITA01",
 "best": "8:07.86",
 "competition": 14238
 },
 {
-"rank": 34,
+"rank": 35,
 "id": "2022MIHO01",
 "best": "8:12.23",
 "competition": 18081
 },
 {
-"rank": 35,
+"rank": 36,
 "id": "2012PETR01",
 "best": "8:17.54",
 "competition": 14857
 },
 {
-"rank": 36,
+"rank": 37,
 "id": "2021DOYL02",
 "best": "8:20.23",
 "competition": 12412
 },
 {
-"rank": 37,
+"rank": 38,
 "id": "2023NABA01",
 "best": "8:21.01",
 "competition": 17440
 },
 {
-"rank": 38,
+"rank": 39,
 "id": "2005THOM01",
 "best": "8:27.68",
 "competition": 2449
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2016FRIS02",
 "best": "8:32.44",
 "competition": 11576
 },
 {
-"rank": 41,
+"rank": 42,
 "id": "2024ANDR35",
 "best": "8:39.11",
 "competition": 17872
 },
 {
-"rank": 42,
+"rank": 43,
 "id": "2013DEAR01",
 "best": "8:40.88",
 "competition": 16280
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2015BOSW01",
 "best": "8:42.32",
 "competition": 11081
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2018SMIT42",
 "best": "8:42.41",
 "competition": 10581
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2018GILL07",
 "best": "8:50.80",
 "competition": 16559
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2013BRAN01",
 "best": "8:52.66",
 "competition": 1249
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2017BONI01",
 "best": "9:05.81",
 "competition": 16346
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2015GOSL01",
 "best": "9:12.67",
 "competition": 5074
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2017BROW09",
 "best": "9:25.17",
 "competition": 5265
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2021HUGO01",
 "best": "9:26.49",
 "age": 60,
 "competition": 12114
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2017DAOU01",
 "best": "9:33.84",
 "competition": 18376
 },
 {
-"rank": 54,
+"rank": 55,
 "id": "2023PUGH01",
 "best": "9:41.60",
 "competition": 14315
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2024LUIG02",
 "best": "9:42.61",
 "competition": 15136
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2024FALA01",
 "best": "9:46.67",
 "competition": 16523
 },
 {
-"rank": 57,
+"rank": 58,
 "id": "2015RIVE05",
 "best": "9:57.19",
 "competition": 3970
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2023DARM01",
 "best": "10:28.00",
 "competition": 15136
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2023LONG04",
 "best": "10:34.00",
 "age": 60,
 "competition": 16893
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2018COOK04",
 "best": "10:34.00",
 "age": 60,
 "competition": 18093
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2020JOHA02",
 "best": "10:50.00",
 "competition": 15364
 },
 {
-"rank": 62,
+"rank": 63,
 "id": "2022COCC01",
 "best": "10:56.00",
 "competition": 12715
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2024KONI03",
 "best": "11:05.00",
 "competition": 15474
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2008BERG04",
 "best": "11:08.00",
 "age": 70,
 "competition": 17499
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2013MESA01",
 "best": "11:25.00",
 "competition": 17639
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2018MART35",
 "best": "11:33.00",
 "competition": 17236
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2023DUBI01",
 "best": "11:42.00",
 "competition": 17442
 },
 {
-"rank": 68,
+"rank": 69,
 "id": "2022AASE01",
 "best": "11:57.00",
 "competition": 10032
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2024FOST07",
 "best": "12:32.00",
 "competition": 13923
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2017NOVA05",
 "best": "13:26.00",
 "competition": 13134
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2024FURR01",
 "best": "13:36.00",
 "competition": 18603
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2007BERR01",
 "best": "14:03.00",
 "competition": 264
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2024POTT03",
 "best": "14:25.00",
 "competition": 14009
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2025STUA02",
 "best": "14:31.00",
 "age": 70,
 "competition": 16401
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2022RORI01",
 "best": "14:52.00",
 "competition": 17267
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2022LIMK02",
 "best": "14:56.00",
 "competition": 16375
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2021SPIE02",
 "best": "15:10.00",
 "competition": 14060
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2006NORS01",
 "best": "17:24.00",
 "competition": 271
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2014RIEM01",
 "best": "18:46.00",
 "competition": 17190
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2011CORM02",
 "best": "19:41.00",
 "competition": 2350
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2024TOPO05",
 "best": "21:38.00",
 "age": 70,
@@ -77675,41 +77724,41 @@ rankings =
 },
 {
 "rank": 84,
+"id": "2024ROSE02",
+"best": "1:53.04",
+"competition": 18946
+},
+{
+"rank": 85,
 "id": "2014SUNG01",
 "best": "1:53.30",
 "age": 50,
 "competition": 17645
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2012PLAC01",
 "best": "1:56.39",
 "age": 50,
 "competition": 14180
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2012LOET01",
 "best": "1:58.38",
 "competition": 13540
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2024ESPI15",
 "best": "1:59.51",
 "competition": 16701
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2023KUSA03",
 "best": "2:00.14",
 "competition": 18382
-},
-{
-"rank": 91,
-"id": "2024ROSE02",
-"best": "2:00.70",
-"competition": 18719
 },
 {
 "rank": 92,
@@ -78898,439 +78947,445 @@ rankings =
 },
 {
 "rank": 18,
+"id": "2016HOUG03",
+"best": "1:32.23",
+"competition": 18936
+},
+{
+"rank": 19,
 "id": "2015ADAM03",
 "best": "1:33.32",
 "competition": 8290
 },
 {
-"rank": 19,
+"rank": 20,
 "id": "2012HAMA02",
 "best": "1:33.93",
 "competition": 16848
 },
 {
-"rank": 20,
+"rank": 21,
 "id": "2017KITA01",
 "best": "1:34.26",
 "competition": 11835
 },
 {
-"rank": 21,
+"rank": 22,
 "id": "2015HARR03",
 "best": "1:35.18",
 "competition": 10948
 },
 {
-"rank": 22,
+"rank": 23,
 "id": "2007LUTH01",
 "best": "1:36.28",
 "competition": 2070
 },
 {
-"rank": 23,
+"rank": 24,
 "id": "2019GOFF01",
 "best": "1:38.54",
 "age": 60,
 "competition": 11143
 },
 {
-"rank": 24,
+"rank": 25,
 "id": "2011ZAKR01",
 "best": "1:41.18",
 "competition": 9943
 },
 {
-"rank": 25,
+"rank": 26,
 "id": "2018BAUE04",
 "best": "1:41.23",
 "competition": 18589
 },
 {
-"rank": 26,
+"rank": 27,
 "id": "2014SUNG01",
 "best": "1:53.30",
 "competition": 17645
 },
 {
-"rank": 27,
+"rank": 28,
 "id": "2012PLAC01",
 "best": "1:56.39",
 "competition": 14180
 },
 {
-"rank": 28,
+"rank": 29,
 "id": "2023LEEY01",
 "best": "2:04.73",
 "competition": 18508
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2016CHOW03",
 "best": "2:05.42",
 "age": 60,
 "competition": 16158
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2022FURS03",
 "best": "2:10.45",
 "competition": 16919
 },
 {
-"rank": 31,
+"rank": 32,
 "id": "2024STRO05",
 "best": "2:10.60",
 "competition": 18216
 },
 {
-"rank": 32,
+"rank": 33,
 "id": "2018SACH03",
 "best": "2:12.75",
 "age": 60,
 "competition": 17267
 },
 {
-"rank": 33,
+"rank": 34,
 "id": "2024ORGE01",
 "best": "2:14.30",
 "competition": 16629
 },
 {
-"rank": 34,
+"rank": 35,
 "id": "2013HUBH01",
 "best": "2:14.77",
 "competition": 7958
 },
 {
-"rank": 35,
+"rank": 36,
 "id": "2018SEMO01",
 "best": "2:17.01",
 "competition": 17879
 },
 {
-"rank": 36,
+"rank": 37,
 "id": "2024SEHO01",
 "best": "2:19.06",
 "competition": 11399
 },
 {
-"rank": 37,
+"rank": 38,
 "id": "2017ROSS10",
 "best": "2:19.65",
 "competition": 9531
 },
 {
-"rank": 38,
+"rank": 39,
 "id": "2013ANDE01",
 "best": "2:25.20",
 "competition": 7449
 },
 {
-"rank": 39,
+"rank": 40,
 "id": "2018SCHU17",
 "best": "2:26.62",
 "competition": 17126
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2021XUMI01",
 "best": "2:28.92",
 "competition": 18105
 },
 {
-"rank": 41,
+"rank": 42,
 "id": "2009TIRA01",
 "best": "2:29.72",
 "competition": 8250
 },
 {
-"rank": 42,
+"rank": 43,
 "id": "2018SMIT42",
 "best": "2:32.12",
 "competition": 15340
 },
 {
-"rank": 43,
+"rank": 44,
 "id": "2016KRUE03",
 "best": "2:34.13",
 "competition": 10798
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2020JOHA02",
 "best": "2:35.15",
 "age": 60,
 "competition": 17212
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2021DODS01",
 "best": "2:38.37",
 "competition": 15197
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2008MATS04",
 "best": "2:52.70",
 "competition": 5056
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2015REYN07",
 "best": "2:59.29",
 "competition": 6154
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2015KIMH04",
 "best": "3:04.89",
 "competition": 17881
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2018PARI11",
 "best": "3:07.35",
 "age": 60,
 "competition": 10247
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2019BLAC02",
 "best": "3:10.17",
 "competition": 12410
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2022HUIC01",
 "best": "3:23.23",
 "competition": 18828
 },
 {
-"rank": 52,
+"rank": 53,
 "id": "2021HUGO01",
 "best": "3:26.96",
 "age": 60,
 "competition": 16278
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2015BOSW01",
 "best": "3:32.15",
 "competition": 8727
 },
 {
-"rank": 54,
+"rank": 55,
 "id": "2018SALM01",
 "best": "3:33.64",
 "competition": 9021
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2021CAPI01",
 "best": "3:34.74",
 "competition": 17085
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2021TELF01",
 "best": "3:37.35",
 "competition": 16044
 },
 {
-"rank": 57,
+"rank": 58,
 "id": "2025BURS02",
 "best": "3:45.24",
 "competition": 16899
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2018TAHO01",
 "best": "3:57.81",
 "competition": 17468
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2014RIBA01",
 "best": "4:13.64",
 "competition": 17082
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2005VALD02",
 "best": "4:20.43",
 "competition": 1108
 },
 {
-"rank": 62,
+"rank": 63,
 "id": "2022MIHO01",
 "best": "4:45.01",
 "competition": 17083
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2023DARM01",
 "best": "4:53.98",
 "competition": 17852
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2015GOSL01",
 "best": "5:06.88",
 "competition": 4855
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2024QUIN29",
 "best": "5:09.15",
 "competition": 15362
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2013MESA01",
 "best": "5:16.59",
 "competition": 15170
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2024HELL02",
 "best": "5:20.69",
 "competition": 13090
 },
 {
-"rank": 68,
+"rank": 69,
 "id": "2019HWEE01",
 "best": "5:42.33",
 "competition": 14075
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2022LIMK02",
 "best": "5:45.74",
 "competition": 16810
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2006NORS01",
 "best": "6:01.84",
 "competition": 337
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2023PRUV01",
 "best": "6:12.22",
 "competition": 15525
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2005AKUZ01",
 "best": "6:17.47",
 "competition": 3164
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2009MONT01",
 "best": "6:24.77",
 "competition": 1297
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2005WOIT01",
 "best": "6:35.01",
 "competition": 14731
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2022GRAY04",
 "best": "6:52.18",
 "competition": 10876
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2019MORA23",
 "best": "7:10.14",
 "competition": 18867
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2009JOHN07",
 "best": "7:39.80",
 "competition": 1162
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2006LOUI01",
 "best": "7:57.87",
 "competition": 1674
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2004MCGA01",
 "best": "8:43.22",
 "competition": 66
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2024KONI03",
 "best": "8:58.41",
 "competition": 14484
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2016BALA16",
 "best": "9:14.01",
 "competition": 18430
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2017ENGE03",
 "best": "9:16.00",
 "competition": 12698
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2006SANT01",
 "best": "9:44.84",
 "competition": 4109
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2019KUCA01",
 "best": "9:46.47",
 "age": 60,
 "competition": 18025
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2017HESS02",
 "best": "10:22.00",
 "competition": 12982
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2006MATH01",
 "best": "10:46.00",
 "competition": 2517
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2024LUIG02",
 "best": "11:31.00",
 "competition": 15870
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2017DAOU01",
 "best": "11:33.00",
 "competition": 17508
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2023LIUJ12",
 "best": "12:29.00",
 "competition": 17297
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2005TOMO01",
 "best": "13:55.00",
 "age": 80,
@@ -81197,6 +81252,13 @@ rankings =
 },
 {
 "rank": 124,
+"id": "2016HOUG03",
+"best": "41",
+"age": 50,
+"competition": 18936
+},
+{
+"rank": 124,
 "id": "2008CARA01",
 "best": "41",
 "competition": 6486
@@ -81228,171 +81290,165 @@ rankings =
 "competition": 16174
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2014BERN02",
 "best": "42",
 "competition": 14756
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2015KIMH04",
 "best": "42",
 "age": 50,
 "competition": 17797
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2023GRAS03",
 "best": "42",
 "competition": 16378
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2024ORGE01",
 "best": "42",
 "competition": 15402
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2024BUTL01",
 "best": "42",
 "competition": 17869
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2015CLAR13",
 "best": "42",
 "age": 60,
 "competition": 16469
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2010SHEF01",
 "best": "43",
 "competition": 16185
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2003BARR01",
 "best": "43",
 "competition": 1030
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2015PLOW01",
 "best": "43",
 "competition": 4059
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2010HEIL02",
 "best": "43",
 "competition": 1555
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2016ESCR01",
 "best": "43",
 "competition": 4437
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2022KOTO01",
 "best": "43",
 "competition": 13177
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2011YOSH01",
 "best": "43",
 "competition": 6514
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2023NASA01",
 "best": "43",
 "age": 50,
 "competition": 16088
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2018HUTT01",
 "best": "43",
 "competition": 9356
 },
 {
-"rank": 144,
-"id": "2016HOUG03",
-"best": "44",
-"competition": 18314
-},
-{
-"rank": 144,
+"rank": 145,
 "id": "2017REZH01",
 "best": "44",
 "competition": 6715
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2023FROH03",
 "best": "44",
 "age": 50,
 "competition": 17052
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2020JOHN02",
 "best": "44",
 "competition": 9063
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2004STEE01",
 "best": "44",
 "age": 50,
 "competition": 9
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2020JOHA02",
 "best": "44",
 "age": 60,
 "competition": 18235
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2023BAMB02",
 "best": "44",
 "competition": 11920
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2017UEDA02",
 "best": "44",
 "age": 50,
 "competition": 18802
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2021JOKE01",
 "best": "44",
 "competition": 12505
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2022HEIN06",
 "best": "44",
 "competition": 15053
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2017THOR06",
 "best": "44",
 "age": 50,
 "competition": 17816
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2023LEEY01",
 "best": "44",
 "age": 50,
@@ -82251,6 +82307,12 @@ rankings =
 },
 {
 "rank": 41,
+"id": "2016HOUG03",
+"best": "41",
+"competition": 18936
+},
+{
+"rank": 41,
 "id": "2005KOSE01",
 "best": "41",
 "competition": 13812
@@ -82268,274 +82330,274 @@ rankings =
 "competition": 16174
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2015KIMH04",
 "best": "42",
 "competition": 17797
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2015CLAR13",
 "best": "42",
 "age": 60,
 "competition": 16469
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2023NASA01",
 "best": "43",
 "competition": 16088
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2023FROH03",
 "best": "44",
 "competition": 17052
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2004STEE01",
 "best": "44",
 "competition": 9
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2020JOHA02",
 "best": "44",
 "age": 60,
 "competition": 18235
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2017UEDA02",
 "best": "44",
 "competition": 18802
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2017THOR06",
 "best": "44",
 "competition": 17816
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2023LEEY01",
 "best": "44",
 "competition": 17797
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2016ESCR01",
 "best": "45",
 "competition": 5736
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2022FURS03",
 "best": "45",
 "competition": 14902
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2026SUND05",
 "best": "46",
 "competition": 18713
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2013DEAR01",
 "best": "46",
 "competition": 11806
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2019KUCA01",
 "best": "46",
 "age": 60,
 "competition": 15171
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2005THOM01",
 "best": "46",
 "competition": 2449
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2017TABA02",
 "best": "47",
 "competition": 14739
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2018SACH03",
 "best": "47",
 "competition": 12441
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2005VANH02",
 "best": "47",
 "competition": 1282
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2018SMIT42",
 "best": "49",
 "competition": 8604
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2023ALBR03",
 "best": "49",
 "age": 60,
 "competition": 17775
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2019IWAS01",
 "best": "49",
 "age": 60,
 "competition": 16953
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2024TOPO05",
 "best": "49",
 "age": 70,
 "competition": 18777
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2022RORI01",
 "best": "50",
 "competition": 15521
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2019SLES02",
 "best": "50",
 "competition": 14344
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2019GOKE01",
 "best": "51",
 "age": 60,
 "competition": 16299
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2017CHAR16",
 "best": "51",
 "competition": 17534
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2016BREW04",
 "best": "51",
 "competition": 17534
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2021DOYL02",
 "best": "51",
 "competition": 14947
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2017BONI01",
 "best": "52",
 "competition": 17089
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2012HAMA02",
 "best": "53",
 "competition": 16953
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2019BLAC02",
 "best": "55",
 "competition": 9111
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2022HUIC01",
 "best": "57",
 "competition": 12617
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2017NOVA05",
 "best": "58",
 "competition": 16115
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2008BERG04",
 "best": "58",
 "age": 60,
 "competition": 4654
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2023AZEV07",
 "best": "58",
 "competition": 18061
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2021SPIE02",
 "best": "58",
 "competition": 9939
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2018HOSH02",
 "best": "60",
 "competition": 15027
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2023LEMO04",
 "best": "60",
 "competition": 18522
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2024FALA01",
 "best": "61",
 "competition": 16215
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2022AASE01",
 "best": "65",
 "age": 60,
 "competition": 17599
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2023PUGH01",
 "best": "67",
 "competition": 12661
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2007BERR01",
 "best": "69",
 "competition": 171
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2016CHOW03",
 "best": "69",
 "competition": 4027
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2022JEHA01",
 "best": "71",
 "competition": 13987
@@ -84857,33 +84919,33 @@ rankings =
 },
 {
 "rank": 120,
+"id": "2006STAD01",
+"best": "30.77",
+"competition": 18936
+},
+{
+"rank": 121,
 "id": "2023KUSA03",
 "best": "31.21",
 "competition": 17974
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2015HETI01",
 "best": "31.32",
 "competition": 2490
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2023GOGL01",
 "best": "31.38",
 "competition": 18396
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2017MARI16",
 "best": "31.39",
 "competition": 14305
-},
-{
-"rank": 124,
-"id": "2006STAD01",
-"best": "31.53",
-"competition": 18361
 },
 {
 "rank": 125,
@@ -86649,108 +86711,108 @@ rankings =
 "competition": 10774
 },
 {
-"rank": 450,
+"rank": 449,
+"id": "2026MICH04",
+"best": "1:30.21",
+"competition": 18936
+},
+{
+"rank": 451,
 "id": "2025ERBE01",
 "best": "1:30.40",
 "competition": 17317
 },
 {
-"rank": 451,
+"rank": 452,
 "id": "2010ANDE01",
 "best": "1:30.54",
 "competition": 3654
 },
 {
-"rank": 452,
+"rank": 453,
 "id": "2003MITT01",
 "best": "1:32.77",
 "age": 50,
 "competition": 181
 },
 {
-"rank": 453,
+"rank": 454,
 "id": "2004ZIJD01",
 "best": "1:33.46",
 "competition": 224
 },
 {
-"rank": 454,
+"rank": 455,
 "id": "2008BRUN01",
 "best": "1:34.22",
 "competition": 197
 },
 {
-"rank": 456,
+"rank": 457,
 "id": "2024TOPO05",
 "best": "1:35.83",
 "age": 70,
 "competition": 16487
 },
 {
-"rank": 457,
+"rank": 458,
 "id": "2025STUA02",
 "best": "1:36.38",
 "age": 70,
 "competition": 17744
 },
 {
-"rank": 459,
+"rank": 460,
 "id": "2018GRAG01",
 "best": "1:38.30",
 "competition": 6338
 },
 {
-"rank": 460,
+"rank": 461,
 "id": "2023BOHO01",
 "best": "1:39.87",
 "competition": 18154
 },
 {
-"rank": 461,
+"rank": 462,
 "id": "2017MENE02",
 "best": "1:40.36",
 "age": 50,
 "competition": 12860
 },
 {
-"rank": 464,
+"rank": 465,
 "id": "2009NEEL01",
 "best": "1:40.51",
 "age": 60,
 "competition": 5554
 },
 {
-"rank": 465,
+"rank": 466,
 "id": "2012RONK01",
 "best": "1:40.74",
 "age": 50,
 "competition": 18585
 },
 {
-"rank": 466,
+"rank": 467,
 "id": "2024JIAN23",
 "best": "1:41.67",
 "competition": 18878
 },
 {
-"rank": 467,
+"rank": 468,
 "id": "2009ARSI01",
 "best": "1:43.40",
 "age": 50,
 "competition": 1138
 },
 {
-"rank": 468,
+"rank": 469,
 "id": "2019KANA02",
 "best": "1:45.44",
 "age": 50,
 "competition": 10325
-},
-{
-"rank": 469,
-"id": "2026MICH04",
-"best": "1:46.43",
-"competition": 18514
 },
 {
 "rank": 470,
@@ -87545,314 +87607,320 @@ rankings =
 },
 {
 "rank": 101,
+"id": "2016HOUG03",
+"best": "55.23",
+"competition": 18936
+},
+{
+"rank": 102,
 "id": "2005VALD02",
 "best": "55.41",
 "competition": 292
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2023LEMO04",
 "best": "55.50",
 "competition": 18572
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2003LEEJ01",
 "best": "55.91",
 "competition": 18691
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2023SKJO02",
 "best": "56.36",
 "competition": 15040
 },
 {
-"rank": 105,
+"rank": 106,
 "id": "2021FOJT01",
 "best": "56.38",
 "age": 60,
 "competition": 18338
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2018SMIT42",
 "best": "56.69",
 "competition": 11486
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2008BERG04",
 "best": "58.97",
 "age": 70,
 "competition": 17810
 },
 {
-"rank": 108,
+"rank": 109,
 "id": "2004MASA01",
 "best": "1:00.59",
 "competition": 1480
 },
 {
-"rank": 109,
+"rank": 110,
 "id": "2018YOOS01",
 "best": "1:02.25",
 "competition": 17083
 },
 {
-"rank": 110,
+"rank": 111,
 "id": "2017DAOU01",
 "best": "1:03.01",
 "competition": 7784
 },
 {
-"rank": 111,
+"rank": 112,
 "id": "2023ALBR03",
 "best": "1:05.71",
 "age": 60,
 "competition": 18872
 },
 {
-"rank": 111,
+"rank": 112,
 "id": "2015ADAM03",
 "best": "1:05.71",
 "competition": 8453
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2023VALV04",
 "best": "1:06.73",
 "competition": 17893
 },
 {
-"rank": 114,
+"rank": 115,
 "id": "2023LONG04",
 "best": "1:07.54",
 "age": 60,
 "competition": 17002
 },
 {
-"rank": 115,
+"rank": 116,
 "id": "2024ITOM01",
 "best": "1:08.67",
 "age": 60,
 "competition": 15032
 },
 {
-"rank": 116,
+"rank": 117,
 "id": "2003LARS01",
 "best": "1:10.61",
 "competition": 2086
 },
 {
-"rank": 117,
+"rank": 118,
 "id": "2005ISHI01",
 "best": "1:10.63",
 "competition": 405
 },
 {
-"rank": 119,
+"rank": 120,
 "id": "2018GILD01",
 "best": "1:11.13",
 "competition": 5369
 },
 {
-"rank": 120,
+"rank": 121,
 "id": "2022KUCA01",
 "best": "1:12.21",
 "age": 60,
 "competition": 18144
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2025HARF03",
 "best": "1:12.35",
 "competition": 18213
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2022ALAZ01",
 "best": "1:13.99",
 "competition": 18357
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2005GUST02",
 "best": "1:16.63",
 "competition": 2611
 },
 {
-"rank": 124,
+"rank": 125,
 "id": "2023PRUV01",
 "best": "1:17.17",
 "competition": 17333
 },
 {
-"rank": 125,
+"rank": 126,
 "id": "2015PEPP01",
 "best": "1:18.90",
 "competition": 2562
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2007DOUT01",
 "best": "1:19.17",
 "competition": 5829
 },
 {
-"rank": 127,
+"rank": 128,
 "id": "2014JUNH01",
 "best": "1:21.22",
 "competition": 11043
 },
 {
-"rank": 128,
+"rank": 129,
 "id": "2023PUGH01",
 "best": "1:21.71",
 "competition": 16761
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2017CREA01",
 "best": "1:21.82",
 "competition": 4058
 },
 {
-"rank": 130,
+"rank": 131,
 "id": "2023JALK02",
 "best": "1:25.57",
 "competition": 17605
 },
 {
-"rank": 131,
+"rank": 132,
 "id": "2017CHAR16",
 "best": "1:26.24",
 "competition": 12209
 },
 {
-"rank": 132,
+"rank": 133,
 "id": "2023LIUJ12",
 "best": "1:26.31",
 "competition": 17285
 },
 {
-"rank": 133,
+"rank": 134,
 "id": "2023MCCO18",
 "best": "1:27.32",
 "age": 60,
 "competition": 18319
 },
 {
-"rank": 134,
+"rank": 135,
 "id": "2024MUNO17",
 "best": "1:28.15",
 "competition": 18828
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2022PEDE02",
 "best": "1:29.03",
 "competition": 9002
 },
 {
-"rank": 136,
+"rank": 137,
 "id": "2003MITT01",
 "best": "1:32.77",
 "competition": 181
 },
 {
-"rank": 137,
+"rank": 138,
 "id": "2024TOPO05",
 "best": "1:35.83",
 "age": 70,
 "competition": 16487
 },
 {
-"rank": 138,
+"rank": 139,
 "id": "2025STUA02",
 "best": "1:36.38",
 "age": 70,
 "competition": 17744
 },
 {
-"rank": 139,
+"rank": 140,
 "id": "2017MENE02",
 "best": "1:40.36",
 "competition": 12860
 },
 {
-"rank": 141,
+"rank": 142,
 "id": "2009NEEL01",
 "best": "1:40.51",
 "age": 60,
 "competition": 5554
 },
 {
-"rank": 142,
+"rank": 143,
 "id": "2012RONK01",
 "best": "1:40.74",
 "competition": 18585
 },
 {
-"rank": 143,
+"rank": 144,
 "id": "2009ARSI01",
 "best": "1:43.40",
 "competition": 1138
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2019KANA02",
 "best": "1:45.44",
 "competition": 10325
 },
 {
-"rank": 145,
+"rank": 146,
 "id": "2023MILL57",
 "best": "1:54.04",
 "age": 80,
 "competition": 17145
 },
 {
-"rank": 147,
+"rank": 148,
 "id": "2022JEHA01",
 "best": "2:17.92",
 "age": 60,
 "competition": 18469
 },
 {
-"rank": 149,
+"rank": 150,
 "id": "2022AASE01",
 "best": "2:38.46",
 "competition": 9462
 },
 {
-"rank": 150,
+"rank": 151,
 "id": "2024GRAC04",
 "best": "2:45.85",
 "competition": 18223
 },
 {
-"rank": 152,
+"rank": 153,
 "id": "2017HOZS01",
 "best": "3:16.44",
 "competition": 5061
 },
 {
-"rank": 154,
+"rank": 155,
 "id": "2022STON02",
 "best": "3:20.32",
 "age": 70,
 "competition": 7713
 },
 {
-"rank": 157,
+"rank": 158,
 "id": "2015LEVI01",
 "best": "5:40.05",
 "age": 60,
 "competition": 2492
 },
 {
-"rank": 158,
+"rank": 159,
 "id": "2009SING03",
 "best": "5:43.13",
 "age": 60,
@@ -88668,115 +88736,115 @@ rankings =
 },
 {
 "rank": 86,
+"id": "2006STAD01",
+"best": "34.73",
+"competition": 18936
+},
+{
+"rank": 87,
 "id": "2016PETE06",
 "best": "34.84",
 "competition": 5430
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "1982PETR01",
 "best": "34.90",
 "age": 50,
 "competition": 1139
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2021MILD01",
 "best": "35.13",
 "competition": 15884
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2013COPP01",
 "best": "35.19",
 "competition": 5180
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2016LASC01",
 "best": "35.37",
 "competition": 6509
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2021MAHU01",
 "best": "35.53",
 "age": 50,
 "competition": 7290
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2003POCH01",
 "best": "35.61",
 "competition": 4364
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2017SOLE01",
 "best": "35.75",
 "competition": 15867
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2023KAYD01",
 "best": "36.14",
 "competition": 17839
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2006GALE01",
 "best": "36.15",
 "competition": 5083
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2023MONE01",
 "best": "36.36",
 "age": 60,
 "competition": 18250
 },
 {
-"rank": 99,
+"rank": 100,
 "id": "2010POLJ01",
 "best": "36.44",
 "competition": 1015
 },
 {
-"rank": 100,
+"rank": 101,
 "id": "2016LECO01",
 "best": "36.73",
 "competition": 16258
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2021CAPI01",
 "best": "36.79",
 "age": 50,
 "competition": 15136
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2014UGGL01",
 "best": "36.82",
 "competition": 9854
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2013CISN01",
 "best": "37.01",
 "competition": 18321
 },
 {
-"rank": 105,
+"rank": 106,
 "id": "2016COUL01",
 "best": "37.10",
 "competition": 6823
-},
-{
-"rank": 106,
-"id": "2006STAD01",
-"best": "37.15",
-"competition": 18361
 },
 {
 "rank": 107,
@@ -93213,297 +93281,297 @@ rankings =
 },
 {
 "rank": 315,
+"id": "2024SCHW04",
+"best": "17.67",
+"competition": 18936
+},
+{
+"rank": 316,
 "id": "2025OURO01",
 "best": "17.68",
 "competition": 15876
 },
 {
-"rank": 316,
+"rank": 317,
 "id": "2017JANS02",
 "best": "17.71",
 "competition": 7449
 },
 {
-"rank": 317,
+"rank": 318,
 "id": "2022SILV07",
 "best": "17.73",
 "competition": 10189
 },
 {
-"rank": 318,
+"rank": 319,
 "id": "2024MARC11",
 "best": "17.96",
 "competition": 17121
 },
 {
-"rank": 319,
+"rank": 320,
 "id": "2018SMIT42",
 "best": "17.98",
 "age": 50,
 "competition": 12323
 },
 {
-"rank": 320,
+"rank": 321,
 "id": "2022AMIE01",
 "best": "18.02",
 "competition": 8027
 },
 {
-"rank": 320,
+"rank": 321,
 "id": "2024WARR09",
 "best": "18.02",
 "competition": 13429
 },
 {
-"rank": 322,
+"rank": 323,
 "id": "2017THOR06",
 "best": "18.04",
 "age": 50,
 "competition": 10143
 },
 {
-"rank": 323,
+"rank": 324,
 "id": "2023NASA01",
 "best": "18.07",
 "age": 50,
 "competition": 17477
 },
 {
-"rank": 324,
+"rank": 325,
 "id": "2024ZOKP01",
 "best": "18.14",
 "competition": 16216
 },
 {
-"rank": 325,
+"rank": 326,
 "id": "2023KIRS02",
 "best": "18.25",
 "age": 50,
 "competition": 17083
 },
 {
-"rank": 326,
+"rank": 327,
 "id": "2026NELS07",
 "best": "18.33",
 "competition": 17069
 },
 {
-"rank": 327,
+"rank": 328,
 "id": "2025LEEJ30",
 "best": "18.39",
 "competition": 18411
 },
 {
-"rank": 328,
+"rank": 329,
 "id": "2010FEUE02",
 "best": "18.46",
 "competition": 1088
 },
 {
-"rank": 329,
+"rank": 330,
 "id": "2022GALL03",
 "best": "18.61",
 "competition": 18575
 },
 {
-"rank": 330,
+"rank": 331,
 "id": "2018FOST04",
 "best": "18.64",
 "age": 50,
 "competition": 14861
 },
 {
-"rank": 331,
+"rank": 332,
 "id": "2004LUIS03",
 "best": "18.67",
 "age": 50,
 "competition": 4384
 },
 {
-"rank": 332,
+"rank": 333,
 "id": "2007OEYM01",
 "best": "18.72",
 "age": 60,
 "competition": 17669
 },
 {
-"rank": 334,
+"rank": 335,
 "id": "2026REMO01",
 "best": "18.83",
 "competition": 17298
 },
 {
-"rank": 335,
+"rank": 336,
 "id": "2025STUA02",
 "best": "18.87",
 "age": 70,
 "competition": 18919
 },
 {
-"rank": 336,
+"rank": 337,
 "id": "2025CLIN01",
 "best": "18.89",
 "competition": 16810
 },
 {
-"rank": 337,
+"rank": 338,
 "id": "2022REEH01",
 "best": "18.95",
 "age": 50,
 "competition": 14848
 },
 {
-"rank": 338,
+"rank": 339,
 "id": "2022RORI01",
 "best": "19.06",
 "competition": 9447
 },
 {
-"rank": 339,
+"rank": 340,
 "id": "2022GIBB03",
 "best": "19.07",
 "competition": 17826
 },
 {
-"rank": 339,
+"rank": 340,
 "id": "2024HOST04",
 "best": "19.07",
 "age": 50,
 "competition": 18283
 },
 {
-"rank": 341,
+"rank": 342,
 "id": "2012HAMA02",
 "best": "19.08",
 "age": 50,
 "competition": 18351
 },
 {
-"rank": 342,
+"rank": 343,
 "id": "2025TAKA04",
 "best": "19.16",
 "competition": 16364
 },
 {
-"rank": 343,
+"rank": 344,
 "id": "2024MCEL02",
 "best": "19.31",
 "competition": 13952
 },
 {
-"rank": 344,
+"rank": 345,
 "id": "2022EYLE01",
 "best": "19.33",
 "competition": 17652
 },
 {
-"rank": 345,
+"rank": 346,
 "id": "2013MESA01",
 "best": "19.43",
 "age": 50,
 "competition": 15547
 },
 {
-"rank": 346,
+"rank": 347,
 "id": "2022HAUS03",
 "best": "19.50",
 "age": 50,
 "competition": 18091
 },
 {
-"rank": 347,
+"rank": 348,
 "id": "2026GJES01",
 "best": "19.63",
 "competition": 17431
 },
 {
-"rank": 348,
+"rank": 349,
 "id": "2006PIRZ01",
 "best": "19.66",
 "competition": 5748
 },
 {
-"rank": 349,
+"rank": 350,
 "id": "2022BORG04",
 "best": "19.70",
 "age": 50,
 "competition": 12560
 },
 {
-"rank": 349,
+"rank": 350,
 "id": "2017ROSS10",
 "best": "19.70",
 "age": 50,
 "competition": 12153
 },
 {
-"rank": 351,
+"rank": 352,
 "id": "2013STEP04",
 "best": "19.74",
 "competition": 15445
 },
 {
-"rank": 352,
+"rank": 353,
 "id": "2023WAMA01",
 "best": "19.77",
 "competition": 14370
 },
 {
-"rank": 353,
+"rank": 354,
 "id": "2003LIDO01",
 "best": "19.80",
 "competition": 13429
 },
 {
-"rank": 354,
+"rank": 355,
 "id": "2012PLAC01",
 "best": "19.91",
 "age": 50,
 "competition": 10029
 },
 {
-"rank": 356,
+"rank": 357,
 "id": "2022DIAS04",
 "best": "20.04",
 "competition": 12883
 },
 {
-"rank": 357,
+"rank": 358,
 "id": "2011LUCI01",
 "best": "20.08",
 "competition": 5753
 },
 {
-"rank": 358,
+"rank": 359,
 "id": "2008BERG04",
 "best": "20.16",
 "age": 70,
 "competition": 17350
 },
 {
-"rank": 359,
+"rank": 360,
 "id": "2025VIDA01",
 "best": "20.17",
 "competition": 17325
 },
 {
-"rank": 359,
+"rank": 360,
 "id": "2003LEEJ01",
 "best": "20.17",
 "age": 50,
 "competition": 18266
 },
 {
-"rank": 361,
+"rank": 362,
 "id": "2008MERL01",
 "best": "20.19",
 "competition": 13128
-},
-{
-"rank": 362,
-"id": "2024SCHW04",
-"best": "20.25",
-"competition": 18716
 },
 {
 "rank": 363,
@@ -95256,866 +95324,872 @@ rankings =
 },
 {
 "rank": 75,
+"id": "2016HOUG03",
+"best": "13.78",
+"competition": 18936
+},
+{
+"rank": 76,
 "id": "2022FURS03",
 "best": "13.93",
 "competition": 17933
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2018SCHU17",
 "best": "14.04",
 "competition": 15889
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2023PARK57",
 "best": "14.11",
 "competition": 18545
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2018SACH03",
 "best": "14.19",
 "competition": 12734
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2023PRUV01",
 "best": "14.21",
 "competition": 17852
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2024FALA01",
 "best": "14.40",
 "competition": 15214
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2021KAWA01",
 "best": "14.40",
 "competition": 14238
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2019WAIT02",
 "best": "14.48",
 "competition": 11992
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2022CAMP23",
 "best": "14.62",
 "competition": 16824
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2019KUND02",
 "best": "14.63",
 "competition": 18338
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2003BRUC01",
 "best": "14.81",
 "competition": 15660
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2023TIMM04",
 "best": "15.20",
 "competition": 15728
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2022BERG01",
 "best": "15.22",
 "competition": 11881
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2022ERNS02",
 "best": "15.27",
 "competition": 18716
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2018COOK04",
 "best": "15.30",
 "age": 60,
 "competition": 16934
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2013HUBH01",
 "best": "15.34",
 "competition": 7958
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2025KEND04",
 "best": "15.35",
 "competition": 17069
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2023BURN01",
 "best": "15.36",
 "competition": 14183
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2024TOPO05",
 "best": "15.41",
 "age": 70,
 "competition": 18715
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2017HART11",
 "best": "15.42",
 "age": 60,
 "competition": 9130
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2023PUGH01",
 "best": "15.61",
 "competition": 16384
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2018HOSH02",
 "best": "15.62",
 "competition": 14238
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2012DESM01",
 "best": "15.77",
 "competition": 18573
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2019PFEI01",
 "best": "15.77",
 "competition": 10101
 },
 {
-"rank": 99,
+"rank": 100,
 "id": "2024GROP01",
 "best": "16.15",
 "competition": 15307
 },
 {
-"rank": 100,
+"rank": 101,
 "id": "2025PAST01",
 "best": "16.27",
 "competition": 17270
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2025MCLA01",
 "best": "16.45",
 "competition": 17844
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2014RIEM01",
 "best": "16.80",
 "competition": 18892
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2022RUSH01",
 "best": "16.83",
 "competition": 16048
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2025GABE01",
 "best": "16.89",
 "competition": 16572
 },
 {
-"rank": 105,
+"rank": 106,
 "id": "2017UEDA02",
 "best": "16.99",
 "competition": 18351
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2003LARS01",
 "best": "17.03",
 "competition": 1850
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2019ALSH04",
 "best": "17.03",
 "competition": 15339
 },
 {
-"rank": 108,
+"rank": 109,
 "id": "2024NEAL03",
 "best": "17.12",
 "competition": 16486
 },
 {
-"rank": 109,
+"rank": 110,
 "id": "2015RIVE05",
 "best": "17.15",
 "competition": 3894
 },
 {
-"rank": 110,
+"rank": 111,
 "id": "2019AGUE01",
 "best": "17.28",
 "competition": 14388
 },
 {
-"rank": 111,
+"rank": 112,
 "id": "2024COCH04",
 "best": "17.36",
 "competition": 17652
 },
 {
-"rank": 112,
+"rank": 113,
 "id": "2016BREW04",
 "best": "17.48",
 "competition": 16307
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2018SMIT42",
 "best": "17.98",
 "competition": 12323
 },
 {
-"rank": 114,
+"rank": 115,
 "id": "2017THOR06",
 "best": "18.04",
 "competition": 10143
 },
 {
-"rank": 115,
+"rank": 116,
 "id": "2023NASA01",
 "best": "18.07",
 "competition": 17477
 },
 {
-"rank": 116,
+"rank": 117,
 "id": "2023KIRS02",
 "best": "18.25",
 "competition": 17083
 },
 {
-"rank": 117,
+"rank": 118,
 "id": "2018FOST04",
 "best": "18.64",
 "competition": 14861
 },
 {
-"rank": 118,
+"rank": 119,
 "id": "2004LUIS03",
 "best": "18.67",
 "competition": 4384
 },
 {
-"rank": 119,
+"rank": 120,
 "id": "2007OEYM01",
 "best": "18.72",
 "age": 60,
 "competition": 17669
 },
 {
-"rank": 120,
+"rank": 121,
 "id": "2025STUA02",
 "best": "18.87",
 "age": 70,
 "competition": 18919
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2022REEH01",
 "best": "18.95",
 "competition": 14848
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2024HOST04",
 "best": "19.07",
 "competition": 18283
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2012HAMA02",
 "best": "19.08",
 "competition": 18351
 },
 {
-"rank": 124,
+"rank": 125,
 "id": "2013MESA01",
 "best": "19.43",
 "competition": 15547
 },
 {
-"rank": 125,
+"rank": 126,
 "id": "2022HAUS03",
 "best": "19.50",
 "competition": 18091
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2022BORG04",
 "best": "19.70",
 "competition": 12560
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2017ROSS10",
 "best": "19.70",
 "competition": 12153
 },
 {
-"rank": 128,
+"rank": 129,
 "id": "2012PLAC01",
 "best": "19.91",
 "competition": 10029
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2008BERG04",
 "best": "20.16",
 "age": 70,
 "competition": 17350
 },
 {
-"rank": 130,
+"rank": 131,
 "id": "2003LEEJ01",
 "best": "20.17",
 "competition": 18266
 },
 {
-"rank": 131,
+"rank": 132,
 "id": "2013ANDE01",
 "best": "20.26",
 "competition": 7449
 },
 {
-"rank": 132,
+"rank": 133,
 "id": "2014PACE01",
 "best": "20.40",
 "competition": 13771
 },
 {
-"rank": 133,
+"rank": 134,
 "id": "2005STIL01",
 "best": "20.43",
 "competition": 18432
 },
 {
-"rank": 134,
+"rank": 135,
 "id": "2024WELS02",
 "best": "20.45",
 "competition": 16360
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2023JAWO04",
 "best": "20.82",
 "competition": 18929
 },
 {
-"rank": 136,
+"rank": 137,
 "id": "2016GOSL01",
 "best": "21.17",
 "competition": 6583
 },
 {
-"rank": 137,
+"rank": 138,
 "id": "2023NABA01",
 "best": "21.33",
 "competition": 14716
 },
 {
-"rank": 138,
+"rank": 139,
 "id": "2005GUST02",
 "best": "21.94",
 "competition": 2611
 },
 {
-"rank": 139,
+"rank": 140,
 "id": "2018DECO03",
 "best": "22.17",
 "age": 60,
 "competition": 13908
 },
 {
-"rank": 140,
+"rank": 141,
 "id": "2026REPE01",
 "best": "22.30",
 "competition": 18886
 },
 {
-"rank": 141,
+"rank": 142,
 "id": "2024SUAR05",
 "best": "22.92",
 "competition": 18145
 },
 {
-"rank": 141,
+"rank": 142,
 "id": "2017GEES01",
 "best": "22.92",
 "competition": 12865
 },
 {
-"rank": 143,
+"rank": 144,
 "id": "2024FOST07",
 "best": "23.43",
 "competition": 12102
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2024MITC04",
 "best": "23.48",
 "competition": 16460
 },
 {
-"rank": 145,
+"rank": 146,
 "id": "2005KOCZ01",
 "best": "23.49",
 "competition": 13521
 },
 {
-"rank": 145,
+"rank": 146,
 "id": "2026MORT08",
 "best": "23.49",
 "competition": 18463
 },
 {
-"rank": 147,
+"rank": 148,
 "id": "2024YOUN27",
 "best": "23.59",
 "competition": 18100
 },
 {
-"rank": 148,
+"rank": 149,
 "id": "2024MADD03",
 "best": "23.74",
 "competition": 17652
 },
 {
-"rank": 149,
+"rank": 150,
 "id": "2025VOBO01",
 "best": "23.75",
 "competition": 18252
 },
 {
-"rank": 150,
+"rank": 151,
 "id": "2017FREG01",
 "best": "23.84",
 "competition": 18335
 },
 {
-"rank": 152,
+"rank": 153,
 "id": "2022HUIC01",
 "best": "24.00",
 "competition": 13292
 },
 {
-"rank": 153,
+"rank": 154,
 "id": "2021DWOR01",
 "best": "24.69",
 "age": 60,
 "competition": 9922
 },
 {
-"rank": 154,
+"rank": 155,
 "id": "2016BALA16",
 "best": "25.00",
 "competition": 18660
 },
 {
-"rank": 155,
+"rank": 156,
 "id": "2025GLOW01",
 "best": "25.55",
 "competition": 17318
 },
 {
-"rank": 156,
+"rank": 157,
 "id": "2018PERE37",
 "best": "25.95",
 "competition": 14231
 },
 {
-"rank": 157,
+"rank": 158,
 "id": "2006KASP02",
 "best": "26.29",
 "competition": 16138
 },
 {
-"rank": 158,
+"rank": 159,
 "id": "2024FURR01",
 "best": "26.67",
 "competition": 18374
 },
 {
-"rank": 159,
+"rank": 160,
 "id": "2022AASE01",
 "best": "26.73",
 "competition": 8835
 },
 {
-"rank": 161,
+"rank": 162,
 "id": "2026LEST01",
 "best": "27.45",
 "age": 70,
 "competition": 17003
 },
 {
-"rank": 162,
+"rank": 163,
 "id": "2015BOSW01",
 "best": "27.51",
 "competition": 9177
 },
 {
-"rank": 163,
+"rank": 164,
 "id": "2015GOSL01",
 "best": "27.62",
 "competition": 4855
 },
 {
-"rank": 164,
+"rank": 165,
 "id": "2023MILL57",
 "best": "27.79",
 "age": 80,
 "competition": 17185
 },
 {
-"rank": 165,
+"rank": 166,
 "id": "2021FOJT01",
 "best": "27.96",
 "age": 60,
 "competition": 18338
 },
 {
-"rank": 166,
+"rank": 167,
 "id": "2022ALAZ01",
 "best": "28.47",
 "competition": 18357
 },
 {
-"rank": 167,
+"rank": 168,
 "id": "2023ROUN02",
 "best": "28.48",
 "competition": 18035
 },
 {
-"rank": 168,
+"rank": 169,
 "id": "2013DEAR01",
 "best": "29.04",
 "competition": 15873
 },
 {
-"rank": 170,
+"rank": 171,
 "id": "2005VANH02",
 "best": "29.61",
 "competition": 1282
 },
 {
-"rank": 171,
+"rank": 172,
 "id": "2022STEE06",
 "best": "30.66",
 "competition": 17855
 },
 {
-"rank": 172,
+"rank": 173,
 "id": "2024MORT01",
 "best": "31.49",
 "competition": 16125
 },
 {
-"rank": 173,
+"rank": 174,
 "id": "2026SANZ03",
 "best": "31.65",
 "competition": 17992
 },
 {
-"rank": 174,
+"rank": 175,
 "id": "2024GRAC04",
 "best": "32.50",
 "competition": 17323
 },
 {
-"rank": 175,
+"rank": 176,
 "id": "2023LEES22",
 "best": "32.66",
 "competition": 17881
 },
 {
-"rank": 176,
+"rank": 177,
 "id": "2007DOUT01",
 "best": "32.88",
 "age": 60,
 "competition": 14168
 },
 {
-"rank": 177,
+"rank": 178,
 "id": "2026DUMU01",
 "best": "33.20",
 "age": 60,
 "competition": 18418
 },
 {
-"rank": 179,
+"rank": 180,
 "id": "2026YEEY01",
 "best": "33.61",
 "competition": 18293
 },
 {
-"rank": 180,
+"rank": 181,
 "id": "2024WOLF10",
 "best": "34.24",
 "competition": 15307
 },
 {
-"rank": 181,
+"rank": 182,
 "id": "2022STON02",
 "best": "34.50",
 "age": 70,
 "competition": 7713
 },
 {
-"rank": 183,
+"rank": 184,
 "id": "2022GERA05",
 "best": "34.84",
 "competition": 15086
 },
 {
-"rank": 184,
+"rank": 185,
 "id": "2022HILL10",
 "best": "35.04",
 "age": 60,
 "competition": 13667
 },
 {
-"rank": 185,
+"rank": 186,
 "id": "2018BENN01",
 "best": "35.73",
 "age": 60,
 "competition": 17159
 },
 {
-"rank": 186,
+"rank": 187,
 "id": "2023VALV04",
 "best": "36.06",
 "competition": 17893
 },
 {
-"rank": 187,
+"rank": 188,
 "id": "2009ESPU01",
 "best": "36.24",
 "age": 60,
 "competition": 3810
 },
 {
-"rank": 188,
+"rank": 189,
 "id": "2012PETR01",
 "best": "36.42",
 "competition": 14857
 },
 {
-"rank": 189,
+"rank": 190,
 "id": "2023REIN12",
 "best": "38.32",
 "age": 60,
 "competition": 17958
 },
 {
-"rank": 190,
+"rank": 191,
 "id": "2025SCHM04",
 "best": "38.49",
 "competition": 13823
 },
 {
-"rank": 191,
+"rank": 192,
 "id": "2024POTT03",
 "best": "38.50",
 "competition": 13266
 },
 {
-"rank": 192,
+"rank": 193,
 "id": "2026LEHN01",
 "best": "39.78",
 "age": 60,
 "competition": 18071
 },
 {
-"rank": 193,
+"rank": 194,
 "id": "2011CORM02",
 "best": "40.28",
 "age": 60,
 "competition": 18418
 },
 {
-"rank": 194,
+"rank": 195,
 "id": "2013BINI01",
 "best": "40.50",
 "competition": 6665
 },
 {
-"rank": 195,
+"rank": 196,
 "id": "2022JEHA01",
 "best": "41.40",
 "age": 60,
 "competition": 18146
 },
 {
-"rank": 196,
+"rank": 197,
 "id": "2017CREA01",
 "best": "42.12",
 "competition": 3677
 },
 {
-"rank": 197,
+"rank": 198,
 "id": "2025GASK01",
 "best": "42.56",
 "competition": 17161
 },
 {
-"rank": 198,
+"rank": 199,
 "id": "2024HYMA01",
 "best": "43.17",
 "competition": 16682
 },
 {
-"rank": 199,
+"rank": 200,
 "id": "2023JIME09",
 "best": "43.64",
 "competition": 18634
 },
 {
-"rank": 200,
+"rank": 201,
 "id": "2019KANA02",
 "best": "43.98",
 "competition": 9485
 },
 {
-"rank": 201,
+"rank": 202,
 "id": "2024HUBE04",
 "best": "44.29",
 "competition": 15525
 },
 {
-"rank": 202,
+"rank": 203,
 "id": "2012ANGD01",
 "best": "45.46",
 "competition": 8622
 },
 {
-"rank": 203,
+"rank": 204,
 "id": "2022MAYF04",
 "best": "46.20",
 "age": 60,
 "competition": 12613
 },
 {
-"rank": 204,
+"rank": 205,
 "id": "2024POPE03",
 "best": "47.26",
 "competition": 18772
 },
 {
-"rank": 205,
+"rank": 206,
 "id": "2017CHAR16",
 "best": "47.84",
 "competition": 12384
 },
 {
-"rank": 206,
+"rank": 207,
 "id": "2016ODEG01",
 "best": "51.55",
 "competition": 9924
 },
 {
-"rank": 207,
+"rank": 208,
 "id": "2025SERR05",
 "best": "51.96",
 "competition": 17323
 },
 {
-"rank": 209,
+"rank": 210,
 "id": "2019WATT03",
 "best": "52.93",
 "competition": 15334
 },
 {
-"rank": 211,
+"rank": 212,
 "id": "2024WILS15",
 "best": "53.11",
 "competition": 17854
 },
 {
-"rank": 212,
+"rank": 213,
 "id": "2023PART04",
 "best": "53.49",
 "competition": 16108
 },
 {
-"rank": 213,
+"rank": 214,
 "id": "2024JARO03",
 "best": "54.21",
 "competition": 18033
 },
 {
-"rank": 214,
+"rank": 215,
 "id": "2023RITT04",
 "best": "57.16",
 "competition": 13266
 },
 {
-"rank": 215,
+"rank": 216,
 "id": "2016CHOW03",
 "best": "1:06.39",
 "age": 60,
 "competition": 16221
 },
 {
-"rank": 216,
+"rank": 217,
 "id": "2011SEOK01",
 "best": "1:12.02",
 "age": 60,
 "competition": 6118
 },
 {
-"rank": 217,
+"rank": 218,
 "id": "2023CHAU13",
 "best": "1:12.53",
 "competition": 18152
 },
 {
-"rank": 219,
+"rank": 220,
 "id": "2026MILL14",
 "best": "1:25.71",
 "age": 70,
 "competition": 17463
 },
 {
-"rank": 220,
+"rank": 221,
 "id": "2020JOHA02",
 "best": "1:53.02",
 "competition": 11080
 },
 {
-"rank": 221,
+"rank": 222,
 "id": "2011YANG13",
 "best": "2:04.91",
 "age": 70,
 "competition": 6118
 },
 {
-"rank": 222,
+"rank": 223,
 "id": "2026GONZ17",
 "best": "2:05.11",
 "competition": 18127
@@ -98246,312 +98320,312 @@ rankings =
 },
 {
 "rank": 278,
+"id": "2024SCHW04",
+"best": "19.78",
+"competition": 18936
+},
+{
+"rank": 279,
 "id": "2025OURO01",
 "best": "19.80",
 "competition": 15876
 },
 {
-"rank": 279,
+"rank": 280,
 "id": "2025POIN02",
 "best": "19.82",
 "competition": 17826
 },
 {
-"rank": 280,
+"rank": 281,
 "id": "2025BOLA03",
 "best": "19.83",
 "competition": 17826
 },
 {
-"rank": 281,
+"rank": 282,
 "id": "2018SMIT42",
 "best": "19.84",
 "age": 50,
 "competition": 12412
 },
 {
-"rank": 282,
+"rank": 283,
 "id": "2023ROSS15",
 "best": "19.94",
 "competition": 13945
 },
 {
-"rank": 283,
+"rank": 284,
 "id": "2025WITH04",
 "best": "19.99",
 "competition": 17003
 },
 {
-"rank": 284,
+"rank": 285,
 "id": "2024SPAR05",
 "best": "20.17",
 "competition": 16183
 },
 {
-"rank": 285,
+"rank": 286,
 "id": "2022BERG01",
 "best": "20.20",
 "age": 50,
 "competition": 11727
 },
 {
-"rank": 286,
+"rank": 287,
 "id": "2016CRUZ16",
 "best": "20.22",
 "competition": 9839
 },
 {
-"rank": 287,
+"rank": 288,
 "id": "2022JRGL01",
 "best": "20.25",
 "competition": 13162
 },
 {
-"rank": 287,
+"rank": 288,
 "id": "2023KIMS02",
 "best": "20.25",
 "competition": 18127
 },
 {
-"rank": 289,
+"rank": 290,
 "id": "2005SUSE01",
 "best": "20.27",
 "competition": 17476
 },
 {
-"rank": 290,
+"rank": 291,
 "id": "2022GALL03",
 "best": "20.28",
 "competition": 18455
 },
 {
-"rank": 291,
+"rank": 292,
 "id": "2023NASA01",
 "best": "20.30",
 "age": 50,
 "competition": 16774
 },
 {
-"rank": 292,
+"rank": 293,
 "id": "2024GROP01",
 "best": "20.31",
 "age": 50,
 "competition": 15307
 },
 {
-"rank": 293,
+"rank": 294,
 "id": "2017THOR06",
 "best": "20.33",
 "age": 50,
 "competition": 10143
 },
 {
-"rank": 294,
+"rank": 295,
 "id": "2011LUCI01",
 "best": "20.35",
 "competition": 5753
 },
 {
-"rank": 295,
+"rank": 296,
 "id": "2022RUSH01",
 "best": "20.38",
 "age": 50,
 "competition": 16048
 },
 {
-"rank": 296,
+"rank": 297,
 "id": "2016BREW04",
 "best": "20.45",
 "age": 50,
 "competition": 18375
 },
 {
-"rank": 297,
+"rank": 298,
 "id": "2010FEUE02",
 "best": "20.49",
 "competition": 1088
 },
 {
-"rank": 298,
+"rank": 299,
 "id": "2024BYGD02",
 "best": "20.53",
 "competition": 12349
 },
 {
-"rank": 299,
+"rank": 300,
 "id": "2018FOST04",
 "best": "20.56",
 "age": 50,
 "competition": 15726
 },
 {
-"rank": 300,
+"rank": 301,
 "id": "2018HOSH02",
 "best": "20.61",
 "age": 50,
 "competition": 14238
 },
 {
-"rank": 300,
+"rank": 301,
 "id": "2012HAMA02",
 "best": "20.61",
 "age": 50,
 "competition": 18351
 },
 {
-"rank": 302,
+"rank": 303,
 "id": "2025LEEJ30",
 "best": "20.72",
 "competition": 18628
 },
 {
-"rank": 303,
+"rank": 304,
 "id": "2017UEDA02",
 "best": "20.78",
 "age": 50,
 "competition": 16911
 },
 {
-"rank": 304,
+"rank": 305,
 "id": "2024COCH04",
 "best": "20.87",
 "age": 50,
 "competition": 18100
 },
 {
-"rank": 305,
+"rank": 306,
 "id": "2024NEAL03",
 "best": "20.99",
 "age": 50,
 "competition": 16486
 },
 {
-"rank": 307,
+"rank": 308,
 "id": "2024ZOKP01",
 "best": "21.11",
 "competition": 16216
 },
 {
-"rank": 307,
+"rank": 308,
 "id": "2011LAWR01",
 "best": "21.11",
 "competition": 5643
 },
 {
-"rank": 309,
+"rank": 310,
 "id": "2024VORK02",
 "best": "21.13",
 "competition": 16123
 },
 {
-"rank": 310,
+"rank": 311,
 "id": "2003LARS01",
 "best": "21.17",
 "age": 50,
 "competition": 1764
 },
 {
-"rank": 311,
+"rank": 312,
 "id": "2003DENN01",
 "best": "21.23",
 "age": 60,
 "competition": 17669
 },
 {
-"rank": 312,
+"rank": 313,
 "id": "2003LEEJ01",
 "best": "21.30",
 "age": 50,
 "competition": 18266
 },
 {
-"rank": 313,
+"rank": 314,
 "id": "2026MITE01",
 "best": "21.44",
 "competition": 18351
 },
 {
-"rank": 314,
+"rank": 315,
 "id": "2009ZBIE01",
 "best": "21.55",
 "competition": 11174
 },
 {
-"rank": 315,
+"rank": 316,
 "id": "2016GOSL01",
 "best": "21.60",
 "competition": 4685
 },
 {
-"rank": 315,
+"rank": 316,
 "id": "2022HAUS03",
 "best": "21.60",
 "age": 50,
 "competition": 17502
 },
 {
-"rank": 317,
+"rank": 318,
 "id": "2023BOHO01",
 "best": "21.77",
 "competition": 18242
 },
 {
-"rank": 318,
+"rank": 319,
 "id": "2022GIBB03",
 "best": "21.80",
 "competition": 17826
 },
 {
-"rank": 319,
+"rank": 320,
 "id": "2026NELS07",
 "best": "21.84",
 "competition": 17069
 },
 {
-"rank": 319,
+"rank": 320,
 "id": "2025STUA02",
 "best": "21.84",
 "age": 70,
 "competition": 18919
 },
 {
-"rank": 321,
+"rank": 322,
 "id": "2007OEYM01",
 "best": "21.87",
 "age": 60,
 "competition": 17669
 },
 {
-"rank": 321,
+"rank": 322,
 "id": "2025MCLA01",
 "best": "21.87",
 "age": 50,
 "competition": 17844
 },
 {
-"rank": 323,
+"rank": 324,
 "id": "2016AMBE02",
 "best": "21.92",
 "competition": 4569
 },
 {
-"rank": 324,
+"rank": 325,
 "id": "2023KIRS02",
 "best": "21.95",
 "age": 50,
 "competition": 17083
 },
 {
-"rank": 325,
+"rank": 326,
 "id": "2022RORI01",
 "best": "22.06",
 "competition": 9447
-},
-{
-"rank": 327,
-"id": "2024SCHW04",
-"best": "22.11",
-"competition": 18716
 },
 {
 "rank": 328,
@@ -100004,705 +100078,711 @@ rankings =
 },
 {
 "rank": 68,
+"id": "2016HOUG03",
+"best": "16.41",
+"competition": 18936
+},
+{
+"rank": 69,
 "id": "2023BURN01",
 "best": "16.47",
 "competition": 14183
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2013HUBH01",
 "best": "16.52",
 "competition": 7958
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2021KAWA01",
 "best": "16.58",
 "competition": 18351
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2023FROH03",
 "best": "16.59",
 "competition": 18918
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2003BRUC01",
 "best": "16.59",
 "competition": 15660
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2023PRUV01",
 "best": "16.70",
 "competition": 17852
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2022CAMP23",
 "best": "16.77",
 "competition": 16396
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2023DARM01",
 "best": "16.79",
 "competition": 15525
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2023MONE01",
 "best": "16.92",
 "competition": 15708
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2023PARK57",
 "best": "17.14",
 "competition": 18918
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2022FURS03",
 "best": "17.25",
 "competition": 18284
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2015KIMH04",
 "best": "17.44",
 "competition": 17477
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2012DESM01",
 "best": "18.06",
 "competition": 18573
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2018COOK04",
 "best": "18.09",
 "age": 60,
 "competition": 18093
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2019PFEI01",
 "best": "18.14",
 "competition": 10101
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2025KEND04",
 "best": "18.19",
 "competition": 17069
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2017MEGA01",
 "best": "18.19",
 "age": 60,
 "competition": 14485
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2023TIMM04",
 "best": "18.24",
 "competition": 15873
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2024TOPO05",
 "best": "18.35",
 "age": 70,
 "competition": 18154
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2023PUGH01",
 "best": "18.44",
 "competition": 14676
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2025GABE01",
 "best": "18.65",
 "competition": 16572
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2025PAST01",
 "best": "18.71",
 "competition": 18252
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2017HART11",
 "best": "19.28",
 "age": 60,
 "competition": 8981
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2022MIHO01",
 "best": "19.30",
 "competition": 17382
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2015RIVE05",
 "best": "19.46",
 "competition": 3894
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2024FALA01",
 "best": "19.55",
 "competition": 15967
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2018SMIT42",
 "best": "19.84",
 "competition": 12412
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2022BERG01",
 "best": "20.20",
 "competition": 11727
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2023NASA01",
 "best": "20.30",
 "competition": 16774
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2024GROP01",
 "best": "20.31",
 "competition": 15307
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2017THOR06",
 "best": "20.33",
 "competition": 10143
 },
 {
-"rank": 99,
+"rank": 100,
 "id": "2022RUSH01",
 "best": "20.38",
 "competition": 16048
 },
 {
-"rank": 100,
+"rank": 101,
 "id": "2022ERNS02",
 "best": "20.44",
 "competition": 18716
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2016BREW04",
 "best": "20.45",
 "competition": 18375
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2018FOST04",
 "best": "20.56",
 "competition": 15726
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2018HOSH02",
 "best": "20.61",
 "competition": 14238
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2012HAMA02",
 "best": "20.61",
 "competition": 18351
 },
 {
-"rank": 105,
+"rank": 106,
 "id": "2017UEDA02",
 "best": "20.78",
 "competition": 16911
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2024COCH04",
 "best": "20.87",
 "competition": 18100
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2024NEAL03",
 "best": "20.99",
 "competition": 16486
 },
 {
-"rank": 108,
+"rank": 109,
 "id": "2003LARS01",
 "best": "21.17",
 "competition": 1764
 },
 {
-"rank": 109,
+"rank": 110,
 "id": "2003DENN01",
 "best": "21.23",
 "age": 60,
 "competition": 17669
 },
 {
-"rank": 110,
+"rank": 111,
 "id": "2003LEEJ01",
 "best": "21.30",
 "competition": 18266
 },
 {
-"rank": 111,
+"rank": 112,
 "id": "2019ALSH04",
 "best": "21.37",
 "competition": 10184
 },
 {
-"rank": 112,
+"rank": 113,
 "id": "2022HAUS03",
 "best": "21.60",
 "competition": 17502
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2025STUA02",
 "best": "21.84",
 "age": 70,
 "competition": 18919
 },
 {
-"rank": 114,
+"rank": 115,
 "id": "2007OEYM01",
 "best": "21.87",
 "age": 60,
 "competition": 17669
 },
 {
-"rank": 114,
+"rank": 115,
 "id": "2025MCLA01",
 "best": "21.87",
 "competition": 17844
 },
 {
-"rank": 116,
+"rank": 117,
 "id": "2023KIRS02",
 "best": "21.95",
 "competition": 17083
 },
 {
-"rank": 117,
+"rank": 118,
 "id": "2014RIEM01",
 "best": "21.97",
 "competition": 18332
 },
 {
-"rank": 118,
+"rank": 119,
 "id": "2022BORG04",
 "best": "22.45",
 "competition": 12560
 },
 {
-"rank": 119,
+"rank": 120,
 "id": "2017ROSS10",
 "best": "22.48",
 "competition": 14146
 },
 {
-"rank": 120,
+"rank": 121,
 "id": "2024HOST04",
 "best": "22.62",
 "competition": 15066
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2024WELS02",
 "best": "22.91",
 "competition": 16445
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2012PLAC01",
 "best": "23.48",
 "competition": 16858
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2018DECO03",
 "best": "24.08",
 "age": 60,
 "competition": 13908
 },
 {
-"rank": 124,
+"rank": 125,
 "id": "2008BERG04",
 "best": "24.38",
 "age": 70,
 "competition": 17647
 },
 {
-"rank": 125,
+"rank": 126,
 "id": "2005STIL01",
 "best": "24.54",
 "competition": 18432
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2023JAWO04",
 "best": "24.67",
 "competition": 18681
 },
 {
-"rank": 127,
+"rank": 128,
 "id": "2017GEES01",
 "best": "24.75",
 "competition": 13334
 },
 {
-"rank": 128,
+"rank": 129,
 "id": "2014PACE01",
 "best": "24.78",
 "competition": 13771
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2019AGUE01",
 "best": "24.81",
 "competition": 11680
 },
 {
-"rank": 130,
+"rank": 131,
 "id": "2024MADD03",
 "best": "25.23",
 "competition": 16893
 },
 {
-"rank": 131,
+"rank": 132,
 "id": "2022REEH01",
 "best": "25.50",
 "competition": 15660
 },
 {
-"rank": 132,
+"rank": 133,
 "id": "2013ANDE01",
 "best": "25.71",
 "competition": 7449
 },
 {
-"rank": 133,
+"rank": 134,
 "id": "2024SUAR05",
 "best": "25.79",
 "competition": 18145
 },
 {
-"rank": 134,
+"rank": 135,
 "id": "2023NABA01",
 "best": "25.86",
 "competition": 13119
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2013MESA01",
 "best": "25.96",
 "competition": 15547
 },
 {
-"rank": 136,
+"rank": 137,
 "id": "2024MITC04",
 "best": "26.38",
 "competition": 16460
 },
 {
-"rank": 137,
+"rank": 138,
 "id": "2017FREG01",
 "best": "26.82",
 "competition": 18335
 },
 {
-"rank": 138,
+"rank": 139,
 "id": "2024FOST07",
 "best": "27.98",
 "competition": 12102
 },
 {
-"rank": 139,
+"rank": 140,
 "id": "2026MORT08",
 "best": "28.82",
 "competition": 18463
 },
 {
-"rank": 140,
+"rank": 141,
 "id": "2005KOCZ01",
 "best": "29.28",
 "competition": 13521
 },
 {
-"rank": 141,
+"rank": 142,
 "id": "2022HUIC01",
 "best": "29.73",
 "competition": 13292
 },
 {
-"rank": 142,
+"rank": 143,
 "id": "2023MILL57",
 "best": "29.76",
 "age": 80,
 "competition": 17185
 },
 {
-"rank": 143,
+"rank": 144,
 "id": "2022AASE01",
 "best": "29.87",
 "competition": 8835
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2004LUIS03",
 "best": "29.94",
 "competition": 4384
 },
 {
-"rank": 145,
+"rank": 146,
 "id": "2021DWOR01",
 "best": "30.35",
 "age": 60,
 "competition": 9922
 },
 {
-"rank": 146,
+"rank": 147,
 "id": "2016BALA16",
 "best": "31.59",
 "competition": 18660
 },
 {
-"rank": 147,
+"rank": 148,
 "id": "2024YOUN27",
 "best": "31.80",
 "competition": 18100
 },
 {
-"rank": 148,
+"rank": 149,
 "id": "2025VOBO01",
 "best": "31.81",
 "competition": 18252
 },
 {
-"rank": 149,
+"rank": 150,
 "id": "2022ALAZ01",
 "best": "31.83",
 "competition": 18357
 },
 {
-"rank": 150,
+"rank": 151,
 "id": "2016GOSL01",
 "best": "32.44",
 "competition": 5945
 },
 {
-"rank": 151,
+"rank": 152,
 "id": "2015BOSW01",
 "best": "32.62",
 "competition": 9177
 },
 {
-"rank": 152,
+"rank": 153,
 "id": "2018PERE37",
 "best": "34.21",
 "competition": 13586
 },
 {
-"rank": 153,
+"rank": 154,
 "id": "2015GOSL01",
 "best": "34.39",
 "competition": 4855
 },
 {
-"rank": 154,
+"rank": 155,
 "id": "2005VANH02",
 "best": "34.74",
 "competition": 2755
 },
 {
-"rank": 155,
+"rank": 156,
 "id": "2013DEAR01",
 "best": "35.09",
 "competition": 15873
 },
 {
-"rank": 157,
+"rank": 158,
 "id": "2019MORA23",
 "best": "35.63",
 "competition": 18867
 },
 {
-"rank": 158,
+"rank": 159,
 "id": "2024MORT01",
 "best": "36.14",
 "competition": 16125
 },
 {
-"rank": 159,
+"rank": 160,
 "id": "2024FURR01",
 "best": "36.81",
 "competition": 18374
 },
 {
-"rank": 160,
+"rank": 161,
 "id": "2007DOUT01",
 "best": "37.07",
 "age": 60,
 "competition": 14168
 },
 {
-"rank": 161,
+"rank": 162,
 "id": "2026DUMU01",
 "best": "37.15",
 "age": 60,
 "competition": 18418
 },
 {
-"rank": 162,
+"rank": 163,
 "id": "2026LEST01",
 "best": "37.54",
 "age": 70,
 "competition": 17003
 },
 {
-"rank": 164,
+"rank": 165,
 "id": "2022STEE06",
 "best": "39.09",
 "competition": 17855
 },
 {
-"rank": 165,
+"rank": 166,
 "id": "2009ESPU01",
 "best": "40.98",
 "age": 60,
 "competition": 3810
 },
 {
-"rank": 166,
+"rank": 167,
 "id": "2013BINI01",
 "best": "42.62",
 "competition": 6665
 },
 {
-"rank": 167,
+"rank": 168,
 "id": "2026YEEY01",
 "best": "43.06",
 "competition": 18293
 },
 {
-"rank": 168,
+"rank": 169,
 "id": "2023ROUN02",
 "best": "44.13",
 "competition": 18035
 },
 {
-"rank": 169,
+"rank": 170,
 "id": "2026LEHN01",
 "best": "45.64",
 "age": 60,
 "competition": 18071
 },
 {
-"rank": 170,
+"rank": 171,
 "id": "2022JEHA01",
 "best": "45.97",
 "age": 60,
 "competition": 18146
 },
 {
-"rank": 171,
+"rank": 172,
 "id": "2024GRAC04",
 "best": "46.04",
 "competition": 17323
 },
 {
-"rank": 172,
+"rank": 173,
 "id": "2024POTT03",
 "best": "46.46",
 "competition": 13266
 },
 {
-"rank": 173,
+"rank": 174,
 "id": "2024HYMA01",
 "best": "47.12",
 "competition": 15305
 },
 {
-"rank": 174,
+"rank": 175,
 "id": "2017CREA01",
 "best": "49.85",
 "competition": 3677
 },
 {
-"rank": 175,
+"rank": 176,
 "id": "2011CORM02",
 "best": "51.50",
 "age": 60,
 "competition": 18418
 },
 {
-"rank": 177,
+"rank": 178,
 "id": "2019KANA02",
 "best": "55.83",
 "competition": 9485
 },
 {
-"rank": 179,
+"rank": 180,
 "id": "2006KASP02",
 "best": "59.49",
 "competition": 15660
 },
 {
-"rank": 180,
+"rank": 181,
 "id": "2024POPE03",
 "best": "1:00.56",
 "competition": 18772
 },
 {
-"rank": 181,
+"rank": 182,
 "id": "2023RITT04",
 "best": "1:09.04",
 "competition": 13266
 },
 {
-"rank": 182,
+"rank": 183,
 "id": "2011SEOK01",
 "best": "1:19.28",
 "age": 60,
 "competition": 6118
 },
 {
-"rank": 183,
+"rank": 184,
 "id": "2022STON02",
 "best": "1:25.65",
 "age": 70,
 "competition": 7713
 },
 {
-"rank": 185,
+"rank": 186,
 "id": "2026MILL14",
 "best": "1:52.82",
 "age": 70,
 "competition": 17463
 },
 {
-"rank": 186,
+"rank": 187,
 "id": "2011YANG13",
 "best": "2:54.12",
 "age": 70,
@@ -102337,135 +102417,135 @@ rankings =
 },
 {
 "rank": 207,
+"id": "2022SCHA03",
+"best": "3:11.46",
+"competition": 18936
+},
+{
+"rank": 208,
 "id": "2020JOHA02",
 "best": "3:11.93",
 "age": 50,
 "competition": 11080
 },
 {
-"rank": 208,
+"rank": 209,
 "id": "2023KRAS01",
 "best": "3:12.18",
 "competition": 9984
 },
 {
-"rank": 209,
+"rank": 210,
 "id": "2018GRAG01",
 "best": "3:12.48",
 "competition": 6422
 },
 {
-"rank": 210,
+"rank": 211,
 "id": "2022AASE01",
 "best": "3:12.71",
 "age": 50,
 "competition": 9462
 },
 {
-"rank": 211,
+"rank": 212,
 "id": "2003HARD01",
 "best": "3:12.85",
 "competition": 13701
 },
 {
-"rank": 212,
+"rank": 213,
 "id": "2024STRA01",
 "best": "3:13.09",
 "competition": 17386
 },
 {
-"rank": 213,
+"rank": 214,
 "id": "2023VALV04",
 "best": "3:13.37",
 "age": 50,
 "competition": 17539
 },
 {
-"rank": 214,
+"rank": 215,
 "id": "2023WAMA01",
 "best": "3:14.15",
 "competition": 13434
 },
 {
-"rank": 215,
+"rank": 216,
 "id": "2012DESM01",
 "best": "3:18.15",
 "competition": 8932
 },
 {
-"rank": 216,
+"rank": 217,
 "id": "2022MELC01",
 "best": "3:18.51",
 "age": 60,
 "competition": 16713
 },
 {
-"rank": 217,
+"rank": 218,
 "id": "2003BARR01",
 "best": "3:19.17",
 "competition": 1678
 },
 {
-"rank": 219,
+"rank": 220,
 "id": "2018KORO08",
 "best": "3:19.95",
 "competition": 6813
 },
 {
-"rank": 220,
+"rank": 221,
 "id": "2025WITH04",
 "best": "3:20.50",
 "competition": 18150
 },
 {
-"rank": 221,
+"rank": 222,
 "id": "2017THOR06",
 "best": "3:21.08",
 "competition": 4519
 },
 {
-"rank": 222,
+"rank": 223,
 "id": "2023MCLE12",
 "best": "3:21.36",
 "competition": 17793
 },
 {
-"rank": 223,
+"rank": 224,
 "id": "2023TAMB01",
 "best": "3:23.05",
 "competition": 9542
 },
 {
-"rank": 224,
+"rank": 225,
 "id": "2024KONI03",
-"best": "3:24.32",
+"best": "3:23.94",
 "age": 50,
-"competition": 16872
+"competition": 18936
 },
 {
-"rank": 225,
+"rank": 226,
 "id": "2024FERN23",
 "best": "3:24.84",
 "competition": 17630
 },
 {
-"rank": 226,
+"rank": 227,
 "id": "2022REEH01",
 "best": "3:24.89",
 "age": 50,
 "competition": 7801
 },
 {
-"rank": 227,
+"rank": 228,
 "id": "2024RIGG03",
 "best": "3:26.78",
 "competition": 17761
-},
-{
-"rank": 228,
-"id": "2022SCHA03",
-"best": "3:27.02",
-"competition": 17447
 },
 {
 "rank": 229,
@@ -103337,508 +103417,514 @@ rankings =
 },
 {
 "rank": 28,
+"id": "2016HOUG03",
+"best": "2:15.23",
+"competition": 18936
+},
+{
+"rank": 29,
 "id": "2013MESA01",
 "best": "2:17.48",
 "competition": 17639
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2024MUNO17",
 "best": "2:17.56",
 "competition": 18828
 },
 {
-"rank": 30,
+"rank": 31,
 "id": "2019KUCA01",
 "best": "2:19.61",
 "age": 60,
 "competition": 16673
 },
 {
-"rank": 31,
+"rank": 32,
 "id": "2003BRUC01",
 "best": "2:19.83",
 "competition": 4805
 },
 {
-"rank": 32,
+"rank": 33,
 "id": "2022GRAY04",
 "best": "2:22.45",
 "competition": 15833
 },
 {
-"rank": 33,
+"rank": 34,
 "id": "2015KIMH04",
 "best": "2:24.39",
 "competition": 17719
 },
 {
-"rank": 34,
+"rank": 35,
 "id": "2018SACH03",
 "best": "2:26.95",
 "competition": 14562
 },
 {
-"rank": 35,
+"rank": 36,
 "id": "2021KAWA01",
 "best": "2:32.23",
 "competition": 15569
 },
 {
-"rank": 36,
+"rank": 37,
 "id": "2012HAMA02",
 "best": "2:33.94",
 "competition": 15784
 },
 {
-"rank": 37,
+"rank": 38,
 "id": "2018MART35",
 "best": "2:34.42",
 "competition": 18305
 },
 {
-"rank": 38,
+"rank": 39,
 "id": "2017HESS02",
 "best": "2:34.95",
 "competition": 12288
 },
 {
-"rank": 39,
+"rank": 40,
 "id": "2022STAN01",
 "best": "2:35.79",
 "competition": 18159
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2013HUBH01",
 "best": "2:39.37",
 "competition": 8086
 },
 {
-"rank": 41,
+"rank": 42,
 "id": "2007YULH01",
 "best": "2:40.02",
 "competition": 14175
 },
 {
-"rank": 42,
+"rank": 43,
 "id": "2023LEEJ22",
 "best": "2:41.76",
 "competition": 17881
 },
 {
-"rank": 43,
+"rank": 44,
 "id": "2024WELS02",
 "best": "2:46.25",
 "competition": 15500
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2023EHUR01",
 "best": "2:46.43",
 "competition": 18642
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2022FURS03",
 "best": "2:49.17",
 "competition": 16495
 },
 {
-"rank": 46,
+"rank": 47,
 "id": "2012ANGD01",
 "best": "2:49.95",
 "competition": 15468
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2024FURR01",
 "best": "2:50.67",
 "competition": 18130
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2012PLAC01",
 "best": "2:52.43",
 "competition": 14847
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2024CLAR01",
 "best": "2:52.45",
 "competition": 16526
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2024POTT03",
 "best": "2:54.76",
 "competition": 13266
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2017BONI01",
 "best": "2:56.53",
 "competition": 14754
 },
 {
-"rank": 52,
+"rank": 53,
 "id": "2016FRIS02",
 "best": "2:56.58",
 "competition": 10501
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2023LIUJ12",
 "best": "2:57.28",
 "competition": 17285
 },
 {
-"rank": 54,
+"rank": 55,
 "id": "2013DEAR01",
 "best": "2:58.02",
 "competition": 16922
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2024ORGE01",
 "best": "3:05.86",
 "competition": 16080
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2017DAOU01",
 "best": "3:07.27",
 "competition": 13152
 },
 {
-"rank": 57,
+"rank": 58,
 "id": "2015GOSL01",
 "best": "3:09.50",
 "competition": 5074
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2020JOHA02",
 "best": "3:11.93",
 "competition": 11080
 },
 {
-"rank": 59,
+"rank": 60,
 "id": "2022AASE01",
 "best": "3:12.71",
 "competition": 9462
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2023VALV04",
 "best": "3:13.37",
 "competition": 17539
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2022MELC01",
 "best": "3:18.51",
 "age": 60,
 "competition": 16713
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2023LEMO04",
 "best": "3:20.91",
 "competition": 18572
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2024KONI03",
-"best": "3:24.32",
-"competition": 16872
+"best": "3:23.94",
+"competition": 18936
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2022REEH01",
 "best": "3:24.89",
 "competition": 7801
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2023FROH03",
 "best": "3:27.99",
 "competition": 18918
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2017NOVA05",
 "best": "3:30.20",
 "competition": 16713
 },
 {
-"rank": 68,
+"rank": 69,
 "id": "2015BOSW01",
 "best": "3:30.47",
 "competition": 6958
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2018COOK04",
 "best": "3:30.76",
 "age": 60,
 "competition": 13138
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2023RITT04",
 "best": "3:33.57",
 "competition": 13266
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2022CAMP23",
 "best": "3:35.60",
 "competition": 16675
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2023NABA01",
 "best": "3:38.18",
 "competition": 16523
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2018SMIT42",
 "best": "3:41.21",
 "competition": 13541
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2017CHAR16",
 "best": "3:41.84",
 "competition": 18008
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2023MONE01",
 "best": "3:42.93",
 "competition": 12113
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2024LUIG02",
 "best": "3:51.81",
 "competition": 11973
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2023NASA01",
 "best": "3:55.49",
 "competition": 17719
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2021HUGO01",
 "best": "3:59.28",
 "age": 60,
 "competition": 12581
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2012PETR01",
 "best": "3:59.37",
 "competition": 14857
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2018DECO03",
 "best": "3:59.68",
 "age": 60,
 "competition": 15136
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2014RIEM01",
 "best": "4:01.39",
 "competition": 18332
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2011SALA06",
 "best": "4:02.64",
 "age": 60,
 "competition": 18138
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2023PRUV01",
 "best": "4:06.43",
 "competition": 17333
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2024FALA01",
 "best": "4:07.88",
 "competition": 16523
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2023PART04",
 "best": "4:15.62",
 "competition": 18511
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2025GABE01",
 "best": "4:20.71",
 "competition": 16572
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2025STUA02",
 "best": "4:21.80",
 "age": 70,
 "competition": 17744
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2026SUND05",
 "best": "4:23.50",
 "competition": 18713
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2025WALD01",
 "best": "4:25.05",
 "age": 60,
 "competition": 14167
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2017THOR06",
 "best": "4:25.41",
 "competition": 8342
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2024MADD03",
 "best": "4:27.59",
 "competition": 11704
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2015REYN07",
 "best": "4:35.23",
 "competition": 6346
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2025JENZ01",
 "best": "4:36.71",
 "competition": 18471
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2007DOUT01",
 "best": "4:40.46",
 "age": 60,
 "competition": 14168
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2024DILL03",
 "best": "4:57.86",
 "age": 70,
 "competition": 18471
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2023PUGH01",
 "best": "5:33.82",
 "competition": 16610
 },
 {
-"rank": 97,
+"rank": 98,
 "id": "2023ALBR03",
 "best": "5:36.14",
 "age": 60,
 "competition": 17775
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2018GILL07",
 "best": "5:37.27",
 "competition": 17002
 },
 {
-"rank": 99,
+"rank": 100,
 "id": "2009JOHN07",
 "best": "5:42.46",
 "competition": 599
 },
 {
-"rank": 100,
+"rank": 101,
 "id": "2008BERG04",
 "best": "5:45.33",
 "age": 70,
 "competition": 17499
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2024FOST07",
 "best": "5:45.99",
 "competition": 13923
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2017NABI02",
 "best": "5:55.19",
 "age": 60,
 "competition": 18695
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2024GRAC04",
 "best": "6:26.76",
 "competition": 17004
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2021FOJT01",
 "best": "6:48.16",
 "age": 60,
 "competition": 18865
 },
 {
-"rank": 105,
+"rank": 106,
 "id": "2023LONG04",
 "best": "7:08.14",
 "age": 60,
 "competition": 17002
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2026MULL01",
 "best": "7:28.98",
 "age": 70,
 "competition": 16265
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2026GONZ17",
 "best": "8:28.49",
 "competition": 17854
 },
 {
-"rank": 108,
+"rank": 109,
 "id": "2019WAIT02",
 "best": "8:50.22",
 "competition": 9650
 },
 {
-"rank": 109,
+"rank": 110,
 "id": "2016BALA16",
 "best": "8:50.24",
 "competition": 18660
 },
 {
-"rank": 110,
+"rank": 111,
 "id": "2006NORS01",
 "best": "8:55.83",
 "competition": 271
@@ -108970,223 +109056,223 @@ rankings =
 "competition": 18079
 },
 {
-"rank": 522,
+"rank": 521,
+"id": "2026MICH04",
+"best": "11.44",
+"competition": 18936
+},
+{
+"rank": 523,
 "id": "2024HOST04",
 "best": "11.45",
 "age": 50,
 "competition": 17265
 },
 {
-"rank": 523,
+"rank": 524,
 "id": "2024POPE03",
 "best": "11.46",
 "age": 50,
 "competition": 13323
 },
 {
-"rank": 524,
+"rank": 525,
 "id": "2021SKOW02",
 "best": "11.48",
 "competition": 9656
 },
 {
-"rank": 524,
+"rank": 525,
 "id": "2024JARO03",
 "best": "11.48",
 "competition": 14585
 },
 {
-"rank": 526,
+"rank": 527,
 "id": "2024FALA01",
 "best": "11.52",
 "age": 50,
 "competition": 16857
 },
 {
-"rank": 527,
+"rank": 528,
 "id": "2023BERG22",
 "best": "11.59",
 "competition": 13974
 },
 {
-"rank": 528,
+"rank": 529,
 "id": "2008KOVA01",
 "best": "11.67",
 "competition": 2469
 },
 {
-"rank": 529,
+"rank": 530,
 "id": "2023SKJO02",
 "best": "11.69",
 "age": 50,
 "competition": 16542
 },
 {
-"rank": 530,
+"rank": 531,
 "id": "2017TAKA06",
 "best": "11.71",
 "competition": 6348
 },
 {
-"rank": 530,
+"rank": 531,
 "id": "2022TERR02",
 "best": "11.71",
 "age": 50,
 "competition": 13699
 },
 {
-"rank": 532,
+"rank": 533,
 "id": "2024FOST07",
 "best": "11.73",
 "age": 50,
 "competition": 13625
 },
 {
-"rank": 533,
+"rank": 534,
 "id": "2024SPAR05",
 "best": "11.74",
 "competition": 18144
 },
 {
-"rank": 533,
+"rank": 534,
 "id": "2016UMET02",
 "best": "11.74",
 "competition": 5080
 },
 {
-"rank": 535,
+"rank": 536,
 "id": "2021CAPI01",
 "best": "11.75",
 "age": 50,
 "competition": 17334
 },
 {
-"rank": 535,
+"rank": 536,
 "id": "2025STUA02",
 "best": "11.75",
 "age": 70,
 "competition": 18064
 },
 {
-"rank": 537,
+"rank": 538,
 "id": "2022GOOS02",
 "best": "11.77",
 "competition": 13215
 },
 {
-"rank": 538,
+"rank": 539,
 "id": "2017MART70",
 "best": "11.78",
 "competition": 5868
 },
 {
-"rank": 539,
+"rank": 540,
 "id": "2025PLOO02",
 "best": "11.79",
 "age": 50,
 "competition": 17532
 },
 {
-"rank": 541,
+"rank": 542,
 "id": "2009KISS01",
 "best": "11.83",
 "competition": 1009
 },
 {
-"rank": 542,
+"rank": 543,
 "id": "2024SCHW04",
 "best": "11.86",
 "competition": 18716
 },
 {
-"rank": 545,
+"rank": 546,
 "id": "2018FOST04",
 "best": "11.88",
 "age": 50,
 "competition": 17219
 },
 {
-"rank": 546,
+"rank": 547,
 "id": "2019CHIE01",
 "best": "11.89",
 "competition": 6548
 },
 {
-"rank": 547,
+"rank": 548,
 "id": "2015STOP01",
 "best": "11.90",
 "competition": 5613
 },
 {
-"rank": 548,
+"rank": 549,
 "id": "2016PIVO01",
 "best": "11.91",
 "competition": 8637
 },
 {
-"rank": 549,
+"rank": 550,
 "id": "2015DULE03",
 "best": "11.93",
 "competition": 5657
 },
 {
-"rank": 550,
+"rank": 551,
 "id": "2021BENE01",
 "best": "11.95",
 "competition": 15651
 },
 {
-"rank": 551,
+"rank": 552,
 "id": "2015BEUK01",
 "best": "11.96",
 "age": 50,
 "competition": 17793
 },
 {
-"rank": 552,
+"rank": 553,
 "id": "2013JOKI02",
 "best": "11.99",
 "competition": 3249
 },
 {
-"rank": 554,
+"rank": 555,
 "id": "2025POIN02",
 "best": "12.02",
 "competition": 17198
 },
 {
-"rank": 555,
+"rank": 556,
 "id": "2022FURS03",
 "best": "12.03",
 "age": 50,
 "competition": 14540
 },
 {
-"rank": 556,
+"rank": 557,
 "id": "2022MAYF04",
 "best": "12.07",
 "age": 60,
 "competition": 10488
 },
 {
-"rank": 556,
+"rank": 557,
 "id": "2024DILL03",
 "best": "12.07",
 "age": 70,
 "competition": 16265
 },
 {
-"rank": 556,
+"rank": 557,
 "id": "2007DOUT01",
 "best": "12.07",
 "age": 50,
 "competition": 4312
-},
-{
-"rank": 559,
-"id": "2026MICH04",
-"best": "12.08",
-"competition": 18716
 },
 {
 "rank": 561,
@@ -111707,1312 +111793,1318 @@ rankings =
 "competition": 17688
 },
 {
-"rank": 104,
+"rank": 103,
+"id": "2016HOUG03",
+"best": "8.80",
+"competition": 18936
+},
+{
+"rank": 105,
 "id": "2017NOVA05",
 "best": "8.84",
 "competition": 15056
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2022ALAZ01",
 "best": "8.84",
 "competition": 18109
 },
 {
-"rank": 104,
+"rank": 105,
 "id": "2005THOM01",
 "best": "8.84",
 "competition": 2449
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2016KLEI01",
 "best": "8.85",
 "age": 70,
 "competition": 9345
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2015KIMH04",
 "best": "8.85",
 "competition": 16305
 },
 {
-"rank": 107,
+"rank": 108,
 "id": "2023FLIN02",
 "best": "8.85",
 "competition": 17587
 },
 {
-"rank": 110,
+"rank": 111,
 "id": "2024TORR28",
 "best": "8.86",
 "competition": 13091
 },
 {
-"rank": 111,
+"rank": 112,
 "id": "2025GABE01",
 "best": "8.88",
 "competition": 13768
 },
 {
-"rank": 112,
+"rank": 113,
 "id": "2015REYE08",
 "best": "8.89",
 "competition": 10579
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2018BENN01",
 "best": "8.98",
 "age": 60,
 "competition": 9451
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2012PETR01",
 "best": "8.98",
 "competition": 18790
 },
 {
-"rank": 115,
+"rank": 116,
 "id": "2019MORA23",
 "best": "8.99",
 "competition": 18867
 },
 {
-"rank": 116,
+"rank": 117,
 "id": "2017CHAR16",
 "best": "9.00",
 "competition": 16076
 },
 {
-"rank": 118,
+"rank": 119,
 "id": "2008RIJK01",
 "best": "9.03",
 "competition": 1431
 },
 {
-"rank": 120,
+"rank": 121,
 "id": "2016STIN01",
 "best": "9.04",
 "competition": 8953
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2023SHAW10",
 "best": "9.11",
 "competition": 15182
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2019BOWE05",
 "best": "9.13",
 "competition": 8142
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2022ERNS02",
 "best": "9.15",
 "competition": 18716
 },
 {
-"rank": 124,
+"rank": 125,
 "id": "2018PERE37",
 "best": "9.19",
 "competition": 13091
 },
 {
-"rank": 124,
+"rank": 125,
 "id": "2023AZEV07",
 "best": "9.19",
 "competition": 18011
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2024MUNO17",
 "best": "9.20",
 "competition": 16923
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2019GOKE01",
 "best": "9.20",
 "age": 60,
 "competition": 14578
 },
 {
-"rank": 128,
+"rank": 129,
 "id": "2023BAYJ01",
 "best": "9.26",
 "competition": 17331
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2023PARK57",
 "best": "9.35",
 "competition": 18545
 },
 {
-"rank": 130,
+"rank": 131,
 "id": "2023JIME09",
 "best": "9.40",
 "competition": 14539
 },
 {
-"rank": 131,
+"rank": 132,
 "id": "2017ROSS10",
 "best": "9.44",
 "competition": 7983
 },
 {
-"rank": 132,
+"rank": 133,
 "id": "2023MONE01",
 "best": "9.53",
 "competition": 15447
 },
 {
-"rank": 133,
+"rank": 134,
 "id": "2023JALK02",
 "best": "9.57",
 "competition": 18358
 },
 {
-"rank": 134,
+"rank": 135,
 "id": "2024FURR01",
 "best": "9.61",
 "competition": 18130
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2020JENN01",
 "best": "9.67",
 "competition": 15369
 },
 {
-"rank": 136,
+"rank": 137,
 "id": "2013COPP01",
 "best": "9.70",
 "competition": 15833
 },
 {
-"rank": 137,
+"rank": 138,
 "id": "2023THOR04",
 "best": "9.74",
 "competition": 16934
 },
 {
-"rank": 138,
+"rank": 139,
 "id": "2024GROP01",
 "best": "9.79",
 "competition": 13436
 },
 {
-"rank": 139,
+"rank": 140,
 "id": "2022RICH09",
 "best": "9.87",
 "competition": 14354
 },
 {
-"rank": 140,
+"rank": 141,
 "id": "2014RIEM01",
 "best": "9.93",
 "competition": 18892
 },
 {
-"rank": 141,
+"rank": 142,
 "id": "2024ALLE15",
 "best": "10.00",
 "competition": 15542
 },
 {
-"rank": 142,
+"rank": 143,
 "id": "2023PRUV01",
 "best": "10.08",
 "competition": 15997
 },
 {
-"rank": 143,
+"rank": 144,
 "id": "2010ROUL01",
 "best": "10.17",
 "competition": 16444
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2023JAWO04",
 "best": "10.18",
 "competition": 12630
 },
 {
-"rank": 146,
+"rank": 147,
 "id": "2011SALA06",
 "best": "10.19",
 "competition": 3842
 },
 {
-"rank": 147,
+"rank": 148,
 "id": "2023NABA01",
 "best": "10.21",
 "competition": 16438
 },
 {
-"rank": 148,
+"rank": 149,
 "id": "2022UBBI02",
 "best": "10.23",
 "competition": 18886
 },
 {
-"rank": 149,
+"rank": 150,
 "id": "2017FREG01",
 "best": "10.27",
 "competition": 18335
 },
 {
-"rank": 150,
+"rank": 151,
 "id": "2018LAMU01",
 "best": "10.29",
 "competition": 13909
 },
 {
-"rank": 152,
+"rank": 153,
 "id": "2024POTT03",
 "best": "10.37",
 "competition": 12541
 },
 {
-"rank": 154,
+"rank": 155,
 "id": "2017SAWA01",
 "best": "10.42",
 "competition": 8111
 },
 {
-"rank": 154,
+"rank": 155,
 "id": "2020JOHA02",
 "best": "10.42",
 "competition": 9718
 },
 {
-"rank": 156,
+"rank": 157,
 "id": "2025GLOW01",
 "best": "10.44",
 "competition": 18929
 },
 {
-"rank": 157,
+"rank": 158,
 "id": "2025PAST01",
 "best": "10.49",
 "competition": 17516
 },
 {
-"rank": 158,
+"rank": 159,
 "id": "2018GUTI13",
 "best": "10.54",
 "competition": 8250
 },
 {
-"rank": 159,
+"rank": 160,
 "id": "2023PUGH01",
 "best": "10.57",
 "competition": 18608
 },
 {
-"rank": 160,
+"rank": 161,
 "id": "2017SHEI04",
 "best": "10.63",
 "competition": 6241
 },
 {
-"rank": 161,
+"rank": 162,
 "id": "2009OKED01",
 "best": "10.66",
 "competition": 690
 },
 {
-"rank": 162,
+"rank": 163,
 "id": "2022STEE06",
 "best": "10.71",
 "competition": 17855
 },
 {
-"rank": 163,
+"rank": 164,
 "id": "2022HILL10",
 "best": "10.74",
 "age": 60,
 "competition": 13014
 },
 {
-"rank": 164,
+"rank": 165,
 "id": "2025VOBO01",
 "best": "10.75",
 "competition": 18393
 },
 {
-"rank": 165,
+"rank": 166,
 "id": "2023CHAU13",
 "best": "10.77",
 "competition": 17814
 },
 {
-"rank": 166,
+"rank": 167,
 "id": "2007YULH01",
 "best": "10.78",
 "competition": 12978
 },
 {
-"rank": 167,
+"rank": 168,
 "id": "2025FILI01",
 "best": "10.80",
 "competition": 17852
 },
 {
-"rank": 169,
+"rank": 170,
 "id": "2024TOPO05",
 "best": "10.88",
 "age": 70,
 "competition": 17587
 },
 {
-"rank": 170,
+"rank": 171,
 "id": "2018GILL07",
 "best": "11.13",
 "competition": 17219
 },
 {
-"rank": 171,
+"rank": 172,
 "id": "2025HUET01",
 "best": "11.15",
 "competition": 13974
 },
 {
-"rank": 172,
+"rank": 173,
 "id": "2025JENZ01",
 "best": "11.18",
 "competition": 17958
 },
 {
-"rank": 173,
+"rank": 174,
 "id": "2026GROH01",
 "best": "11.20",
 "competition": 17153
 },
 {
-"rank": 173,
+"rank": 174,
 "id": "2017GEES01",
 "best": "11.20",
 "competition": 7732
 },
 {
-"rank": 175,
+"rank": 176,
 "id": "2024CLAR01",
 "best": "11.24",
 "competition": 16226
 },
 {
-"rank": 176,
+"rank": 177,
 "id": "2013DEAR01",
 "best": "11.33",
 "competition": 8940
 },
 {
-"rank": 177,
+"rank": 178,
 "id": "2023LEMO04",
 "best": "11.39",
 "competition": 18522
 },
 {
-"rank": 178,
+"rank": 179,
 "id": "2016ESCR01",
 "best": "11.41",
 "competition": 5045
 },
 {
-"rank": 179,
+"rank": 180,
 "id": "2023CERN02",
 "best": "11.43",
 "competition": 11352
 },
 {
-"rank": 180,
+"rank": 181,
 "id": "2024SLIW01",
 "best": "11.44",
 "competition": 18079
 },
 {
-"rank": 180,
+"rank": 181,
 "id": "2005KOCZ01",
 "best": "11.44",
 "competition": 18430
 },
 {
-"rank": 182,
+"rank": 183,
 "id": "2024HOST04",
 "best": "11.45",
 "competition": 17265
 },
 {
-"rank": 183,
+"rank": 184,
 "id": "2024POPE03",
 "best": "11.46",
 "competition": 13323
 },
 {
-"rank": 184,
+"rank": 185,
 "id": "2023LIUJ12",
 "best": "11.51",
 "competition": 18861
 },
 {
-"rank": 185,
+"rank": 186,
 "id": "2024FALA01",
 "best": "11.52",
 "competition": 16857
 },
 {
-"rank": 186,
+"rank": 187,
 "id": "2023SKJO02",
 "best": "11.69",
 "competition": 16542
 },
 {
-"rank": 187,
+"rank": 188,
 "id": "2022TERR02",
 "best": "11.71",
 "competition": 13699
 },
 {
-"rank": 188,
+"rank": 189,
 "id": "2024FOST07",
 "best": "11.73",
 "competition": 13625
 },
 {
-"rank": 189,
+"rank": 190,
 "id": "2003LARS01",
 "best": "11.74",
 "competition": 1631
 },
 {
-"rank": 190,
+"rank": 191,
 "id": "2021CAPI01",
 "best": "11.75",
 "competition": 17334
 },
 {
-"rank": 190,
+"rank": 191,
 "id": "2025STUA02",
 "best": "11.75",
 "age": 70,
 "competition": 18064
 },
 {
-"rank": 192,
+"rank": 193,
 "id": "2025PLOO02",
 "best": "11.79",
 "competition": 17532
 },
 {
-"rank": 194,
+"rank": 195,
 "id": "2015GREI02",
 "best": "11.86",
 "competition": 6093
 },
 {
-"rank": 195,
+"rank": 196,
 "id": "2018FOST04",
 "best": "11.88",
 "competition": 17219
 },
 {
-"rank": 196,
+"rank": 197,
 "id": "2015BEUK01",
 "best": "11.96",
 "competition": 17793
 },
 {
-"rank": 197,
+"rank": 198,
 "id": "2022FURS03",
 "best": "12.03",
 "competition": 14540
 },
 {
-"rank": 198,
+"rank": 199,
 "id": "2022MAYF04",
 "best": "12.07",
 "age": 60,
 "competition": 10488
 },
 {
-"rank": 198,
+"rank": 199,
 "id": "2024DILL03",
 "best": "12.07",
 "age": 70,
 "competition": 16265
 },
 {
-"rank": 198,
+"rank": 199,
 "id": "2007DOUT01",
 "best": "12.07",
 "competition": 4312
 },
 {
-"rank": 202,
+"rank": 203,
 "id": "2012HAMA02",
 "best": "12.26",
 "competition": 16911
 },
 {
-"rank": 203,
+"rank": 204,
 "id": "2017ENGE03",
 "best": "12.55",
 "competition": 13360
 },
 {
-"rank": 204,
+"rank": 205,
 "id": "2021THOM04",
 "best": "12.62",
 "competition": 8864
 },
 {
-"rank": 205,
+"rank": 206,
 "id": "2022WITT01",
 "best": "12.67",
 "competition": 9452
 },
 {
-"rank": 206,
+"rank": 207,
 "id": "2025KEND04",
 "best": "12.74",
 "competition": 17854
 },
 {
-"rank": 207,
+"rank": 208,
 "id": "2024MADD03",
 "best": "12.75",
 "competition": 15218
 },
 {
-"rank": 208,
+"rank": 209,
 "id": "2024PINT18",
 "best": "12.78",
 "competition": 17956
 },
 {
-"rank": 210,
+"rank": 211,
 "id": "2016DEXT02",
 "best": "12.80",
 "competition": 8566
 },
 {
-"rank": 211,
+"rank": 212,
 "id": "2024NEAL03",
 "best": "13.08",
 "competition": 14678
 },
 {
-"rank": 212,
+"rank": 213,
 "id": "2022POTT04",
 "best": "13.29",
 "competition": 12333
 },
 {
-"rank": 215,
+"rank": 216,
 "id": "2008BERG04",
 "best": "13.39",
 "age": 70,
 "competition": 17647
 },
 {
-"rank": 216,
+"rank": 217,
 "id": "2023ALBR03",
 "best": "13.41",
 "age": 60,
 "competition": 18081
 },
 {
-"rank": 218,
+"rank": 219,
 "id": "2026REPE01",
 "best": "13.47",
 "competition": 18886
 },
 {
-"rank": 219,
+"rank": 220,
 "id": "2024DELI03",
 "best": "13.69",
 "competition": 16963
 },
 {
-"rank": 221,
+"rank": 222,
 "id": "2025FUJI12",
 "best": "13.89",
 "competition": 17847
 },
 {
-"rank": 222,
+"rank": 223,
 "id": "2023KIRS02",
 "best": "13.93",
 "competition": 14885
 },
 {
-"rank": 222,
+"rank": 223,
 "id": "2024KIMS07",
 "best": "13.93",
 "competition": 16305
 },
 {
-"rank": 225,
+"rank": 226,
 "id": "2017CREA01",
 "best": "13.95",
 "competition": 4318
 },
 {
-"rank": 226,
+"rank": 227,
 "id": "2016BALA16",
 "best": "13.97",
 "competition": 13012
 },
 {
-"rank": 227,
+"rank": 228,
 "id": "2024JARO03",
 "best": "14.00",
 "competition": 18033
 },
 {
-"rank": 229,
+"rank": 230,
 "id": "2026MENA04",
 "best": "14.12",
 "competition": 17475
 },
 {
-"rank": 230,
+"rank": 231,
 "id": "2024SQUI02",
 "best": "14.31",
 "competition": 18298
 },
 {
-"rank": 231,
+"rank": 232,
 "id": "2024ITOM01",
 "best": "14.33",
 "age": 60,
 "competition": 16911
 },
 {
-"rank": 232,
+"rank": 233,
 "id": "2022JEHA01",
 "best": "14.36",
 "competition": 17298
 },
 {
-"rank": 232,
+"rank": 233,
 "id": "2022MEZL01",
 "best": "14.36",
 "competition": 15445
 },
 {
-"rank": 235,
+"rank": 236,
 "id": "2015DULE03",
 "best": "14.43",
 "competition": 8893
 },
 {
-"rank": 236,
+"rank": 237,
 "id": "2015REGE02",
 "best": "14.62",
 "competition": 12211
 },
 {
-"rank": 237,
+"rank": 238,
 "id": "2018JOHN29",
 "best": "14.78",
 "competition": 4815
 },
 {
-"rank": 238,
+"rank": 239,
 "id": "2019WATT03",
 "best": "14.80",
 "competition": 12218
 },
 {
-"rank": 239,
+"rank": 240,
 "id": "2015BROO01",
 "best": "14.89",
 "competition": 3657
 },
 {
-"rank": 239,
+"rank": 240,
 "id": "2020BRAN04",
 "best": "14.89",
 "competition": 15445
 },
 {
-"rank": 239,
+"rank": 240,
 "id": "2023ROUN02",
 "best": "14.89",
 "competition": 16618
 },
 {
-"rank": 242,
+"rank": 243,
 "id": "2018CHOD01",
 "best": "14.94",
 "competition": 9701
 },
 {
-"rank": 244,
+"rank": 245,
 "id": "2022BORG04",
 "best": "15.14",
 "competition": 8904
 },
 {
-"rank": 245,
+"rank": 246,
 "id": "2024WILS15",
 "best": "15.17",
 "competition": 16714
 },
 {
-"rank": 246,
+"rank": 247,
 "id": "2024LUND03",
 "best": "15.24",
 "competition": 14745
 },
 {
-"rank": 247,
+"rank": 248,
 "id": "2025JANS08",
 "best": "15.26",
 "competition": 17431
 },
 {
-"rank": 248,
+"rank": 249,
 "id": "2024HUBE04",
 "best": "15.29",
 "competition": 15525
 },
 {
-"rank": 249,
+"rank": 250,
 "id": "2015STOP01",
 "best": "15.32",
 "competition": 8205
 },
 {
-"rank": 250,
+"rank": 251,
 "id": "2024WELS02",
 "best": "15.33",
 "competition": 16445
 },
 {
-"rank": 251,
+"rank": 252,
 "id": "2011NARA04",
 "best": "15.36",
 "age": 60,
 "competition": 16155
 },
 {
-"rank": 252,
+"rank": 253,
 "id": "2022GERA05",
 "best": "15.41",
 "competition": 15086
 },
 {
-"rank": 254,
+"rank": 255,
 "id": "2016CHOW02",
 "best": "15.51",
 "competition": 4988
 },
 {
-"rank": 255,
+"rank": 256,
 "id": "2024SCHU10",
 "best": "15.60",
 "competition": 13890
 },
 {
-"rank": 256,
+"rank": 257,
 "id": "2022PEDE02",
 "best": "15.64",
 "competition": 8385
 },
 {
-"rank": 257,
+"rank": 258,
 "id": "2021FOJT01",
 "best": "15.69",
 "competition": 8472
 },
 {
-"rank": 259,
+"rank": 260,
 "id": "2025DJOJ01",
 "best": "15.93",
 "competition": 17990
 },
 {
-"rank": 260,
+"rank": 261,
 "id": "2022SONG01",
 "best": "15.98",
 "competition": 17813
 },
 {
-"rank": 261,
+"rank": 262,
 "id": "2023CONN08",
 "best": "16.00",
 "competition": 11799
 },
 {
-"rank": 263,
+"rank": 264,
 "id": "2023HANN05",
 "best": "16.10",
 "competition": 10787
 },
 {
-"rank": 264,
+"rank": 265,
 "id": "2023REIN12",
 "best": "16.19",
 "age": 60,
 "competition": 17267
 },
 {
-"rank": 264,
+"rank": 265,
 "id": "2016CHOW03",
 "best": "16.19",
 "competition": 4988
 },
 {
-"rank": 266,
+"rank": 267,
 "id": "2023THOM44",
 "best": "16.25",
 "competition": 15864
 },
 {
-"rank": 267,
+"rank": 268,
 "id": "2022CAMP23",
 "best": "16.32",
 "competition": 11099
 },
 {
-"rank": 268,
+"rank": 269,
 "id": "2026SANZ03",
 "best": "16.33",
 "competition": 17992
 },
 {
-"rank": 269,
+"rank": 270,
 "id": "2022AASE01",
 "best": "16.54",
 "competition": 8342
 },
 {
-"rank": 270,
+"rank": 271,
 "id": "2006NORS01",
 "best": "16.75",
 "competition": 695
 },
 {
-"rank": 271,
+"rank": 272,
 "id": "2012BOWE01",
 "best": "16.77",
 "age": 70,
 "competition": 1752
 },
 {
-"rank": 272,
+"rank": 273,
 "id": "2023LONG04",
 "best": "17.03",
 "age": 60,
 "competition": 17650
 },
 {
-"rank": 273,
+"rank": 274,
 "id": "2025MARU02",
 "best": "17.51",
 "competition": 16887
 },
 {
-"rank": 273,
+"rank": 274,
 "id": "2022STON02",
 "best": "17.51",
 "age": 70,
 "competition": 7855
 },
 {
-"rank": 276,
+"rank": 277,
 "id": "2019TURE01",
 "best": "17.80",
 "competition": 9855
 },
 {
-"rank": 277,
+"rank": 278,
 "id": "2015HASU01",
 "best": "17.96",
 "competition": 11727
 },
 {
-"rank": 278,
+"rank": 279,
 "id": "2005VANH02",
 "best": "17.97",
 "competition": 1282
 },
 {
-"rank": 279,
+"rank": 280,
 "id": "2026DUMU01",
 "best": "18.03",
 "age": 60,
 "competition": 16948
 },
 {
-"rank": 280,
+"rank": 281,
 "id": "2023PART04",
 "best": "18.04",
 "competition": 18511
 },
 {
-"rank": 281,
+"rank": 282,
 "id": "2026GONZ17",
 "best": "18.11",
 "competition": 18127
 },
 {
-"rank": 282,
+"rank": 283,
 "id": "2018NICH04",
 "best": "18.35",
 "competition": 9345
 },
 {
-"rank": 283,
+"rank": 284,
 "id": "2025HIBS01",
 "best": "18.55",
 "competition": 16047
 },
 {
-"rank": 284,
+"rank": 285,
 "id": "2016ODEG01",
 "best": "18.62",
 "competition": 4338
 },
 {
-"rank": 286,
+"rank": 287,
 "id": "2025MADR02",
 "best": "18.69",
 "competition": 14861
 },
 {
-"rank": 288,
+"rank": 289,
 "id": "2023DARM01",
 "best": "18.78",
 "competition": 12811
 },
 {
-"rank": 289,
+"rank": 290,
 "id": "2017MEGA01",
 "best": "18.89",
 "competition": 3740
 },
 {
-"rank": 291,
+"rank": 292,
 "id": "2009JOYC01",
 "best": "19.13",
 "competition": 357
 },
 {
-"rank": 292,
+"rank": 293,
 "id": "2019CALI06",
 "best": "19.20",
 "competition": 8534
 },
 {
-"rank": 294,
+"rank": 295,
 "id": "2025STRA06",
 "best": "19.84",
 "age": 80,
 "competition": 17217
 },
 {
-"rank": 297,
+"rank": 298,
 "id": "2026SUND05",
 "best": "20.04",
 "competition": 18713
 },
 {
-"rank": 298,
+"rank": 299,
 "id": "2019ALSH04",
 "best": "20.21",
 "competition": 15339
 },
 {
-"rank": 299,
+"rank": 300,
 "id": "2023MILL57",
 "best": "20.22",
 "age": 80,
 "competition": 18628
 },
 {
-"rank": 301,
+"rank": 302,
 "id": "2017VRIE02",
 "best": "20.66",
 "competition": 3708
 },
 {
-"rank": 301,
+"rank": 302,
 "id": "2023MORA38",
 "best": "20.66",
 "competition": 17323
 },
 {
-"rank": 303,
+"rank": 304,
 "id": "2022REEH01",
 "best": "20.68",
 "competition": 8484
 },
 {
-"rank": 304,
+"rank": 305,
 "id": "2005WOIT01",
 "best": "20.87",
 "competition": 14731
 },
 {
-"rank": 305,
+"rank": 306,
 "id": "2025DAVI11",
 "best": "20.98",
 "age": 60,
 "competition": 17241
 },
 {
-"rank": 306,
+"rank": 307,
 "id": "2016GOSL01",
 "best": "21.24",
 "competition": 6583
 },
 {
-"rank": 307,
+"rank": 308,
 "id": "2017KUMI01",
 "best": "21.44",
 "age": 70,
 "competition": 7286
 },
 {
-"rank": 308,
+"rank": 309,
 "id": "2017HESS02",
 "best": "21.56",
 "competition": 12288
 },
 {
-"rank": 309,
+"rank": 310,
 "id": "2024GRAC04",
 "best": "21.61",
 "competition": 17004
 },
 {
-"rank": 310,
+"rank": 311,
 "id": "2024BOIS03",
 "best": "21.74",
 "age": 60,
 "competition": 15719
 },
 {
-"rank": 311,
+"rank": 312,
 "id": "2024HYMA01",
 "best": "21.86",
 "competition": 15305
 },
 {
-"rank": 312,
+"rank": 313,
 "id": "2023LYAN01",
 "best": "21.97",
 "age": 60,
 "competition": 11814
 },
 {
-"rank": 313,
+"rank": 314,
 "id": "2022SZUS01",
 "best": "22.03",
 "competition": 14716
 },
 {
-"rank": 314,
+"rank": 315,
 "id": "2025TORR26",
 "best": "22.06",
 "competition": 16623
 },
 {
-"rank": 315,
+"rank": 316,
 "id": "2023ALDR02",
 "best": "22.27",
 "competition": 13462
 },
 {
-"rank": 316,
+"rank": 317,
 "id": "2023BURN01",
 "best": "22.30",
 "competition": 14183
 },
 {
-"rank": 318,
+"rank": 319,
 "id": "2005GUST02",
 "best": "22.52",
 "competition": 2611
 },
 {
-"rank": 319,
+"rank": 320,
 "id": "2019GANU01",
 "best": "22.92",
 "competition": 5797
 },
 {
-"rank": 320,
+"rank": 321,
 "id": "2024LONG24",
 "best": "23.06",
 "competition": 17650
 },
 {
-"rank": 321,
+"rank": 322,
 "id": "2015LEVI01",
 "best": "23.43",
 "age": 60,
 "competition": 3214
 },
 {
-"rank": 323,
+"rank": 324,
 "id": "2008HERN02",
 "best": "23.66",
 "age": 60,
 "competition": 9831
 },
 {
-"rank": 324,
+"rank": 325,
 "id": "2025SCHM04",
 "best": "23.75",
 "competition": 13823
 },
 {
-"rank": 325,
+"rank": 326,
 "id": "2019MILL10",
 "best": "23.98",
 "competition": 5894
 },
 {
-"rank": 327,
+"rank": 328,
 "id": "2018VILJ02",
 "best": "24.23",
 "competition": 5415
 },
 {
-"rank": 328,
+"rank": 329,
 "id": "2023RITT04",
 "best": "24.63",
 "competition": 13266
 },
 {
-"rank": 329,
+"rank": 330,
 "id": "2004LUIS03",
 "best": "24.94",
 "age": 60,
 "competition": 8189
 },
 {
-"rank": 330,
+"rank": 331,
 "id": "2011SEOK01",
 "best": "25.02",
 "age": 60,
 "competition": 6207
 },
 {
-"rank": 332,
+"rank": 333,
 "id": "2021TELF01",
 "best": "25.89",
 "competition": 7905
 },
 {
-"rank": 334,
+"rank": 335,
 "id": "2024LAWM01",
 "best": "26.14",
 "age": 60,
 "competition": 12705
 },
 {
-"rank": 335,
+"rank": 336,
 "id": "2024WOLF10",
 "best": "26.20",
 "competition": 16704
 },
 {
-"rank": 337,
+"rank": 338,
 "id": "2025SCHO04",
 "best": "26.34",
 "age": 60,
 "competition": 15990
 },
 {
-"rank": 339,
+"rank": 340,
 "id": "2026MORT08",
 "best": "26.68",
 "competition": 18463
 },
 {
-"rank": 340,
+"rank": 341,
 "id": "2019KANA02",
 "best": "27.51",
 "competition": 6290
 },
 {
-"rank": 341,
+"rank": 342,
 "id": "2013BINI01",
 "best": "29.11",
 "competition": 2800
 },
 {
-"rank": 342,
+"rank": 343,
 "id": "2024AZEV05",
 "best": "29.40",
 "competition": 12272
 },
 {
-"rank": 344,
+"rank": 345,
 "id": "2023TRUE05",
 "best": "30.99",
 "competition": 11845
 },
 {
-"rank": 345,
+"rank": 346,
 "id": "2006LOUI01",
 "best": "31.21",
 "competition": 671
 },
 {
-"rank": 346,
+"rank": 347,
 "id": "2024MAGO02",
 "best": "32.04",
 "competition": 11215
 },
 {
-"rank": 347,
+"rank": 348,
 "id": "2025WILD04",
 "best": "32.28",
 "competition": 15958
 },
 {
-"rank": 349,
+"rank": 350,
 "id": "2019GOFF01",
 "best": "32.46",
 "age": 60,
 "competition": 5849
 },
 {
-"rank": 351,
+"rank": 352,
 "id": "2024MART52",
 "best": "33.96",
 "age": 60,
 "competition": 14289
 },
 {
-"rank": 352,
+"rank": 353,
 "id": "2015LIMA20",
 "best": "34.37",
 "age": 60,
 "competition": 11811
 },
 {
-"rank": 357,
+"rank": 358,
 "id": "2011YANG13",
 "best": "45.82",
 "age": 70,
 "competition": 6207
 },
 {
-"rank": 364,
+"rank": 365,
 "id": "2022KAMA07",
 "best": "1:30.36",
 "age": 60,
@@ -119152,1356 +119244,1362 @@ rankings =
 },
 {
 "rank": 93,
+"id": "2016HOUG03",
+"best": "12.60",
+"competition": 18936
+},
+{
+"rank": 94,
 "id": "2003LARS01",
 "best": "12.64",
 "competition": 1631
 },
 {
-"rank": 94,
+"rank": 95,
 "id": "2025HARF03",
 "best": "12.72",
 "competition": 17924
 },
 {
-"rank": 95,
+"rank": 96,
 "id": "2025FILI01",
 "best": "12.77",
 "competition": 17333
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2015GOSL01",
 "best": "12.79",
 "competition": 6861
 },
 {
-"rank": 96,
+"rank": 97,
 "id": "2022UBBI02",
 "best": "12.79",
 "competition": 18886
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2022RUSH01",
 "best": "12.82",
 "competition": 14592
 },
 {
-"rank": 98,
+"rank": 99,
 "id": "2017CHAR16",
 "best": "12.82",
 "competition": 16402
 },
 {
-"rank": 100,
+"rank": 101,
 "id": "2018GUTI13",
 "best": "12.97",
 "competition": 8250
 },
 {
-"rank": 101,
+"rank": 102,
 "id": "2024FURR01",
 "best": "13.03",
 "competition": 18130
 },
 {
-"rank": 102,
+"rank": 103,
 "id": "2018SEMO01",
 "best": "13.05",
 "competition": 12300
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2026GROH01",
 "best": "13.17",
 "competition": 17153
 },
 {
-"rank": 103,
+"rank": 104,
 "id": "2007OEYM01",
 "best": "13.17",
 "competition": 11367
 },
 {
-"rank": 105,
+"rank": 106,
 "id": "2012PETR01",
 "best": "13.21",
 "competition": 18070
 },
 {
-"rank": 106,
+"rank": 107,
 "id": "2025GABE01",
 "best": "13.23",
 "competition": 14842
 },
 {
-"rank": 108,
+"rank": 109,
 "id": "2009OKED01",
 "best": "13.38",
 "competition": 690
 },
 {
-"rank": 109,
+"rank": 110,
 "id": "2016BREW04",
 "best": "13.42",
 "competition": 18623
 },
 {
-"rank": 110,
+"rank": 111,
 "id": "2024GROP01",
 "best": "13.43",
 "competition": 13436
 },
 {
-"rank": 112,
+"rank": 113,
 "id": "2016ESCR01",
 "best": "13.50",
 "competition": 5609
 },
 {
-"rank": 113,
+"rank": 114,
 "id": "2011WRIG01",
 "best": "13.56",
 "competition": 9452
 },
 {
-"rank": 114,
+"rank": 115,
 "id": "2023THOR04",
 "best": "13.60",
 "competition": 13739
 },
 {
-"rank": 115,
+"rank": 116,
 "id": "2005KOCZ01",
 "best": "13.62",
 "competition": 18430
 },
 {
-"rank": 116,
+"rank": 117,
 "id": "2023NASA01",
 "best": "13.68",
 "competition": 18113
 },
 {
-"rank": 117,
+"rank": 118,
 "id": "2023JAWO04",
 "best": "13.69",
 "competition": 18681
 },
 {
-"rank": 118,
+"rank": 119,
 "id": "2025PAST01",
 "best": "13.74",
 "competition": 17516
 },
 {
-"rank": 119,
+"rank": 120,
 "id": "2013HUBH01",
 "best": "13.80",
 "competition": 5267
 },
 {
-"rank": 120,
+"rank": 121,
 "id": "2018COOK04",
 "best": "13.87",
 "age": 60,
 "competition": 7540
 },
 {
-"rank": 121,
+"rank": 122,
 "id": "2019WAIT02",
 "best": "13.94",
 "competition": 12465
 },
 {
-"rank": 122,
+"rank": 123,
 "id": "2017SAWA01",
 "best": "13.95",
 "competition": 8111
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2022ALAZ01",
 "best": "14.01",
 "competition": 18109
 },
 {
-"rank": 123,
+"rank": 124,
 "id": "2024HOST04",
 "best": "14.01",
 "competition": 17936
 },
 {
-"rank": 125,
+"rank": 126,
 "id": "2017DAOU01",
 "best": "14.03",
 "competition": 9765
 },
 {
-"rank": 126,
+"rank": 127,
 "id": "2019GOKE01",
 "best": "14.18",
 "age": 60,
 "competition": 14548
 },
 {
-"rank": 127,
+"rank": 128,
 "id": "2023BAYJ01",
 "best": "14.20",
 "competition": 17331
 },
 {
-"rank": 128,
+"rank": 129,
 "id": "2008RIJK01",
 "best": "14.28",
 "competition": 4747
 },
 {
-"rank": 129,
+"rank": 130,
 "id": "2024MUNO17",
 "best": "14.34",
 "competition": 18389
 },
 {
-"rank": 130,
+"rank": 131,
 "id": "2014RIEM01",
 "best": "14.35",
 "competition": 17303
 },
 {
-"rank": 131,
+"rank": 132,
 "id": "2021CAPI01",
 "best": "14.42",
 "competition": 17334
 },
 {
-"rank": 131,
+"rank": 132,
 "id": "2024YOUN27",
 "best": "14.42",
 "competition": 15925
 },
 {
-"rank": 131,
+"rank": 132,
 "id": "2022AMAR09",
 "best": "14.42",
 "age": 60,
 "competition": 16269
 },
 {
-"rank": 134,
+"rank": 135,
 "id": "2012PLAC01",
 "best": "14.43",
 "competition": 7436
 },
 {
-"rank": 135,
+"rank": 136,
 "id": "2022STEE06",
 "best": "14.44",
 "competition": 17855
 },
 {
-"rank": 136,
+"rank": 137,
 "id": "2024CLAR01",
 "best": "14.45",
 "competition": 16226
 },
 {
-"rank": 137,
+"rank": 138,
 "id": "2012HAMA02",
 "best": "14.51",
 "competition": 16911
 },
 {
-"rank": 138,
+"rank": 139,
 "id": "2013COPP01",
 "best": "14.65",
 "competition": 15833
 },
 {
-"rank": 140,
+"rank": 141,
 "id": "2022SCHO07",
 "best": "14.69",
 "competition": 13125
 },
 {
-"rank": 141,
+"rank": 142,
 "id": "2023LIUJ12",
 "best": "14.70",
 "competition": 18861
 },
 {
-"rank": 143,
+"rank": 144,
 "id": "2017SHEI04",
 "best": "14.78",
 "competition": 6241
 },
 {
-"rank": 144,
+"rank": 145,
 "id": "2022HILL10",
 "best": "14.83",
 "age": 60,
 "competition": 14976
 },
 {
-"rank": 145,
+"rank": 146,
 "id": "2015REYE08",
 "best": "14.95",
 "competition": 9204
 },
 {
-"rank": 146,
+"rank": 147,
 "id": "2018GILL07",
 "best": "15.09",
 "competition": 17219
 },
 {
-"rank": 147,
+"rank": 148,
 "id": "2023CERN02",
 "best": "15.16",
 "competition": 15757
 },
 {
-"rank": 147,
+"rank": 148,
 "id": "2023VALV04",
 "best": "15.16",
 "competition": 15942
 },
 {
-"rank": 149,
+"rank": 150,
 "id": "2025KEND04",
 "best": "15.30",
 "competition": 17854
 },
 {
-"rank": 150,
+"rank": 151,
 "id": "2023NABA01",
 "best": "15.31",
 "competition": 18631
 },
 {
-"rank": 151,
+"rank": 152,
 "id": "2018BENN01",
 "best": "15.32",
 "age": 60,
 "competition": 9451
 },
 {
-"rank": 152,
+"rank": 153,
 "id": "2022RICH09",
 "best": "15.50",
 "competition": 10711
 },
 {
-"rank": 153,
+"rank": 154,
 "id": "2022FURS03",
 "best": "15.57",
 "competition": 13890
 },
 {
-"rank": 154,
+"rank": 155,
 "id": "2021KAWA01",
 "best": "15.86",
 "competition": 10020
 },
 {
-"rank": 155,
+"rank": 156,
 "id": "2021THOM04",
 "best": "15.88",
 "competition": 8864
 },
 {
-"rank": 156,
+"rank": 157,
 "id": "2015BEUK01",
 "best": "15.89",
 "competition": 15483
 },
 {
-"rank": 157,
+"rank": 158,
 "id": "2005ASPE01",
 "best": "15.94",
 "competition": 6744
 },
 {
-"rank": 158,
+"rank": 159,
 "id": "2024FOST07",
 "best": "15.97",
 "competition": 13625
 },
 {
-"rank": 159,
+"rank": 160,
 "id": "2022TERR02",
 "best": "15.98",
 "competition": 16056
 },
 {
-"rank": 160,
+"rank": 161,
 "id": "2015KIMH04",
 "best": "16.02",
 "competition": 18113
 },
 {
-"rank": 161,
+"rank": 162,
 "id": "2006KASP02",
 "best": "16.12",
 "competition": 13451
 },
 {
-"rank": 162,
+"rank": 163,
 "id": "2025GLOW01",
 "best": "16.21",
 "competition": 17318
 },
 {
-"rank": 163,
+"rank": 164,
 "id": "2017CREA01",
 "best": "16.25",
 "competition": 5500
 },
 {
-"rank": 164,
+"rank": 165,
 "id": "2024POTT03",
 "best": "16.39",
 "competition": 13266
 },
 {
-"rank": 165,
+"rank": 166,
 "id": "2022HUIC01",
 "best": "16.40",
 "competition": 13292
 },
 {
-"rank": 166,
+"rank": 167,
 "id": "2023ALBR03",
 "best": "16.49",
 "age": 60,
 "competition": 18872
 },
 {
-"rank": 167,
+"rank": 168,
 "id": "2023LEMO04",
 "best": "16.58",
 "competition": 18522
 },
 {
-"rank": 168,
+"rank": 169,
 "id": "2011SALA06",
 "best": "16.62",
 "competition": 3175
 },
 {
-"rank": 171,
+"rank": 172,
 "id": "2018MART35",
 "best": "16.72",
 "competition": 14904
 },
 {
-"rank": 173,
+"rank": 174,
 "id": "2019BOWE05",
 "best": "16.79",
 "competition": 8142
 },
 {
-"rank": 174,
+"rank": 175,
 "id": "2013DEAR01",
 "best": "16.80",
 "competition": 8940
 },
 {
-"rank": 175,
+"rank": 176,
 "id": "2016DEXT02",
 "best": "16.81",
 "competition": 8236
 },
 {
-"rank": 176,
+"rank": 177,
 "id": "2024DILL03",
 "best": "16.83",
 "age": 70,
 "competition": 18471
 },
 {
-"rank": 177,
+"rank": 178,
 "id": "2017ROSS10",
 "best": "16.84",
 "competition": 5346
 },
 {
-"rank": 177,
+"rank": 178,
 "id": "2020JENN01",
 "best": "16.84",
 "competition": 15369
 },
 {
-"rank": 179,
+"rank": 180,
 "id": "2023JALK02",
 "best": "16.86",
 "competition": 17475
 },
 {
-"rank": 180,
+"rank": 181,
 "id": "2018LAMU01",
 "best": "16.90",
 "competition": 14301
 },
 {
-"rank": 181,
+"rank": 182,
 "id": "2016BALA16",
 "best": "16.96",
 "competition": 13012
 },
 {
-"rank": 182,
+"rank": 183,
 "id": "2020JOHA02",
 "best": "17.06",
 "competition": 8280
 },
 {
-"rank": 183,
+"rank": 184,
 "id": "2023PRUV01",
 "best": "17.14",
 "competition": 17333
 },
 {
-"rank": 184,
+"rank": 185,
 "id": "2022POTT04",
 "best": "17.15",
 "competition": 15182
 },
 {
-"rank": 185,
+"rank": 186,
 "id": "2015REGE02",
 "best": "17.23",
 "competition": 12211
 },
 {
-"rank": 186,
+"rank": 187,
 "id": "2023ROUN02",
 "best": "17.26",
 "competition": 16618
 },
 {
-"rank": 187,
+"rank": 188,
 "id": "2026SANZ03",
 "best": "17.29",
 "competition": 17992
 },
 {
-"rank": 188,
+"rank": 189,
 "id": "2018CHOD01",
 "best": "17.30",
 "competition": 9701
 },
 {
-"rank": 189,
+"rank": 190,
 "id": "2022WITT01",
 "best": "17.34",
 "competition": 9452
 },
 {
-"rank": 190,
+"rank": 191,
 "id": "2017GEES01",
 "best": "17.35",
 "competition": 8304
 },
 {
-"rank": 191,
+"rank": 192,
 "id": "2026REPE01",
 "best": "17.37",
 "competition": 18886
 },
 {
-"rank": 192,
+"rank": 193,
 "id": "2011NARA04",
 "best": "17.38",
 "age": 60,
 "competition": 16155
 },
 {
-"rank": 193,
+"rank": 194,
 "id": "2021FOJT01",
 "best": "17.40",
 "age": 60,
 "competition": 18338
 },
 {
-"rank": 194,
+"rank": 195,
 "id": "2024COCH04",
 "best": "17.44",
 "competition": 16261
 },
 {
-"rank": 195,
+"rank": 196,
 "id": "2015GREI02",
 "best": "17.45",
 "competition": 5021
 },
 {
-"rank": 197,
+"rank": 198,
 "id": "2024POPE03",
 "best": "17.61",
 "competition": 14541
 },
 {
-"rank": 198,
+"rank": 199,
 "id": "2024MADD03",
 "best": "17.66",
 "competition": 15925
 },
 {
-"rank": 200,
+"rank": 201,
 "id": "2025JANS08",
 "best": "17.87",
 "competition": 18150
 },
 {
-"rank": 201,
+"rank": 202,
 "id": "2024DELI03",
 "best": "17.95",
 "competition": 17987
 },
 {
-"rank": 202,
+"rank": 203,
 "id": "2023PUGH01",
 "best": "17.96",
 "competition": 16384
 },
 {
-"rank": 203,
+"rank": 204,
 "id": "2018PERE37",
 "best": "17.98",
 "competition": 15712
 },
 {
-"rank": 204,
+"rank": 205,
 "id": "2022MAYF04",
 "best": "18.02",
 "age": 60,
 "competition": 11162
 },
 {
-"rank": 205,
+"rank": 206,
 "id": "2023CHAU13",
 "best": "18.05",
 "competition": 18152
 },
 {
-"rank": 206,
+"rank": 207,
 "id": "2022BORG04",
 "best": "18.16",
 "competition": 8904
 },
 {
-"rank": 207,
+"rank": 208,
 "id": "2022CAMP23",
 "best": "18.20",
 "competition": 11491
 },
 {
-"rank": 207,
+"rank": 208,
 "id": "2025JENZ01",
 "best": "18.20",
 "competition": 18388
 },
 {
-"rank": 209,
+"rank": 210,
 "id": "2015STOP01",
 "best": "18.29",
 "competition": 8205
 },
 {
-"rank": 210,
+"rank": 211,
 "id": "2025DJOJ01",
 "best": "18.35",
 "competition": 17990
 },
 {
-"rank": 211,
+"rank": 212,
 "id": "2025FUJI12",
 "best": "18.62",
 "competition": 17847
 },
 {
-"rank": 211,
+"rank": 212,
 "id": "2015DULE03",
 "best": "18.62",
 "competition": 8893
 },
 {
-"rank": 214,
+"rank": 215,
 "id": "2007DOUT01",
 "best": "18.68",
 "competition": 4606
 },
 {
-"rank": 215,
+"rank": 216,
 "id": "2018JOHN29",
 "best": "18.69",
 "competition": 4815
 },
 {
-"rank": 216,
+"rank": 217,
 "id": "2016CHOW02",
 "best": "18.70",
 "competition": 4988
 },
 {
-"rank": 218,
+"rank": 219,
 "id": "2024NEAL03",
 "best": "18.78",
 "competition": 16572
 },
 {
-"rank": 220,
+"rank": 221,
 "id": "2025VOBO01",
 "best": "18.81",
 "competition": 17606
 },
 {
-"rank": 221,
+"rank": 222,
 "id": "2008BERG04",
 "best": "19.00",
 "age": 70,
 "competition": 17647
 },
 {
-"rank": 222,
+"rank": 223,
 "id": "2024PINT18",
 "best": "19.14",
 "competition": 17956
 },
 {
-"rank": 223,
+"rank": 224,
 "id": "2023CLOY01",
 "best": "19.17",
 "competition": 9097
 },
 {
-"rank": 225,
+"rank": 226,
 "id": "2024FALA01",
 "best": "19.43",
 "competition": 13857
 },
 {
-"rank": 226,
+"rank": 227,
 "id": "2024ITOM01",
 "best": "19.58",
 "age": 60,
 "competition": 16911
 },
 {
-"rank": 229,
+"rank": 230,
 "id": "2023THOM44",
 "best": "20.04",
 "competition": 14412
 },
 {
-"rank": 231,
+"rank": 232,
 "id": "2017ENGE03",
 "best": "20.47",
 "competition": 18190
 },
 {
-"rank": 232,
+"rank": 233,
 "id": "2025HIBS01",
 "best": "20.51",
 "competition": 18819
 },
 {
-"rank": 233,
+"rank": 234,
 "id": "2022GERA05",
 "best": "20.66",
 "competition": 15086
 },
 {
-"rank": 235,
+"rank": 236,
 "id": "2018FOST04",
 "best": "20.79",
 "age": 60,
 "competition": 18845
 },
 {
-"rank": 236,
+"rank": 237,
 "id": "2024ALLE15",
 "best": "21.00",
 "competition": 15542
 },
 {
-"rank": 237,
+"rank": 238,
 "id": "2022SONG01",
 "best": "21.04",
 "competition": 17813
 },
 {
-"rank": 239,
+"rank": 240,
 "id": "2023SKJO02",
 "best": "21.17",
 "competition": 16542
 },
 {
-"rank": 239,
+"rank": 240,
 "id": "2025MARU02",
 "best": "21.17",
 "competition": 16887
 },
 {
-"rank": 241,
+"rank": 242,
 "id": "2022PEDE02",
 "best": "21.22",
 "competition": 8385
 },
 {
-"rank": 242,
+"rank": 243,
 "id": "2023KIRS02",
 "best": "21.32",
 "competition": 14885
 },
 {
-"rank": 244,
+"rank": 245,
 "id": "2019WATT03",
 "best": "21.50",
 "competition": 15334
 },
 {
-"rank": 245,
+"rank": 246,
 "id": "2016CHOW03",
 "best": "21.57",
 "competition": 4988
 },
 {
-"rank": 246,
+"rank": 247,
 "id": "2024WILS15",
 "best": "21.72",
 "competition": 16714
 },
 {
-"rank": 247,
+"rank": 248,
 "id": "2025MADR02",
 "best": "21.77",
 "competition": 14861
 },
 {
-"rank": 248,
+"rank": 249,
 "id": "2026DUMU01",
 "best": "22.16",
 "age": 60,
 "competition": 16948
 },
 {
-"rank": 249,
+"rank": 250,
 "id": "2010ROUL01",
 "best": "22.26",
 "competition": 17956
 },
 {
-"rank": 250,
+"rank": 251,
 "id": "2025PLOO02",
 "best": "22.38",
 "competition": 17532
 },
 {
-"rank": 251,
+"rank": 252,
 "id": "2024TOPO05",
 "best": "22.43",
 "age": 70,
 "competition": 17017
 },
 {
-"rank": 252,
+"rank": 253,
 "id": "2025STUA02",
 "best": "22.46",
 "age": 70,
 "competition": 18064
 },
 {
-"rank": 253,
+"rank": 254,
 "id": "2024SQUI02",
 "best": "22.54",
 "competition": 18298
 },
 {
-"rank": 255,
+"rank": 256,
 "id": "2023ZACH03",
 "best": "22.72",
 "competition": 16101
 },
 {
-"rank": 256,
+"rank": 257,
 "id": "2024JARO03",
 "best": "23.02",
 "competition": 18033
 },
 {
-"rank": 257,
+"rank": 258,
 "id": "2024WELS02",
 "best": "23.14",
 "competition": 16445
 },
 {
-"rank": 260,
+"rank": 261,
 "id": "2005VANH02",
 "best": "23.85",
 "competition": 1506
 },
 {
-"rank": 262,
+"rank": 263,
 "id": "2026SUND05",
 "best": "24.02",
 "competition": 18713
 },
 {
-"rank": 263,
+"rank": 264,
 "id": "2019TURE01",
 "best": "24.16",
 "competition": 9855
 },
 {
-"rank": 264,
+"rank": 265,
 "id": "2024LUND03",
 "best": "24.31",
 "competition": 13074
 },
 {
-"rank": 265,
+"rank": 266,
 "id": "2018NICH04",
 "best": "24.62",
 "competition": 9345
 },
 {
-"rank": 266,
+"rank": 267,
 "id": "2023PART04",
 "best": "24.70",
 "competition": 18511
 },
 {
-"rank": 267,
+"rank": 268,
 "id": "2023MILL57",
 "best": "24.77",
 "age": 80,
 "competition": 18807
 },
 {
-"rank": 268,
+"rank": 269,
 "id": "2022STON02",
 "best": "24.89",
 "age": 70,
 "competition": 7855
 },
 {
-"rank": 269,
+"rank": 270,
 "id": "2023HANN05",
 "best": "24.92",
 "competition": 10787
 },
 {
-"rank": 270,
+"rank": 271,
 "id": "2024HUBE04",
 "best": "25.15",
 "competition": 15137
 },
 {
-"rank": 271,
+"rank": 272,
 "id": "2015HASU01",
 "best": "25.25",
 "competition": 11452
 },
 {
-"rank": 272,
+"rank": 273,
 "id": "2023BURN01",
 "best": "25.27",
 "competition": 14183
 },
 {
-"rank": 273,
+"rank": 274,
 "id": "2024SCHU10",
 "best": "25.39",
 "competition": 13890
 },
 {
-"rank": 274,
+"rank": 275,
 "id": "2025TORR26",
 "best": "25.46",
 "competition": 16623
 },
 {
-"rank": 275,
+"rank": 276,
 "id": "2020BRAN04",
 "best": "25.56",
 "competition": 15445
 },
 {
-"rank": 276,
+"rank": 277,
 "id": "2024KIMS07",
 "best": "25.73",
 "competition": 16305
 },
 {
-"rank": 277,
+"rank": 278,
 "id": "2022MEZL01",
 "best": "25.90",
 "competition": 14615
 },
 {
-"rank": 279,
+"rank": 280,
 "id": "2025STRA06",
 "best": "25.99",
 "age": 80,
 "competition": 17217
 },
 {
-"rank": 280,
+"rank": 281,
 "id": "2026GONZ17",
 "best": "26.57",
 "competition": 17854
 },
 {
-"rank": 281,
+"rank": 282,
 "id": "2019CALI06",
 "best": "26.67",
 "competition": 8534
 },
 {
-"rank": 282,
+"rank": 283,
 "id": "2009JOYC01",
 "best": "27.09",
 "competition": 357
 },
 {
-"rank": 283,
+"rank": 284,
 "id": "2016GOSL01",
 "best": "27.29",
 "competition": 6583
 },
 {
-"rank": 284,
+"rank": 285,
 "id": "2023REIN12",
 "best": "27.41",
 "age": 60,
 "competition": 16962
 },
 {
-"rank": 286,
+"rank": 287,
 "id": "2024SLIW01",
 "best": "27.63",
 "competition": 18151
 },
 {
-"rank": 287,
+"rank": 288,
 "id": "2017VRIE02",
 "best": "27.71",
 "competition": 3708
 },
 {
-"rank": 288,
+"rank": 289,
 "id": "2005WOIT01",
 "best": "27.72",
 "competition": 14731
 },
 {
-"rank": 289,
+"rank": 290,
 "id": "2022SZUS01",
 "best": "28.18",
 "competition": 14716
 },
 {
-"rank": 290,
+"rank": 291,
 "id": "2023MORA38",
 "best": "28.41",
 "competition": 14007
 },
 {
-"rank": 292,
+"rank": 293,
 "id": "2023LONG04",
 "best": "28.79",
 "age": 60,
 "competition": 17650
 },
 {
-"rank": 293,
+"rank": 294,
 "id": "2024GRAC04",
 "best": "29.09",
 "competition": 17004
 },
 {
-"rank": 294,
+"rank": 295,
 "id": "2023CONN08",
 "best": "29.18",
 "competition": 15682
 },
 {
-"rank": 296,
+"rank": 297,
 "id": "2015BROO01",
 "best": "29.42",
 "competition": 3277
 },
 {
-"rank": 297,
+"rank": 298,
 "id": "2022JEHA01",
 "best": "29.50",
 "competition": 16877
 },
 {
-"rank": 299,
+"rank": 300,
 "id": "2022AASE01",
 "best": "29.97",
 "age": 60,
 "competition": 17956
 },
 {
-"rank": 300,
+"rank": 301,
 "id": "2018VILJ02",
 "best": "30.35",
 "competition": 5415
 },
 {
-"rank": 302,
+"rank": 303,
 "id": "2023LYAN01",
 "best": "30.54",
 "age": 60,
 "competition": 14792
 },
 {
-"rank": 304,
+"rank": 305,
 "id": "2023DARM01",
 "best": "31.34",
 "competition": 12811
 },
 {
-"rank": 305,
+"rank": 306,
 "id": "2017MEGA01",
 "best": "31.47",
 "competition": 3740
 },
 {
-"rank": 306,
+"rank": 307,
 "id": "2012BOWE01",
 "best": "31.52",
 "age": 70,
 "competition": 1975
 },
 {
-"rank": 307,
+"rank": 308,
 "id": "2004LUIS03",
 "best": "31.62",
 "age": 60,
 "competition": 8189
 },
 {
-"rank": 308,
+"rank": 309,
 "id": "2025DAVI11",
 "best": "31.80",
 "age": 60,
 "competition": 17241
 },
 {
-"rank": 309,
+"rank": 310,
 "id": "2017KUMI01",
 "best": "32.07",
 "age": 70,
 "competition": 5125
 },
 {
-"rank": 310,
+"rank": 311,
 "id": "2025HUET01",
 "best": "32.09",
 "competition": 14540
 },
 {
-"rank": 312,
+"rank": 313,
 "id": "2025SCHM04",
 "best": "32.14",
 "competition": 13823
 },
 {
-"rank": 312,
+"rank": 313,
 "id": "2022REEH01",
 "best": "32.14",
 "competition": 8484
 },
 {
-"rank": 315,
+"rank": 316,
 "id": "2006NORS01",
 "best": "32.32",
 "competition": 646
 },
 {
-"rank": 316,
+"rank": 317,
 "id": "2019MILL10",
 "best": "33.14",
 "competition": 5894
 },
 {
-"rank": 317,
+"rank": 318,
 "id": "2015LEVI01",
 "best": "33.39",
 "age": 60,
 "competition": 2921
 },
 {
-"rank": 318,
+"rank": 319,
 "id": "2025SCHO04",
 "best": "33.70",
 "age": 60,
 "competition": 15990
 },
 {
-"rank": 319,
+"rank": 320,
 "id": "2023RITT04",
 "best": "34.52",
 "competition": 13266
 },
 {
-"rank": 321,
+"rank": 322,
 "id": "2026MORT08",
 "best": "34.85",
 "competition": 18463
 },
 {
-"rank": 322,
+"rank": 323,
 "id": "2024BOIS03",
 "best": "35.31",
 "age": 60,
 "competition": 15061
 },
 {
-"rank": 323,
+"rank": 324,
 "id": "2011SEOK01",
 "best": "35.38",
 "age": 60,
 "competition": 6118
 },
 {
-"rank": 324,
+"rank": 325,
 "id": "2024WOLF10",
 "best": "35.98",
 "competition": 16704
 },
 {
-"rank": 325,
+"rank": 326,
 "id": "2006LOUI01",
 "best": "36.21",
 "competition": 671
 },
 {
-"rank": 326,
+"rank": 327,
 "id": "2019GANU01",
 "best": "36.27",
 "competition": 5797
 },
 {
-"rank": 327,
+"rank": 328,
 "id": "2026MENA04",
 "best": "36.56",
 "competition": 17475
 },
 {
-"rank": 328,
+"rank": 329,
 "id": "2024LAWM01",
 "best": "36.75",
 "age": 60,
 "competition": 12705
 },
 {
-"rank": 329,
+"rank": 330,
 "id": "2025WILD04",
 "best": "38.06",
 "competition": 15958
 },
 {
-"rank": 330,
+"rank": 331,
 "id": "2016ODEG01",
 "best": "38.93",
 "competition": 4338
 },
 {
-"rank": 331,
+"rank": 332,
 "id": "2015LIMA20",
 "best": "38.97",
 "age": 60,
 "competition": 9103
 },
 {
-"rank": 333,
+"rank": 334,
 "id": "2023ALDR02",
 "best": "39.08",
 "competition": 13462
 },
 {
-"rank": 334,
+"rank": 335,
 "id": "2024HYMA01",
 "best": "39.44",
 "competition": 15305
 },
 {
-"rank": 335,
+"rank": 336,
 "id": "2024MAGO02",
 "best": "40.37",
 "competition": 11215
 },
 {
-"rank": 337,
+"rank": 338,
 "id": "2019GOFF01",
 "best": "42.69",
 "age": 60,
 "competition": 5849
 },
 {
-"rank": 339,
+"rank": 340,
 "id": "2019ALSH04",
 "best": "45.45",
 "competition": 15339
 },
 {
-"rank": 340,
+"rank": 341,
 "id": "2024LONG24",
 "best": "45.51",
 "competition": 17650
 },
 {
-"rank": 341,
+"rank": 342,
 "id": "2021TELF01",
 "best": "46.48",
 "competition": 7905
 },
 {
-"rank": 342,
+"rank": 343,
 "id": "2017HESS02",
 "best": "46.98",
 "competition": 12288
 },
 {
-"rank": 344,
+"rank": 345,
 "id": "2019KANA02",
 "best": "49.69",
 "competition": 6290
 },
 {
-"rank": 345,
+"rank": 346,
 "id": "2024AZEV05",
 "best": "50.31",
 "competition": 12272
 },
 {
-"rank": 347,
+"rank": 348,
 "id": "2013BINI01",
 "best": "51.37",
 "competition": 2800
 },
 {
-"rank": 348,
+"rank": 349,
 "id": "2024MART52",
 "best": "51.54",
 "age": 60,
 "competition": 14289
 },
 {
-"rank": 349,
+"rank": 350,
 "id": "2008HERN02",
 "best": "55.97",
 "age": 60,
 "competition": 8686
 },
 {
-"rank": 350,
+"rank": 351,
 "id": "2011YANG13",
 "best": "59.61",
 "age": 70,
@@ -122815,1900 +122913,1912 @@ rankings =
 "competition": 12264
 },
 {
-"rank": 294,
+"rank": 293,
+"id": "2024ROSE02",
+"best": "10.41",
+"competition": 18946
+},
+{
+"rank": 295,
 "id": "2015GERL02",
 "best": "10.46",
 "age": 50,
 "competition": 9361
 },
 {
-"rank": 295,
+"rank": 296,
 "id": "2018CUME02",
 "best": "10.47",
 "competition": 6597
 },
 {
-"rank": 296,
+"rank": 297,
 "id": "2024MIHA05",
 "best": "10.53",
 "competition": 18886
 },
 {
-"rank": 297,
+"rank": 298,
 "id": "2023WHIT43",
 "best": "10.56",
 "competition": 17017
 },
 {
-"rank": 299,
+"rank": 300,
 "id": "2025HAMM05",
 "best": "10.61",
 "competition": 14833
 },
 {
-"rank": 299,
+"rank": 300,
 "id": "2023SPOR03",
 "best": "10.61",
 "competition": 17813
 },
 {
-"rank": 299,
+"rank": 300,
 "id": "2017GAFF04",
 "best": "10.61",
 "competition": 11249
 },
 {
-"rank": 302,
+"rank": 303,
 "id": "2024WATE02",
 "best": "10.65",
 "competition": 18266
 },
 {
-"rank": 303,
+"rank": 304,
 "id": "2019GOKE01",
 "best": "10.66",
 "age": 50,
 "competition": 9170
 },
 {
-"rank": 304,
+"rank": 305,
 "id": "2016BREW04",
 "best": "10.73",
 "competition": 13518
 },
 {
-"rank": 305,
+"rank": 306,
 "id": "2024YOUN27",
 "best": "10.75",
 "age": 50,
 "competition": 15925
 },
 {
-"rank": 305,
+"rank": 306,
 "id": "2022PEDE02",
 "best": "10.75",
 "age": 50,
 "competition": 9002
 },
 {
-"rank": 307,
+"rank": 308,
 "id": "2019TIMM01",
 "best": "10.82",
 "competition": 12030
 },
 {
-"rank": 308,
+"rank": 309,
 "id": "2018GRAG01",
 "best": "10.86",
 "competition": 6646
 },
 {
-"rank": 309,
+"rank": 310,
 "id": "2024POTT03",
 "best": "10.94",
 "age": 50,
 "competition": 14009
 },
 {
-"rank": 311,
+"rank": 312,
 "id": "2024VORK02",
 "best": "10.96",
 "competition": 15628
 },
 {
-"rank": 312,
+"rank": 313,
 "id": "2022DAVI10",
 "best": "11.00",
 "competition": 14300
 },
 {
-"rank": 312,
+"rank": 313,
 "id": "2021NIEP01",
 "best": "11.00",
 "competition": 13624
 },
 {
-"rank": 314,
+"rank": 315,
 "id": "2024HOST04",
 "best": "11.04",
 "age": 50,
 "competition": 18828
 },
 {
-"rank": 315,
+"rank": 316,
 "id": "2024GROP01",
 "best": "11.08",
 "age": 50,
 "competition": 14615
 },
 {
-"rank": 315,
+"rank": 316,
 "id": "2006GALE01",
 "best": "11.08",
 "competition": 5376
 },
 {
-"rank": 317,
+"rank": 318,
 "id": "2023WAMA01",
 "best": "11.11",
 "competition": 14370
 },
 {
-"rank": 318,
+"rank": 319,
 "id": "2024GOOS03",
 "best": "11.12",
 "competition": 16064
 },
 {
-"rank": 320,
+"rank": 321,
 "id": "2025RIGG02",
 "best": "11.20",
 "competition": 17636
 },
 {
-"rank": 321,
+"rank": 322,
 "id": "2023GILB07",
 "best": "11.22",
 "competition": 17580
 },
 {
-"rank": 321,
+"rank": 322,
 "id": "2023PUGH01",
 "best": "11.22",
 "age": 50,
 "competition": 15743
 },
 {
-"rank": 323,
+"rank": 324,
 "id": "2023NEVE02",
 "best": "11.23",
 "competition": 13469
 },
 {
-"rank": 323,
+"rank": 324,
 "id": "2021FOJT01",
 "best": "11.23",
 "age": 50,
 "competition": 7632
 },
 {
-"rank": 325,
+"rank": 326,
 "id": "2007DOUT01",
 "best": "11.24",
 "age": 60,
 "competition": 13856
 },
 {
-"rank": 326,
+"rank": 327,
 "id": "2024MADD03",
 "best": "11.25",
 "age": 50,
 "competition": 16893
 },
 {
-"rank": 327,
+"rank": 328,
 "id": "2017GEES01",
 "best": "11.29",
 "age": 50,
 "competition": 7877
 },
 {
-"rank": 328,
+"rank": 329,
 "id": "2018HOSH02",
 "best": "11.35",
 "age": 50,
 "competition": 15386
 },
 {
-"rank": 329,
+"rank": 330,
 "id": "2015BOSW01",
 "best": "11.37",
 "age": 50,
 "competition": 10161
 },
 {
-"rank": 330,
+"rank": 331,
 "id": "2012HINO01",
 "best": "11.39",
 "competition": 5962
 },
 {
-"rank": 330,
+"rank": 331,
 "id": "2020EYOU01",
 "best": "11.39",
 "competition": 16277
 },
 {
-"rank": 332,
+"rank": 333,
 "id": "2015HEIK01",
 "best": "11.46",
 "competition": 3349
 },
 {
-"rank": 334,
+"rank": 335,
 "id": "2016GALE02",
 "best": "11.51",
 "competition": 4443
 },
 {
-"rank": 334,
+"rank": 335,
 "id": "2025LEEJ30",
 "best": "11.51",
 "competition": 18923
 },
 {
-"rank": 336,
+"rank": 337,
 "id": "2025HARF03",
 "best": "11.56",
 "age": 50,
 "competition": 18583
 },
 {
-"rank": 337,
+"rank": 338,
 "id": "2023SZCZ07",
 "best": "11.57",
 "competition": 12812
 },
 {
-"rank": 339,
+"rank": 340,
 "id": "2021KAWA01",
 "best": "11.73",
 "age": 50,
 "competition": 18351
 },
 {
-"rank": 340,
+"rank": 341,
 "id": "2023LIUJ12",
 "best": "11.75",
 "competition": 10648
 },
 {
-"rank": 341,
+"rank": 342,
 "id": "2021JACK05",
 "best": "11.77",
 "competition": 11464
 },
 {
-"rank": 343,
+"rank": 344,
 "id": "2022AMAR09",
 "best": "11.86",
 "age": 60,
 "competition": 13759
 },
 {
-"rank": 344,
+"rank": 345,
 "id": "2012ANGD01",
 "best": "11.89",
 "age": 50,
 "competition": 9466
 },
 {
-"rank": 345,
+"rank": 346,
 "id": "2020DOER01",
 "best": "11.90",
 "competition": 8137
 },
 {
-"rank": 346,
+"rank": 347,
 "id": "2024OASC01",
 "best": "11.98",
 "competition": 18675
 },
 {
-"rank": 347,
+"rank": 348,
 "id": "2015GOSL01",
 "best": "12.02",
 "competition": 3506
 },
 {
-"rank": 348,
+"rank": 349,
 "id": "2018AUVR01",
 "best": "12.03",
 "competition": 6093
 },
 {
-"rank": 348,
+"rank": 349,
 "id": "2023WILS25",
 "best": "12.03",
 "competition": 17898
 },
 {
-"rank": 350,
+"rank": 351,
 "id": "2017MART70",
 "best": "12.05",
 "competition": 4585
 },
 {
-"rank": 351,
+"rank": 352,
 "id": "2017SAWA01",
 "best": "12.12",
 "competition": 5962
 },
 {
-"rank": 352,
+"rank": 353,
 "id": "2025PLOO02",
 "best": "12.19",
 "age": 50,
 "competition": 14527
 },
 {
-"rank": 356,
+"rank": 357,
 "id": "2026REPE01",
 "best": "12.29",
 "age": 50,
 "competition": 16931
 },
 {
-"rank": 357,
+"rank": 358,
 "id": "2022BORG04",
 "best": "12.32",
 "age": 50,
 "competition": 12197
 },
 {
-"rank": 357,
+"rank": 358,
 "id": "2025LUCI01",
 "best": "12.32",
 "competition": 18718
 },
 {
-"rank": 359,
+"rank": 360,
 "id": "2010ANDE01",
 "best": "12.33",
 "competition": 5624
 },
 {
-"rank": 360,
+"rank": 361,
 "id": "2025ERBE01",
 "best": "12.35",
 "competition": 17317
 },
 {
-"rank": 361,
+"rank": 362,
 "id": "2015DULE03",
 "best": "12.39",
 "competition": 6615
 },
 {
-"rank": 361,
+"rank": 362,
 "id": "2012HAMA02",
 "best": "12.39",
 "age": 50,
 "competition": 16911
 },
 {
-"rank": 363,
+"rank": 364,
 "id": "2015LOPE29",
 "best": "12.40",
 "competition": 6560
 },
 {
-"rank": 364,
+"rank": 365,
 "id": "2014JUNH01",
 "best": "12.43",
 "competition": 9855
 },
 {
-"rank": 365,
+"rank": 366,
 "id": "2025BOSC04",
 "best": "12.45",
 "competition": 17937
 },
 {
-"rank": 367,
+"rank": 368,
 "id": "2018KORO08",
 "best": "12.57",
 "competition": 6813
 },
 {
-"rank": 370,
+"rank": 371,
 "id": "2023LEMO04",
 "best": "12.67",
 "competition": 12757
 },
 {
-"rank": 371,
+"rank": 372,
 "id": "2025KIMD06",
 "best": "12.70",
 "competition": 18113
 },
 {
-"rank": 372,
+"rank": 373,
 "id": "2025PAST01",
 "best": "12.73",
 "competition": 15160
 },
 {
-"rank": 373,
+"rank": 374,
 "id": "2026MICH04",
 "best": "12.79",
 "competition": 18514
 },
 {
-"rank": 374,
+"rank": 375,
 "id": "2023MILN05",
 "best": "12.80",
 "competition": 15182
 },
 {
-"rank": 375,
+"rank": 376,
 "id": "2005KOCZ01",
 "best": "12.81",
 "competition": 4468
 },
 {
-"rank": 376,
+"rank": 377,
 "id": "2022COXM01",
 "best": "12.82",
 "competition": 14923
 },
 {
-"rank": 377,
+"rank": 378,
 "id": "2005STIL01",
 "best": "12.85",
 "age": 50,
 "competition": 17605
 },
 {
-"rank": 378,
+"rank": 379,
 "id": "2017SHEI04",
 "best": "12.86",
 "age": 50,
 "competition": 6241
 },
 {
-"rank": 380,
+"rank": 381,
 "id": "2021SKOW02",
 "best": "12.94",
 "competition": 11573
 },
 {
-"rank": 381,
+"rank": 382,
 "id": "2013STEP04",
 "best": "12.95",
 "competition": 15990
 },
 {
-"rank": 383,
+"rank": 384,
 "id": "2024ASHT01",
 "best": "12.98",
 "competition": 17378
 },
 {
-"rank": 384,
+"rank": 385,
 "id": "2023LEEJ22",
 "best": "12.99",
 "age": 50,
 "competition": 16537
 },
 {
-"rank": 385,
+"rank": 386,
 "id": "2018GILL07",
 "best": "13.04",
 "age": 50,
 "competition": 17002
 },
 {
-"rank": 386,
+"rank": 387,
 "id": "2022SILV07",
 "best": "13.12",
 "competition": 8257
 },
 {
-"rank": 387,
+"rank": 388,
 "id": "2018BENN01",
 "best": "13.14",
 "age": 50,
 "competition": 6815
 },
 {
-"rank": 388,
+"rank": 389,
 "id": "2023NASA01",
 "best": "13.15",
 "age": 50,
 "competition": 18820
 },
 {
-"rank": 391,
+"rank": 392,
 "id": "2016BALA16",
 "best": "13.36",
 "age": 50,
 "competition": 17959
 },
 {
-"rank": 392,
+"rank": 393,
 "id": "2013HUBH01",
 "best": "13.38",
 "age": 50,
 "competition": 5267
 },
 {
-"rank": 393,
+"rank": 394,
 "id": "2025KEND04",
 "best": "13.48",
 "age": 50,
 "competition": 18484
 },
 {
-"rank": 395,
+"rank": 396,
 "id": "2025HERR16",
 "best": "13.50",
 "competition": 18104
 },
 {
-"rank": 396,
+"rank": 397,
 "id": "2013DEAR01",
 "best": "13.64",
 "age": 50,
 "competition": 12030
 },
 {
-"rank": 397,
+"rank": 398,
 "id": "2005WOIT01",
 "best": "13.65",
 "competition": 4763
 },
 {
-"rank": 398,
+"rank": 399,
 "id": "2024ANTO11",
 "best": "13.68",
 "competition": 12696
 },
 {
-"rank": 399,
+"rank": 400,
 "id": "2018CHOD01",
 "best": "13.73",
 "competition": 6928
 },
 {
-"rank": 400,
+"rank": 401,
 "id": "2022REJD01",
 "best": "13.75",
 "competition": 17675
 },
 {
-"rank": 401,
+"rank": 402,
 "id": "2023CERN02",
 "best": "13.78",
 "age": 50,
 "competition": 15757
 },
 {
-"rank": 402,
+"rank": 403,
 "id": "2024BYGD02",
 "best": "13.83",
 "competition": 11488
 },
 {
-"rank": 405,
+"rank": 406,
 "id": "2022CAWL01",
 "best": "13.95",
 "competition": 12544
 },
 {
-"rank": 405,
+"rank": 406,
 "id": "2018LEEP04",
 "best": "13.95",
 "competition": 17956
 },
 {
-"rank": 408,
+"rank": 409,
 "id": "2020JENN01",
 "best": "14.00",
 "age": 50,
 "competition": 15369
 },
 {
-"rank": 409,
+"rank": 410,
 "id": "2019BOWE05",
 "best": "14.01",
 "age": 50,
 "competition": 7905
 },
 {
-"rank": 410,
+"rank": 411,
 "id": "2016GOSL01",
 "best": "14.02",
 "competition": 4815
 },
 {
-"rank": 411,
+"rank": 412,
 "id": "2022REYN05",
 "best": "14.03",
 "competition": 16048
 },
 {
-"rank": 412,
+"rank": 413,
 "id": "2003HARD01",
 "best": "14.04",
 "competition": 14869
 },
 {
-"rank": 413,
+"rank": 414,
 "id": "2015HASU01",
 "best": "14.08",
 "age": 50,
 "competition": 11727
 },
 {
-"rank": 414,
+"rank": 415,
 "id": "2009WUMI01",
 "best": "14.09",
 "competition": 14528
 },
 {
-"rank": 415,
+"rank": 416,
 "id": "2025VIDA02",
 "best": "14.15",
 "competition": 18756
 },
 {
-"rank": 416,
+"rank": 417,
 "id": "2025JUMP03",
 "best": "14.20",
 "competition": 15086
 },
 {
-"rank": 417,
+"rank": 418,
 "id": "2025STUA02",
 "best": "14.41",
 "age": 70,
 "competition": 16899
 },
 {
-"rank": 418,
+"rank": 419,
 "id": "2023MCLE12",
 "best": "14.42",
 "competition": 16090
 },
 {
-"rank": 419,
+"rank": 420,
 "id": "2023BOHO01",
 "best": "14.45",
 "competition": 18715
 },
 {
-"rank": 420,
+"rank": 421,
 "id": "2022STEE06",
 "best": "14.53",
 "competition": 9244
 },
 {
-"rank": 421,
+"rank": 422,
 "id": "2017REZH01",
 "best": "14.57",
 "competition": 6632
 },
 {
-"rank": 422,
+"rank": 423,
 "id": "2023BAYJ01",
 "best": "14.62",
 "age": 50,
 "competition": 17538
 },
 {
-"rank": 423,
+"rank": 424,
 "id": "2022HORN10",
 "best": "14.70",
 "competition": 14527
 },
 {
-"rank": 424,
+"rank": 425,
 "id": "2022SYVE02",
 "best": "14.84",
 "competition": 10021
 },
 {
-"rank": 425,
+"rank": 426,
 "id": "2022MAYF04",
 "best": "14.86",
 "age": 60,
 "competition": 10323
 },
 {
-"rank": 426,
+"rank": 427,
 "id": "2009DANA01",
 "best": "14.91",
 "competition": 6316
 },
 {
-"rank": 426,
+"rank": 427,
 "id": "2015STOP01",
 "best": "14.91",
 "competition": 5588
 },
 {
-"rank": 429,
+"rank": 430,
 "id": "2025DINE01",
 "best": "14.92",
 "competition": 18584
 },
 {
-"rank": 429,
+"rank": 430,
 "id": "2022NICH09",
 "best": "14.92",
 "competition": 16536
 },
 {
-"rank": 431,
+"rank": 432,
 "id": "2017GUER16",
 "best": "14.95",
 "competition": 6576
 },
 {
-"rank": 432,
+"rank": 433,
 "id": "2023LOPE43",
 "best": "14.99",
 "competition": 11232
 },
 {
-"rank": 433,
+"rank": 434,
 "id": "2023JAWO04",
 "best": "15.01",
 "age": 50,
 "competition": 17481
 },
 {
-"rank": 434,
+"rank": 435,
 "id": "2023NABA01",
 "best": "15.06",
 "age": 50,
 "competition": 16123
 },
 {
-"rank": 435,
+"rank": 436,
 "id": "2018PRAT13",
 "best": "15.13",
 "competition": 6793
 },
 {
-"rank": 436,
+"rank": 437,
 "id": "2019LAUR05",
 "best": "15.14",
 "competition": 10001
 },
 {
-"rank": 438,
+"rank": 439,
 "id": "2023REGU01",
 "best": "15.23",
 "competition": 12816
 },
 {
-"rank": 439,
+"rank": 440,
 "id": "2025MYER02",
 "best": "15.38",
 "competition": 17914
 },
 {
-"rank": 439,
+"rank": 440,
 "id": "2008YIMV01",
 "best": "15.38",
 "competition": 6054
 },
 {
-"rank": 441,
+"rank": 442,
 "id": "2025OURO01",
 "best": "15.39",
 "competition": 16497
 },
 {
-"rank": 442,
+"rank": 443,
 "id": "2024HODG07",
 "best": "15.49",
 "competition": 17587
 },
 {
-"rank": 445,
+"rank": 446,
 "id": "2023BROW47",
 "best": "15.72",
 "competition": 17956
 },
 {
-"rank": 445,
+"rank": 446,
 "id": "2022DIAS04",
 "best": "15.72",
 "competition": 10474
 },
 {
-"rank": 447,
+"rank": 448,
 "id": "2012WING01",
 "best": "15.73",
 "competition": 3031
 },
 {
-"rank": 448,
+"rank": 449,
 "id": "2024FURR01",
 "best": "15.75",
 "age": 50,
 "competition": 18603
 },
 {
-"rank": 450,
+"rank": 451,
 "id": "2017FIEL01",
 "best": "15.81",
 "competition": 11541
 },
 {
-"rank": 452,
+"rank": 453,
 "id": "2011LAWR01",
 "best": "16.01",
 "competition": 5643
 },
 {
-"rank": 454,
+"rank": 455,
 "id": "2018COPP02",
 "best": "16.04",
 "competition": 5180
 },
 {
-"rank": 456,
+"rank": 457,
 "id": "2023WILH02",
 "best": "16.07",
 "competition": 9447
 },
 {
-"rank": 457,
+"rank": 458,
 "id": "2024MUNO17",
 "best": "16.11",
 "age": 50,
 "competition": 17324
 },
 {
-"rank": 458,
+"rank": 459,
 "id": "2023KRAS01",
 "best": "16.15",
 "competition": 16269
 },
 {
-"rank": 459,
+"rank": 460,
 "id": "2011VOLK01",
 "best": "16.20",
 "competition": 2023
 },
 {
-"rank": 460,
+"rank": 461,
 "id": "2025MCLA01",
 "best": "16.22",
 "age": 50,
 "competition": 16526
 },
 {
-"rank": 461,
+"rank": 462,
 "id": "2025POIN02",
 "best": "16.28",
 "competition": 17198
 },
 {
-"rank": 461,
+"rank": 462,
 "id": "2003POCH01",
 "best": "16.28",
 "competition": 4364
 },
 {
-"rank": 463,
+"rank": 464,
 "id": "2022GERA05",
 "best": "16.33",
 "age": 50,
 "competition": 15086
 },
 {
-"rank": 464,
+"rank": 465,
 "id": "2025STRA06",
 "best": "16.40",
 "age": 80,
 "competition": 17217
 },
 {
-"rank": 465,
+"rank": 466,
 "id": "2018DITT03",
 "best": "16.41",
 "competition": 6544
 },
 {
-"rank": 466,
+"rank": 467,
 "id": "2024DONG09",
 "best": "16.43",
 "competition": 16738
 },
 {
-"rank": 467,
+"rank": 468,
 "id": "2008BERG04",
 "best": "16.47",
 "age": 60,
 "competition": 2611
 },
 {
-"rank": 469,
+"rank": 470,
 "id": "2018MIKY01",
 "best": "16.50",
 "competition": 16537
 },
 {
-"rank": 470,
+"rank": 471,
 "id": "2015SPAD01",
 "best": "16.53",
 "competition": 2842
 },
 {
-"rank": 470,
+"rank": 471,
 "id": "2024PORE01",
 "best": "16.53",
 "competition": 15525
 },
 {
-"rank": 470,
+"rank": 471,
 "id": "2024SORI05",
 "best": "16.53",
 "competition": 15102
 },
 {
-"rank": 473,
+"rank": 474,
 "id": "2024EMMO01",
 "best": "16.57",
 "competition": 14631
 },
 {
-"rank": 473,
+"rank": 474,
 "id": "2024WOLF10",
 "best": "16.57",
 "competition": 14615
 },
 {
-"rank": 475,
+"rank": 476,
 "id": "2010HAMA03",
 "best": "16.59",
 "competition": 1630
 },
 {
-"rank": 476,
+"rank": 477,
 "id": "2025HWAN14",
 "best": "16.67",
 "competition": 18618
 },
 {
-"rank": 477,
+"rank": 478,
 "id": "2024FOST07",
 "best": "16.83",
 "age": 50,
 "competition": 12102
 },
 {
-"rank": 478,
+"rank": 479,
 "id": "2022HAAS02",
 "best": "16.84",
 "competition": 14916
 },
 {
-"rank": 479,
+"rank": 480,
 "id": "2026CALI04",
 "best": "16.87",
 "competition": 18880
 },
 {
-"rank": 481,
+"rank": 482,
 "id": "2015CECC02",
 "best": "16.91",
 "competition": 3867
 },
 {
-"rank": 482,
+"rank": 483,
 "id": "2022MEZL01",
 "best": "16.94",
 "age": 50,
 "competition": 15445
 },
 {
-"rank": 483,
+"rank": 484,
 "id": "2023REIN12",
 "best": "17.01",
 "age": 60,
 "competition": 18528
 },
 {
-"rank": 484,
+"rank": 485,
 "id": "2024MANG09",
 "best": "17.05",
 "competition": 18073
 },
 {
-"rank": 486,
+"rank": 487,
 "id": "2026NELS07",
 "best": "17.08",
 "competition": 18266
 },
 {
-"rank": 487,
+"rank": 488,
 "id": "2024MITC04",
 "best": "17.14",
 "age": 60,
 "competition": 18798
 },
 {
-"rank": 488,
+"rank": 489,
 "id": "2008CARA01",
 "best": "17.15",
 "competition": 8257
 },
 {
-"rank": 490,
+"rank": 491,
 "id": "2017JANS02",
 "best": "17.34",
 "competition": 7449
 },
 {
-"rank": 491,
+"rank": 492,
 "id": "2014JANE01",
 "best": "17.35",
 "competition": 2475
 },
 {
-"rank": 492,
+"rank": 493,
 "id": "2023PETE30",
 "best": "17.43",
 "competition": 12112
 },
 {
 "rank": 493,
+"id": "2025NITT03",
+"best": "17.43",
+"competition": 18936
+},
+{
+"rank": 495,
 "id": "2006KASP02",
 "best": "17.44",
 "competition": 3512
 },
 {
-"rank": 494,
+"rank": 496,
 "id": "2014UGGL01",
 "best": "17.57",
 "competition": 9854
 },
 {
-"rank": 495,
+"rank": 497,
 "id": "2022REEH01",
 "best": "17.67",
 "age": 50,
 "competition": 18385
 },
 {
-"rank": 497,
+"rank": 499,
 "id": "2022CAMP23",
 "best": "17.71",
 "age": 50,
 "competition": 12300
 },
 {
-"rank": 499,
+"rank": 501,
 "id": "2018HUTT01",
 "best": "17.76",
 "competition": 9356
 },
 {
-"rank": 500,
+"rank": 502,
 "id": "2024SUMM01",
 "best": "17.78",
 "competition": 18411
 },
 {
-"rank": 501,
+"rank": 503,
 "id": "2025JANS08",
 "best": "17.82",
 "age": 50,
 "competition": 18755
 },
 {
-"rank": 502,
+"rank": 504,
 "id": "2025BOLA03",
 "best": "17.85",
 "competition": 18484
 },
 {
-"rank": 504,
+"rank": 506,
 "id": "2022RICH09",
 "best": "17.94",
 "age": 50,
 "competition": 13428
 },
 {
-"rank": 507,
+"rank": 509,
 "id": "2022WITT01",
 "best": "18.05",
 "age": 50,
 "competition": 16444
 },
 {
-"rank": 509,
+"rank": 511,
 "id": "2024POPE03",
 "best": "18.18",
 "age": 50,
 "competition": 14541
 },
 {
-"rank": 510,
+"rank": 512,
 "id": "2015TAYL04",
 "best": "18.26",
 "age": 50,
 "competition": 15833
 },
 {
-"rank": 511,
+"rank": 513,
 "id": "2022POTT04",
 "best": "18.30",
 "age": 50,
 "competition": 12655
 },
 {
-"rank": 512,
+"rank": 514,
 "id": "2024JIAN23",
 "best": "18.38",
 "competition": 18878
 },
 {
-"rank": 513,
+"rank": 515,
 "id": "2016GREE02",
 "best": "18.39",
 "competition": 3089
 },
 {
-"rank": 514,
+"rank": 516,
 "id": "2023JONE20",
 "best": "18.46",
 "competition": 12115
 },
 {
-"rank": 515,
+"rank": 517,
 "id": "2026DOWN04",
 "best": "18.61",
 "competition": 18600
 },
 {
-"rank": 516,
+"rank": 518,
 "id": "2016STIN01",
 "best": "18.69",
 "age": 50,
 "competition": 4370
 },
 {
-"rank": 516,
+"rank": 518,
 "id": "2024ROSA27",
 "best": "18.69",
 "competition": 15716
 },
 {
-"rank": 518,
+"rank": 520,
 "id": "2025CUBA04",
 "best": "18.81",
 "competition": 16834
 },
 {
-"rank": 519,
+"rank": 521,
 "id": "2021BENE01",
 "best": "18.82",
 "competition": 12696
 },
 {
-"rank": 520,
+"rank": 522,
 "id": "2024GUGG01",
 "best": "18.83",
 "competition": 15233
 },
 {
-"rank": 521,
+"rank": 523,
 "id": "2017WEST02",
 "best": "18.91",
 "competition": 6324
 },
 {
-"rank": 523,
+"rank": 525,
 "id": "2024DARL01",
 "best": "18.98",
 "competition": 17582
 },
 {
-"rank": 524,
+"rank": 526,
 "id": "2026KING15",
 "best": "19.05",
 "competition": 18210
 },
 {
-"rank": 526,
+"rank": 528,
 "id": "2025KROP01",
 "best": "19.22",
 "competition": 16968
 },
 {
-"rank": 527,
+"rank": 529,
 "id": "2015PRAT08",
 "best": "19.28",
 "competition": 3045
 },
 {
-"rank": 528,
+"rank": 530,
 "id": "2023KLEI12",
 "best": "19.36",
 "competition": 10017
 },
 {
-"rank": 529,
+"rank": 531,
 "id": "2023LEWI07",
 "best": "19.45",
 "competition": 17580
 },
 {
-"rank": 530,
+"rank": 532,
 "id": "2008RIJK01",
 "best": "19.46",
 "age": 50,
 "competition": 2786
 },
 {
-"rank": 531,
+"rank": 533,
 "id": "2009KUBI01",
 "best": "19.56",
 "competition": 2308
 },
 {
-"rank": 532,
+"rank": 534,
 "id": "2010HEIL02",
 "best": "19.58",
 "competition": 5913
 },
 {
-"rank": 532,
+"rank": 534,
 "id": "2024GRAC04",
 "best": "19.58",
 "age": 50,
 "competition": 18223
 },
 {
-"rank": 534,
+"rank": 536,
 "id": "2014PAVI02",
 "best": "19.63",
 "competition": 6217
 },
 {
-"rank": 535,
+"rank": 537,
 "id": "2026CLYD01",
 "best": "19.86",
 "competition": 17309
 },
 {
-"rank": 536,
+"rank": 538,
 "id": "2026DUFO01",
 "best": "19.90",
 "competition": 17508
 },
 {
-"rank": 537,
+"rank": 539,
 "id": "2006NORS01",
 "best": "20.12",
 "age": 50,
 "competition": 1863
 },
 {
-"rank": 538,
+"rank": 540,
 "id": "2023MCCO18",
 "best": "20.13",
 "age": 50,
 "competition": 15545
 },
 {
-"rank": 539,
+"rank": 541,
 "id": "2024SUAR10",
 "best": "20.33",
 "competition": 16908
 },
 {
-"rank": 541,
+"rank": 543,
 "id": "2024QUEM01",
 "best": "20.41",
 "competition": 14703
 },
 {
-"rank": 542,
+"rank": 544,
 "id": "2023MILL57",
 "best": "20.44",
 "age": 70,
 "competition": 14288
 },
 {
-"rank": 543,
+"rank": 545,
 "id": "2024DILL03",
 "best": "20.62",
 "age": 70,
 "competition": 17267
 },
 {
-"rank": 544,
+"rank": 546,
 "id": "2017PHIL09",
 "best": "20.68",
 "competition": 4379
 },
 {
-"rank": 546,
+"rank": 548,
 "id": "2016COUL01",
 "best": "20.86",
 "competition": 6823
 },
 {
-"rank": 547,
+"rank": 549,
 "id": "2024SANC10",
 "best": "20.90",
 "competition": 17992
 },
 {
-"rank": 548,
+"rank": 550,
 "id": "2022DOUB01",
 "best": "20.99",
 "competition": 8086
 },
 {
-"rank": 549,
+"rank": 551,
 "id": "2019PENA02",
 "best": "21.17",
 "competition": 10062
 },
 {
-"rank": 551,
+"rank": 553,
 "id": "2024JEKL01",
 "best": "21.26",
 "age": 50,
 "competition": 18274
 },
 {
-"rank": 551,
+"rank": 553,
 "id": "2025MEDI18",
 "best": "21.26",
 "competition": 18476
 },
 {
-"rank": 553,
+"rank": 555,
 "id": "2015REGE02",
 "best": "21.48",
 "age": 50,
 "competition": 11652
 },
 {
-"rank": 554,
+"rank": 556,
 "id": "2026GRUB02",
 "best": "21.50",
 "competition": 18453
 },
 {
-"rank": 555,
+"rank": 557,
 "id": "2021JACK01",
 "best": "21.66",
 "competition": 8681
 },
 {
-"rank": 557,
+"rank": 559,
 "id": "2017CHAR16",
 "best": "21.87",
 "age": 50,
 "competition": 18147
 },
 {
-"rank": 558,
+"rank": 560,
 "id": "2025DAVI11",
 "best": "22.04",
 "age": 60,
 "competition": 16682
 },
 {
-"rank": 560,
+"rank": 562,
 "id": "2005GUST02",
 "best": "22.47",
 "competition": 2086
 },
 {
-"rank": 561,
+"rank": 563,
 "id": "2016PIVO01",
 "best": "22.63",
 "competition": 13040
 },
 {
-"rank": 562,
+"rank": 564,
 "id": "2021THOM04",
 "best": "22.67",
 "age": 50,
 "competition": 8864
 },
 {
-"rank": 563,
+"rank": 565,
 "id": "2022JEHA01",
 "best": "22.71",
 "age": 50,
 "competition": 17298
 },
 {
-"rank": 564,
+"rank": 566,
 "id": "2025SENE02",
 "best": "22.76",
 "competition": 16921
 },
 {
-"rank": 565,
+"rank": 567,
 "id": "2026WAHL01",
 "best": "22.88",
 "competition": 18053
 },
 {
-"rank": 566,
+"rank": 568,
 "id": "2024WILS15",
 "best": "23.14",
 "age": 50,
 "competition": 15275
 },
 {
-"rank": 568,
+"rank": 570,
 "id": "2017MARI16",
 "best": "23.22",
 "competition": 6571
 },
 {
-"rank": 569,
+"rank": 571,
 "id": "2023KEST01",
 "best": "23.25",
 "competition": 9649
 },
 {
-"rank": 571,
+"rank": 573,
 "id": "2019CALI06",
 "best": "23.44",
 "age": 50,
 "competition": 9975
 },
 {
-"rank": 572,
+"rank": 574,
 "id": "2022KOTO01",
 "best": "23.96",
 "competition": 10774
 },
 {
-"rank": 573,
+"rank": 575,
 "id": "2022STON02",
 "best": "23.97",
 "age": 70,
 "competition": 7640
 },
 {
-"rank": 575,
+"rank": 577,
 "id": "2024NOVE01",
 "best": "24.07",
 "competition": 18453
 },
 {
-"rank": 577,
+"rank": 579,
 "id": "2024GOWM01",
 "best": "24.16",
 "competition": 14517
 },
 {
-"rank": 578,
+"rank": 580,
 "id": "2015ADAM03",
 "best": "24.19",
 "competition": 3357
 },
 {
-"rank": 579,
+"rank": 581,
 "id": "2026GROH01",
 "best": "24.27",
 "age": 50,
 "competition": 16644
 },
 {
-"rank": 580,
+"rank": 582,
 "id": "2021TELF01",
 "best": "24.30",
 "age": 50,
 "competition": 7293
 },
 {
-"rank": 582,
+"rank": 584,
 "id": "2022EYLE01",
 "best": "24.56",
 "competition": 17652
 },
 {
-"rank": 583,
+"rank": 585,
 "id": "2026LALO01",
 "best": "24.61",
 "competition": 17814
 },
 {
-"rank": 583,
+"rank": 585,
 "id": "2024MCEL02",
 "best": "24.61",
 "competition": 13952
 },
 {
-"rank": 585,
+"rank": 587,
 "id": "2017FERN19",
 "best": "24.62",
 "competition": 12272
 },
 {
-"rank": 587,
+"rank": 589,
 "id": "2025NILS01",
 "best": "24.99",
 "competition": 17125
 },
 {
-"rank": 588,
+"rank": 590,
 "id": "2024LAMV01",
 "best": "25.06",
 "competition": 17956
 },
 {
-"rank": 589,
+"rank": 591,
 "id": "2018NICH04",
 "best": "25.25",
 "age": 50,
 "competition": 9345
 },
 {
-"rank": 591,
+"rank": 593,
 "id": "2024KEEN03",
 "best": "25.38",
 "competition": 16282
 },
 {
-"rank": 592,
+"rank": 594,
 "id": "2022AASE01",
 "best": "25.66",
 "age": 50,
 "competition": 13014
 },
 {
-"rank": 593,
+"rank": 595,
 "id": "2015LEVI01",
 "best": "25.75",
 "age": 60,
 "competition": 2731
 },
 {
-"rank": 594,
+"rank": 596,
 "id": "2016OLST01",
 "best": "25.81",
 "competition": 4193
 },
 {
-"rank": 595,
+"rank": 597,
 "id": "2023RITT04",
 "best": "25.88",
 "age": 50,
 "competition": 13266
 },
 {
-"rank": 596,
+"rank": 598,
 "id": "2026REMO01",
 "best": "26.10",
 "competition": 18152
 },
 {
-"rank": 597,
+"rank": 599,
 "id": "2024NGOY02",
 "best": "26.23",
 "competition": 11918
 },
 {
-"rank": 598,
+"rank": 600,
 "id": "2019NAKA01",
 "best": "26.36",
 "competition": 15810
 },
 {
-"rank": 599,
+"rank": 601,
 "id": "2016GILJ03",
 "best": "26.57",
 "competition": 5771
 },
 {
-"rank": 600,
+"rank": 602,
 "id": "2026GJES01",
 "best": "27.51",
 "competition": 18755
 },
 {
-"rank": 600,
+"rank": 602,
 "id": "2023NARW02",
 "best": "27.51",
 "competition": 10229
 },
 {
-"rank": 602,
+"rank": 604,
 "id": "2024LITM01",
 "best": "27.66",
 "competition": 18608
 },
 {
-"rank": 603,
+"rank": 605,
 "id": "2024BOIS03",
 "best": "28.02",
 "age": 60,
 "competition": 15061
 },
 {
-"rank": 604,
+"rank": 606,
 "id": "2022BAKK02",
 "best": "28.06",
 "competition": 7690
 },
 {
-"rank": 605,
+"rank": 607,
 "id": "2024GUER04",
 "best": "28.33",
 "age": 50,
 "competition": 18125
 },
 {
-"rank": 606,
+"rank": 608,
 "id": "2025MARO03",
 "best": "28.86",
 "competition": 15652
 },
 {
-"rank": 607,
+"rank": 609,
 "id": "2024MAXW02",
 "best": "29.14",
 "competition": 14117
 },
 {
-"rank": 608,
+"rank": 610,
 "id": "2016CHOW02",
 "best": "29.25",
 "age": 50,
 "competition": 8019
 },
 {
-"rank": 610,
+"rank": 612,
 "id": "2015REYN07",
 "best": "29.31",
 "competition": 2633
 },
 {
-"rank": 612,
+"rank": 614,
 "id": "2019ALSH04",
 "best": "29.40",
 "competition": 8123
 },
 {
-"rank": 613,
+"rank": 615,
 "id": "2023PART04",
 "best": "29.87",
 "competition": 12341
 },
 {
-"rank": 616,
+"rank": 618,
 "id": "2024HYMA01",
 "best": "30.33",
 "age": 50,
 "competition": 15305
 },
 {
-"rank": 617,
+"rank": 619,
 "id": "2024AZEV05",
 "best": "30.46",
 "age": 50,
 "competition": 12567
 },
 {
-"rank": 617,
+"rank": 619,
 "id": "2017CREA01",
 "best": "30.46",
 "age": 50,
 "competition": 4058
 },
 {
-"rank": 619,
+"rank": 621,
 "id": "2023DZIE05",
 "best": "30.76",
 "competition": 18033
 },
 {
-"rank": 621,
+"rank": 623,
 "id": "2022GUEV05",
 "best": "31.17",
 "competition": 10166
 },
 {
-"rank": 622,
+"rank": 624,
 "id": "2017VRIE02",
 "best": "31.70",
 "age": 50,
 "competition": 3708
 },
 {
-"rank": 625,
+"rank": 627,
 "id": "2022LUTJ05",
 "best": "32.85",
 "competition": 14100
 },
 {
-"rank": 626,
+"rank": 628,
 "id": "2021COKI01",
 "best": "32.94",
 "competition": 11187
 },
 {
-"rank": 627,
+"rank": 629,
 "id": "2015ARRE05",
 "best": "33.57",
 "competition": 4113
 },
 {
-"rank": 628,
+"rank": 630,
 "id": "2025MADR02",
 "best": "33.72",
 "age": 50,
 "competition": 14861
 },
 {
-"rank": 629,
+"rank": 631,
 "id": "2018NIED02",
 "best": "33.82",
 "competition": 5020
 },
 {
-"rank": 630,
+"rank": 632,
 "id": "2012POOT01",
 "best": "34.05",
 "competition": 2901
 },
 {
-"rank": 631,
+"rank": 633,
 "id": "2025KOZA02",
 "best": "34.34",
 "competition": 15958
 },
 {
-"rank": 632,
+"rank": 634,
 "id": "2024THOM26",
 "best": "34.68",
 "competition": 15258
 },
 {
-"rank": 633,
+"rank": 635,
 "id": "2023SKJO02",
 "best": "35.22",
 "age": 50,
 "competition": 12057
 },
 {
-"rank": 634,
+"rank": 636,
 "id": "2017ENGE03",
 "best": "35.34",
 "age": 50,
 "competition": 13360
 },
 {
-"rank": 635,
+"rank": 637,
 "id": "2023LONG04",
 "best": "35.37",
 "age": 60,
 "competition": 17650
 },
 {
-"rank": 636,
+"rank": 638,
 "id": "2015LIMA20",
 "best": "35.55",
 "age": 60,
 "competition": 11811
 },
 {
-"rank": 638,
+"rank": 640,
 "id": "2025LAUB03",
 "best": "36.10",
 "competition": 15581
 },
 {
-"rank": 639,
+"rank": 641,
 "id": "2008ERSK01",
 "best": "36.76",
 "competition": 1657
 },
 {
-"rank": 640,
+"rank": 642,
 "id": "2025GESS03",
 "best": "36.97",
 "competition": 17586
 },
 {
-"rank": 641,
+"rank": 643,
 "id": "2020DRUR01",
 "best": "37.26",
 "competition": 6827
 },
 {
-"rank": 642,
+"rank": 644,
 "id": "2019KANA02",
 "best": "38.05",
 "age": 50,
 "competition": 6235
 },
 {
-"rank": 644,
+"rank": 646,
 "id": "2023KAVA03",
 "best": "40.20",
 "competition": 17017
 },
 {
-"rank": 646,
+"rank": 648,
 "id": "2022MENE01",
 "best": "40.33",
 "competition": 14058
 },
 {
-"rank": 647,
+"rank": 649,
 "id": "2013PAQU01",
 "best": "41.14",
 "competition": 13210
 },
 {
-"rank": 650,
+"rank": 652,
 "id": "2017MEGA01",
 "best": "42.22",
 "age": 60,
 "competition": 13778
 },
 {
-"rank": 651,
+"rank": 653,
 "id": "2026BARR16",
 "best": "43.20",
 "age": 70,
 "competition": 18721
 },
 {
-"rank": 653,
+"rank": 655,
 "id": "2014ARRE03",
 "best": "43.89",
 "competition": 2791
 },
 {
-"rank": 654,
+"rank": 656,
 "id": "2024MORT01",
 "best": "44.44",
 "age": 50,
 "competition": 11773
 },
 {
-"rank": 655,
+"rank": 657,
 "id": "2016ODEG01",
 "best": "44.71",
 "age": 50,
 "competition": 9924
 },
 {
-"rank": 657,
+"rank": 659,
 "id": "2015HAGE04",
 "best": "1:00.78",
 "age": 50,
 "competition": 2475
 },
 {
-"rank": 658,
+"rank": 660,
 "id": "2024CHEW09",
 "best": "1:01.71",
 "competition": 18256
 },
 {
-"rank": 660,
+"rank": 662,
 "id": "2022RUSH01",
 "best": "1:09.41",
 "age": 50,
@@ -126045,8 +126155,8 @@ rankings =
 {
 "rank": 222,
 "id": "2023PART04",
-"best": "36.67",
-"competition": 15986
+"best": "35.59",
+"competition": 18946
 },
 {
 "rank": 224,
@@ -126736,342 +126846,342 @@ rankings =
 },
 {
 "rank": 38,
+"id": "2024KONI03",
+"best": "7.89",
+"age": 50,
+"competition": 18936
+},
+{
+"rank": 39,
 "id": "2009ZHEN11",
 "best": "7.92",
 "competition": 18416
 },
 {
-"rank": 39,
+"rank": 40,
 "id": "2024ORGE01",
 "best": "7.95",
 "competition": 16003
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2014GOME07",
 "best": "8.09",
 "competition": 9779
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2021DODS01",
 "best": "8.09",
 "age": 50,
 "competition": 12598
 },
 {
-"rank": 40,
+"rank": 41,
 "id": "2022ALBE02",
 "best": "8.09",
 "competition": 13049
 },
 {
-"rank": 43,
+"rank": 44,
 "id": "2017KITA01",
 "best": "8.15",
 "age": 50,
 "competition": 15386
 },
 {
-"rank": 44,
+"rank": 45,
 "id": "2023GRAS03",
 "best": "8.16",
 "competition": 14014
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2023KAYD01",
 "best": "8.17",
 "competition": 17587
 },
 {
-"rank": 45,
+"rank": 46,
 "id": "2024BUTL01",
 "best": "8.17",
 "competition": 14869
 },
 {
-"rank": 47,
+"rank": 48,
 "id": "2012DESM01",
 "best": "8.26",
 "age": 50,
 "competition": 18104
 },
 {
-"rank": 48,
+"rank": 49,
 "id": "2016LECO01",
 "best": "8.31",
 "competition": 11070
 },
 {
-"rank": 49,
+"rank": 50,
 "id": "2013ANTI01",
 "best": "8.33",
 "competition": 3040
 },
 {
-"rank": 50,
+"rank": 51,
 "id": "2022SIMM01",
 "best": "8.34",
 "competition": 18331
 },
 {
-"rank": 51,
+"rank": 52,
 "id": "2024BELL11",
 "best": "8.38",
 "competition": 17959
 },
 {
-"rank": 52,
+"rank": 53,
 "id": "2017BONI01",
 "best": "8.41",
 "age": 50,
 "competition": 14180
 },
 {
-"rank": 53,
+"rank": 54,
 "id": "2014GRAY03",
 "best": "8.42",
 "competition": 18519
 },
 {
-"rank": 54,
+"rank": 55,
 "id": "2004KRIG01",
 "best": "8.43",
 "competition": 17861
 },
 {
-"rank": 55,
+"rank": 56,
 "id": "2022CORD03",
 "best": "8.48",
 "competition": 18554
 },
 {
-"rank": 56,
+"rank": 57,
 "id": "2025TSUT01",
 "best": "8.54",
 "competition": 18351
 },
 {
-"rank": 57,
+"rank": 58,
 "id": "2018TING05",
 "best": "8.61",
 "competition": 17587
 },
 {
-"rank": 58,
+"rank": 59,
 "id": "2021HOLE01",
 "best": "8.66",
 "competition": 10897
 },
 {
-"rank": 60,
+"rank": 61,
 "id": "2022MELC01",
 "best": "8.80",
 "age": 60,
 "competition": 12584
 },
 {
-"rank": 61,
+"rank": 62,
 "id": "2019TAYA01",
 "best": "8.84",
 "competition": 9984
 },
 {
-"rank": 62,
+"rank": 63,
 "id": "2022CHAI09",
 "best": "8.88",
 "competition": 16526
 },
 {
-"rank": 63,
+"rank": 64,
 "id": "2023EHUR01",
 "best": "8.89",
 "competition": 14590
 },
 {
-"rank": 64,
+"rank": 65,
 "id": "2021CHEN43",
 "best": "8.90",
 "competition": 18717
 },
 {
-"rank": 65,
+"rank": 66,
 "id": "2023KUSA03",
 "best": "8.96",
 "competition": 16521
 },
 {
-"rank": 66,
+"rank": 67,
 "id": "2023RATH05",
 "best": "8.98",
 "competition": 17177
 },
 {
-"rank": 67,
+"rank": 68,
 "id": "2016BORR02",
 "best": "8.99",
 "competition": 7900
 },
 {
-"rank": 68,
+"rank": 69,
 "id": "2014PACE01",
 "best": "9.01",
 "competition": 3154
 },
 {
-"rank": 69,
+"rank": 70,
 "id": "2023MONE01",
 "best": "9.04",
 "age": 50,
 "competition": 12113
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2018SMIT42",
 "best": "9.09",
 "age": 50,
 "competition": 17815
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2019KUCA01",
 "best": "9.13",
 "age": 60,
 "competition": 17358
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2005PARI01",
 "best": "9.15",
 "competition": 3822
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2007CINO01",
 "best": "9.16",
 "competition": 6153
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2024HENS05",
 "best": "9.17",
 "age": 50,
 "competition": 17596
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2023FORC02",
 "best": "9.23",
 "competition": 18528
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2018GUTI13",
 "best": "9.26",
 "age": 50,
 "competition": 8025
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2016LASC01",
 "best": "9.26",
 "competition": 6509
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2007HUGH01",
 "best": "9.45",
 "age": 60,
 "competition": 17823
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2016GROS06",
 "best": "9.46",
 "competition": 13880
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2014JEON06",
 "best": "9.54",
 "competition": 2117
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2023KLAP03",
 "best": "9.55",
 "competition": 15716
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2022UBBI02",
 "best": "9.55",
 "age": 50,
 "competition": 18886
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2022ROYM01",
 "best": "9.64",
 "competition": 18640
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2023PARK57",
 "best": "9.67",
 "competition": 16232
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2023SHAW10",
 "best": "9.72",
 "age": 50,
 "competition": 18887
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2018ANDE13",
 "best": "9.74",
 "competition": 9462
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2019MEDI04",
 "best": "9.76",
 "age": 50,
 "competition": 14860
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2019ROCH03",
 "best": "9.77",
 "competition": 13518
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2014NIET01",
 "best": "9.78",
 "competition": 3675
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2022SCHA04",
 "best": "9.78",
 "competition": 12879
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2024LIEC01",
 "best": "9.81",
 "competition": 16834
-},
-{
-"rank": 94,
-"id": "2024KONI03",
-"best": "9.86",
-"age": 50,
-"competition": 18361
 },
 {
 "rank": 95,
@@ -128427,1611 +128537,1623 @@ rankings =
 },
 {
 "rank": 324,
+"id": "2024ROSE02",
+"best": "18.41",
+"competition": 18946
+},
+{
+"rank": 325,
 "id": "2022SONM03",
 "best": "18.43",
 "competition": 11918
 },
 {
-"rank": 325,
+"rank": 326,
 "id": "2022COXM01",
 "best": "18.46",
 "competition": 14923
 },
 {
-"rank": 327,
+"rank": 328,
 "id": "2024SCHU10",
 "best": "18.53",
 "age": 50,
 "competition": 11217
 },
 {
-"rank": 329,
+"rank": 330,
 "id": "2025HARF03",
 "best": "18.61",
 "age": 50,
 "competition": 18213
 },
 {
-"rank": 330,
+"rank": 331,
 "id": "2024VORK02",
 "best": "18.69",
 "competition": 18326
 },
 {
-"rank": 331,
+"rank": 332,
 "id": "2024ANTO11",
 "best": "18.71",
 "competition": 12696
 },
 {
-"rank": 332,
+"rank": 333,
 "id": "2009DANA01",
 "best": "18.76",
 "competition": 6316
 },
 {
-"rank": 333,
+"rank": 334,
 "id": "2023NEVE02",
 "best": "18.80",
 "competition": 13401
 },
 {
-"rank": 334,
+"rank": 335,
 "id": "2025KIMD06",
 "best": "18.82",
 "competition": 16537
 },
 {
-"rank": 334,
+"rank": 335,
 "id": "2024FORA01",
 "best": "18.82",
 "competition": 18342
 },
 {
-"rank": 338,
+"rank": 339,
 "id": "2014JUNH01",
 "best": "18.90",
 "competition": 7996
 },
 {
-"rank": 339,
+"rank": 340,
 "id": "2024SCHW04",
 "best": "19.05",
 "competition": 17502
 },
 {
-"rank": 340,
+"rank": 341,
 "id": "2024OASC01",
 "best": "19.08",
 "competition": 18675
 },
 {
-"rank": 341,
+"rank": 342,
 "id": "2013DEAR01",
 "best": "19.12",
 "age": 50,
 "competition": 12030
 },
 {
-"rank": 342,
+"rank": 343,
 "id": "2015REYE08",
 "best": "19.18",
 "age": 50,
 "competition": 10579
 },
 {
-"rank": 343,
+"rank": 344,
 "id": "2022REYN05",
 "best": "19.26",
 "competition": 15058
 },
 {
-"rank": 345,
+"rank": 346,
 "id": "2023NICK02",
 "best": "19.30",
 "competition": 15769
 },
 {
-"rank": 346,
+"rank": 347,
 "id": "2024STRY01",
 "best": "19.33",
 "competition": 15071
 },
 {
-"rank": 347,
+"rank": 348,
 "id": "2012HINO01",
 "best": "19.38",
 "competition": 5962
 },
 {
-"rank": 348,
+"rank": 349,
 "id": "2006PIRZ01",
 "best": "19.39",
 "competition": 5025
 },
 {
-"rank": 349,
+"rank": 350,
 "id": "2003HARD01",
 "best": "19.44",
 "competition": 17605
 },
 {
-"rank": 350,
+"rank": 351,
 "id": "2005KOCZ01",
 "best": "19.47",
 "competition": 1702
 },
 {
-"rank": 351,
+"rank": 352,
 "id": "2019LAUR05",
 "best": "19.52",
 "competition": 8321
 },
 {
-"rank": 353,
+"rank": 354,
 "id": "2023SZCZ07",
 "best": "19.58",
 "competition": 17590
 },
 {
-"rank": 354,
+"rank": 355,
 "id": "2009ZBIE01",
 "best": "19.71",
 "competition": 6591
 },
 {
-"rank": 355,
+"rank": 356,
 "id": "2017REZH01",
 "best": "19.75",
 "competition": 6632
 },
 {
-"rank": 356,
+"rank": 357,
 "id": "2023PUGH01",
 "best": "19.80",
 "age": 50,
 "competition": 14984
 },
 {
-"rank": 357,
+"rank": 358,
 "id": "2025OURO01",
 "best": "19.83",
 "competition": 16497
 },
 {
-"rank": 358,
+"rank": 359,
 "id": "2012ANGD01",
 "best": "19.90",
 "age": 50,
 "competition": 18379
 },
 {
-"rank": 359,
+"rank": 360,
 "id": "2016BREW04",
 "best": "19.91",
 "age": 50,
 "competition": 17339
 },
 {
-"rank": 360,
+"rank": 361,
 "id": "2023GILB07",
 "best": "19.98",
 "competition": 17956
 },
 {
-"rank": 361,
+"rank": 362,
 "id": "2022JRGL01",
 "best": "20.05",
 "competition": 17823
 },
 {
-"rank": 362,
+"rank": 363,
 "id": "2023WILH02",
 "best": "20.21",
 "competition": 9447
 },
 {
-"rank": 363,
+"rank": 364,
 "id": "2011VOLK01",
 "best": "20.22",
 "competition": 2023
 },
 {
-"rank": 363,
+"rank": 364,
 "id": "2022HATI02",
 "best": "20.22",
 "competition": 11065
 },
 {
-"rank": 365,
+"rank": 366,
 "id": "2011YERK01",
 "best": "20.23",
 "competition": 8203
 },
 {
-"rank": 366,
+"rank": 367,
 "id": "2024COBO02",
 "best": "20.28",
 "competition": 18709
 },
 {
-"rank": 368,
+"rank": 369,
 "id": "2019TIMM01",
 "best": "20.37",
 "competition": 12435
 },
 {
-"rank": 370,
+"rank": 371,
 "id": "2005STIL01",
 "best": "20.50",
 "age": 50,
 "competition": 13859
 },
 {
-"rank": 371,
+"rank": 372,
 "id": "2018MART35",
 "best": "20.51",
 "age": 50,
 "competition": 15203
 },
 {
-"rank": 372,
+"rank": 373,
 "id": "2022STEE06",
 "best": "20.56",
 "age": 50,
 "competition": 17855
 },
 {
-"rank": 372,
+"rank": 373,
 "id": "2023WHIT43",
 "best": "20.56",
 "competition": 17017
 },
 {
-"rank": 375,
+"rank": 376,
 "id": "2024EMMO01",
 "best": "20.60",
 "competition": 14631
 },
 {
-"rank": 376,
+"rank": 377,
 "id": "2024DONG09",
 "best": "20.61",
 "competition": 17881
 },
 {
-"rank": 376,
+"rank": 377,
 "id": "2018KORO08",
 "best": "20.61",
 "competition": 6813
 },
 {
-"rank": 378,
+"rank": 379,
 "id": "2022CAWL01",
 "best": "20.63",
 "competition": 12544
 },
 {
-"rank": 379,
+"rank": 380,
 "id": "2025KEND04",
 "best": "20.67",
 "age": 50,
 "competition": 17854
 },
 {
-"rank": 380,
+"rank": 381,
 "id": "2005WOIT01",
 "best": "20.74",
 "competition": 4763
 },
 {
-"rank": 381,
+"rank": 382,
 "id": "2023TOGH01",
 "best": "20.78",
 "competition": 15142
 },
 {
-"rank": 383,
+"rank": 384,
 "id": "2025RIGG02",
 "best": "20.88",
 "competition": 17956
 },
 {
-"rank": 384,
+"rank": 385,
 "id": "2003POCH01",
 "best": "20.90",
 "competition": 4364
 },
 {
-"rank": 385,
+"rank": 386,
 "id": "2025PLOO02",
 "best": "21.04",
 "age": 50,
 "competition": 14527
 },
 {
-"rank": 386,
+"rank": 387,
 "id": "2023NABA01",
 "best": "21.05",
 "age": 50,
 "competition": 16123
 },
 {
-"rank": 387,
+"rank": 388,
 "id": "2021JACK05",
 "best": "21.07",
 "competition": 11464
 },
 {
-"rank": 388,
+"rank": 389,
 "id": "2024MITC04",
 "best": "21.13",
 "age": 60,
 "competition": 18798
 },
 {
-"rank": 388,
+"rank": 389,
 "id": "2016GREE02",
 "best": "21.13",
 "competition": 3177
 },
 {
-"rank": 390,
+"rank": 391,
 "id": "2025DINE01",
 "best": "21.16",
 "competition": 18242
 },
 {
-"rank": 392,
+"rank": 393,
 "id": "2017SHEI04",
 "best": "21.26",
 "age": 50,
 "competition": 6241
 },
 {
-"rank": 393,
+"rank": 394,
 "id": "2023WILS25",
 "best": "21.27",
 "competition": 17898
 },
 {
-"rank": 394,
+"rank": 395,
 "id": "2025POIN02",
 "best": "21.28",
 "competition": 17198
 },
 {
-"rank": 395,
+"rank": 396,
 "id": "2014UGGL01",
 "best": "21.37",
 "competition": 9854
 },
 {
-"rank": 397,
+"rank": 398,
 "id": "2014RIEM01",
 "best": "21.42",
 "competition": 13004
 },
 {
-"rank": 398,
+"rank": 399,
 "id": "2023JAWO04",
 "best": "21.49",
 "age": 50,
 "competition": 18310
 },
 {
-"rank": 399,
+"rank": 400,
 "id": "2018HUTT01",
 "best": "21.56",
 "competition": 9356
 },
 {
-"rank": 400,
+"rank": 401,
 "id": "2015HASU01",
 "best": "21.68",
 "age": 50,
 "competition": 11727
 },
 {
-"rank": 401,
+"rank": 402,
 "id": "2023BOHO01",
 "best": "21.71",
 "competition": 18715
 },
 {
-"rank": 402,
+"rank": 403,
 "id": "2015HEIK01",
 "best": "21.74",
 "competition": 3349
 },
 {
-"rank": 403,
+"rank": 404,
 "id": "2011SALA06",
 "best": "21.98",
 "age": 50,
 "competition": 5570
 },
 {
-"rank": 404,
+"rank": 405,
 "id": "2022HORN10",
 "best": "21.99",
 "competition": 14527
 },
 {
-"rank": 406,
+"rank": 407,
 "id": "2023JONE20",
 "best": "22.15",
 "competition": 12115
 },
 {
-"rank": 407,
+"rank": 408,
 "id": "2025MYER02",
 "best": "22.22",
 "competition": 17914
 },
 {
-"rank": 408,
+"rank": 409,
 "id": "2013STEP04",
 "best": "22.28",
 "competition": 15990
 },
 {
-"rank": 409,
+"rank": 410,
 "id": "2024GOOS03",
 "best": "22.36",
 "competition": 16064
 },
 {
-"rank": 411,
+"rank": 412,
 "id": "2024FURR01",
 "best": "22.59",
 "age": 50,
 "competition": 18603
 },
 {
-"rank": 415,
+"rank": 416,
 "id": "2017FIEL01",
 "best": "23.03",
 "competition": 11541
 },
 {
-"rank": 416,
+"rank": 417,
 "id": "2022GERA05",
 "best": "23.08",
 "age": 50,
 "competition": 15086
 },
 {
-"rank": 418,
+"rank": 419,
 "id": "2025MCLA01",
 "best": "23.14",
 "age": 50,
 "competition": 18318
 },
 {
-"rank": 420,
+"rank": 421,
 "id": "2024COCH04",
 "best": "23.18",
 "age": 50,
 "competition": 14525
 },
 {
-"rank": 421,
+"rank": 422,
 "id": "2022DIAS04",
 "best": "23.38",
 "competition": 10987
 },
 {
-"rank": 422,
+"rank": 423,
 "id": "2025JUMP03",
 "best": "23.40",
 "competition": 14850
 },
 {
-"rank": 423,
+"rank": 424,
 "id": "2008YIMV01",
 "best": "23.42",
 "competition": 5677
 },
 {
-"rank": 425,
+"rank": 426,
 "id": "2024SANC10",
 "best": "23.51",
 "competition": 17992
 },
 {
-"rank": 426,
+"rank": 427,
 "id": "2021BENE01",
 "best": "23.53",
 "competition": 12696
 },
 {
-"rank": 427,
+"rank": 428,
 "id": "2024YOUN27",
 "best": "23.55",
 "age": 50,
 "competition": 15925
 },
 {
-"rank": 428,
+"rank": 429,
 "id": "2024HODG07",
 "best": "23.56",
 "competition": 17587
 },
 {
-"rank": 429,
+"rank": 430,
 "id": "2022MAYF04",
 "best": "23.59",
 "age": 60,
 "competition": 10323
 },
 {
-"rank": 430,
+"rank": 431,
 "id": "2018MIKY01",
 "best": "23.60",
 "competition": 16537
 },
 {
-"rank": 431,
+"rank": 432,
 "id": "2022REEH01",
 "best": "23.63",
 "age": 50,
 "competition": 18471
 },
 {
-"rank": 432,
+"rank": 433,
 "id": "2023KLEI12",
 "best": "23.67",
 "competition": 10017
 },
 {
-"rank": 433,
+"rank": 434,
 "id": "2023MCLE12",
 "best": "23.86",
 "competition": 16090
 },
 {
-"rank": 434,
+"rank": 435,
 "id": "2018CUME02",
 "best": "23.98",
 "competition": 6597
 },
 {
-"rank": 434,
+"rank": 435,
 "id": "2025STUA02",
 "best": "23.98",
 "age": 70,
 "competition": 17898
 },
 {
-"rank": 434,
+"rank": 435,
 "id": "2015STOP01",
 "best": "23.98",
 "competition": 5613
 },
 {
-"rank": 438,
+"rank": 439,
 "id": "2018BENN01",
 "best": "24.03",
 "age": 50,
 "competition": 5376
 },
 {
-"rank": 439,
+"rank": 440,
 "id": "2023KRAS01",
 "best": "24.04",
 "competition": 15013
 },
 {
-"rank": 439,
+"rank": 440,
 "id": "2025HWAN14",
 "best": "24.04",
 "competition": 18618
 },
 {
-"rank": 441,
+"rank": 442,
+"id": "2026MICH04",
+"best": "24.19",
+"competition": 18936
+},
+{
+"rank": 443,
 "id": "2024SORI05",
 "best": "24.29",
 "competition": 15243
 },
 {
-"rank": 442,
+"rank": 444,
 "id": "2016BALA16",
 "best": "24.40",
 "age": 50,
 "competition": 17959
 },
 {
-"rank": 443,
+"rank": 445,
 "id": "2022NICH09",
 "best": "24.42",
 "competition": 16536
 },
 {
-"rank": 444,
+"rank": 446,
 "id": "2015PRAT08",
 "best": "24.44",
 "competition": 3045
 },
 {
-"rank": 446,
+"rank": 448,
 "id": "2024PORE01",
 "best": "24.60",
 "competition": 15525
 },
 {
-"rank": 447,
+"rank": 449,
 "id": "2024MUNO17",
 "best": "24.62",
 "competition": 15215
 },
 {
-"rank": 448,
+"rank": 450,
 "id": "2021SKOW02",
 "best": "24.66",
 "competition": 10887
 },
 {
-"rank": 449,
+"rank": 451,
 "id": "2022HAAS02",
 "best": "24.74",
 "competition": 14916
 },
 {
-"rank": 450,
+"rank": 452,
 "id": "2024BYGD02",
 "best": "24.75",
 "competition": 12349
 },
 {
-"rank": 451,
+"rank": 453,
 "id": "2023MCCO18",
 "best": "24.81",
 "age": 50,
 "competition": 14869
 },
 {
-"rank": 452,
+"rank": 454,
 "id": "2024DILL03",
 "best": "24.82",
 "age": 70,
 "competition": 17267
 },
 {
-"rank": 453,
+"rank": 455,
 "id": "2016STIN01",
 "best": "24.86",
 "age": 50,
 "competition": 8322
 },
 {
-"rank": 454,
+"rank": 456,
 "id": "2026DOWN04",
 "best": "24.93",
 "competition": 18600
 },
 {
-"rank": 455,
+"rank": 457,
 "id": "2016GOSL01",
 "best": "24.95",
 "competition": 4815
 },
 {
-"rank": 457,
+"rank": 459,
 "id": "2025JANS08",
 "best": "25.01",
 "age": 50,
 "competition": 17431
 },
 {
-"rank": 459,
+"rank": 461,
 "id": "2022REJD01",
 "best": "25.07",
 "competition": 17675
 },
 {
-"rank": 460,
+"rank": 462,
 "id": "2026NELS07",
 "best": "25.25",
 "competition": 18266
 },
 {
-"rank": 461,
+"rank": 463,
 "id": "2023LOPE43",
 "best": "25.31",
 "competition": 13942
 },
 {
-"rank": 463,
+"rank": 465,
 "id": "2022POTT04",
 "best": "25.76",
 "age": 50,
 "competition": 15182
 },
 {
-"rank": 464,
+"rank": 466,
 "id": "2024MANG09",
 "best": "25.77",
 "competition": 18073
 },
 {
-"rank": 464,
+"rank": 466,
 "id": "2025ERBE01",
 "best": "25.77",
 "competition": 17317
 },
 {
-"rank": 466,
+"rank": 468,
 "id": "2015REGE02",
 "best": "25.79",
 "age": 50,
 "competition": 11652
 },
 {
-"rank": 467,
+"rank": 469,
 "id": "2022RICH09",
 "best": "25.81",
 "age": 50,
 "competition": 13428
 },
 {
-"rank": 469,
+"rank": 471,
 "id": "2024FOST07",
 "best": "25.90",
 "age": 50,
 "competition": 12102
 },
 {
-"rank": 470,
+"rank": 472,
 "id": "2017CHAR16",
 "best": "25.96",
 "age": 50,
 "competition": 18147
 },
 {
-"rank": 471,
+"rank": 473,
 "id": "2025VIDA02",
 "best": "25.97",
 "competition": 18756
 },
 {
-"rank": 472,
+"rank": 474,
 "id": "2023BAYJ01",
 "best": "25.99",
 "age": 50,
 "competition": 17538
 },
 {
-"rank": 473,
+"rank": 475,
 "id": "2022CAMP23",
 "best": "26.14",
 "age": 50,
 "competition": 12300
 },
 {
-"rank": 474,
+"rank": 476,
 "id": "2026WAHL01",
 "best": "26.17",
 "competition": 18053
 },
 {
-"rank": 475,
+"rank": 477,
 "id": "2023REGU01",
 "best": "26.35",
 "competition": 12554
 },
 {
-"rank": 476,
+"rank": 478,
 "id": "2018PRAT13",
 "best": "26.36",
 "competition": 6793
 },
 {
-"rank": 477,
+"rank": 479,
 "id": "2017GEES01",
 "best": "26.40",
 "age": 50,
 "competition": 7670
 },
 {
-"rank": 478,
+"rank": 480,
 "id": "2020JENN01",
 "best": "26.41",
 "age": 50,
 "competition": 15369
 },
 {
-"rank": 479,
+"rank": 481,
 "id": "2019CALI06",
 "best": "26.49",
 "age": 50,
 "competition": 9975
 },
 {
-"rank": 480,
+"rank": 482,
 "id": "2026CLYD01",
 "best": "26.52",
 "competition": 17309
 },
 {
-"rank": 480,
+"rank": 482,
 "id": "2008BERG04",
 "best": "26.52",
 "age": 70,
 "competition": 17499
 },
 {
-"rank": 482,
+"rank": 484,
 "id": "2025STRA06",
 "best": "26.66",
 "age": 80,
 "competition": 17217
 },
 {
-"rank": 483,
+"rank": 485,
 "id": "2024DARL01",
 "best": "26.78",
 "competition": 16754
 },
 {
-"rank": 484,
+"rank": 486,
 "id": "2023KEST01",
 "best": "26.81",
 "competition": 9649
 },
 {
-"rank": 485,
+"rank": 487,
 "id": "2025HERR16",
 "best": "26.86",
 "competition": 18104
 },
 {
-"rank": 486,
+"rank": 488,
 "id": "2024SUAR10",
 "best": "26.91",
 "competition": 18028
 },
 {
-"rank": 487,
+"rank": 489,
 "id": "2018LEEP04",
 "best": "26.95",
 "competition": 17956
 },
 {
-"rank": 488,
+"rank": 490,
 "id": "2017JANS02",
 "best": "26.98",
 "competition": 7437
 },
 {
-"rank": 489,
+"rank": 491,
 "id": "2017WEST02",
 "best": "27.14",
 "competition": 6324
 },
 {
-"rank": 489,
+"rank": 491,
 "id": "2011LAWR01",
 "best": "27.14",
 "competition": 5643
 },
 {
-"rank": 493,
+"rank": 495,
 "id": "2008RIJK01",
 "best": "27.52",
 "age": 50,
 "competition": 2736
 },
 {
-"rank": 494,
+"rank": 496,
 "id": "2024QUEM01",
 "best": "27.53",
 "competition": 14703
 },
 {
-"rank": 497,
+"rank": 499,
 "id": "2023BROW47",
 "best": "27.83",
 "competition": 17956
 },
 {
-"rank": 498,
+"rank": 500,
 "id": "2023CERN02",
 "best": "27.90",
 "age": 50,
 "competition": 15757
 },
 {
-"rank": 499,
+"rank": 501,
 "id": "2023LEWI07",
 "best": "27.99",
 "competition": 17580
 },
 {
-"rank": 500,
+"rank": 502,
 "id": "2026DUFO01",
 "best": "28.31",
 "competition": 17508
 },
 {
-"rank": 501,
+"rank": 503,
 "id": "2024SUMM01",
 "best": "28.48",
 "competition": 18411
 },
 {
-"rank": 502,
+"rank": 504,
 "id": "2019PENA02",
 "best": "28.55",
 "competition": 10062
 },
 {
-"rank": 505,
+"rank": 507,
 "id": "2025CUBA04",
 "best": "28.83",
 "competition": 16834
 },
 {
-"rank": 505,
+"rank": 507,
 "id": "2015TAYL04",
 "best": "28.83",
 "age": 50,
 "competition": 15833
 },
 {
-"rank": 508,
+"rank": 510,
 "id": "2025NILS01",
 "best": "28.98",
 "competition": 17125
 },
 {
-"rank": 509,
-"id": "2026MICH04",
-"best": "28.99",
-"competition": 18716
-},
-{
-"rank": 510,
+"rank": 511,
 "id": "2016PIVO01",
 "best": "29.13",
 "competition": 13040
 },
 {
-"rank": 511,
+"rank": 512,
 "id": "2006KASP02",
 "best": "29.14",
 "competition": 3512
 },
 {
-"rank": 512,
+"rank": 513,
 "id": "2024ROSA27",
 "best": "29.29",
 "competition": 17610
 },
 {
-"rank": 513,
+"rank": 514,
 "id": "2024JIAN23",
 "best": "29.31",
 "competition": 18878
 },
 {
-"rank": 514,
+"rank": 515,
 "id": "2026MENA04",
 "best": "29.34",
 "age": 50,
 "competition": 17475
 },
 {
-"rank": 515,
+"rank": 516,
 "id": "2022DOUB01",
 "best": "29.38",
 "competition": 8086
 },
 {
-"rank": 517,
+"rank": 518,
 "id": "2022SYVE02",
 "best": "29.46",
 "competition": 12370
 },
 {
-"rank": 518,
+"rank": 519,
 "id": "2022WITT01",
 "best": "29.51",
 "age": 50,
 "competition": 16444
 },
 {
-"rank": 519,
+"rank": 520,
 "id": "2026GROH01",
 "best": "29.53",
 "age": 50,
 "competition": 16644
 },
 {
-"rank": 520,
+"rank": 521,
 "id": "2023RITT04",
 "best": "29.84",
 "age": 50,
 "competition": 13266
 },
 {
-"rank": 521,
+"rank": 522,
 "id": "2018COPP02",
 "best": "29.96",
 "competition": 5180
 },
 {
-"rank": 524,
+"rank": 525,
 "id": "2024HOST04",
 "best": "30.13",
 "age": 50,
 "competition": 18342
 },
 {
-"rank": 525,
+"rank": 526,
 "id": "2024MADD03",
 "best": "30.22",
 "age": 50,
 "competition": 16893
 },
 {
-"rank": 526,
+"rank": 527,
 "id": "2016OLST01",
 "best": "30.25",
 "competition": 4193
 },
 {
-"rank": 527,
+"rank": 528,
 "id": "2008CARA01",
 "best": "30.37",
 "competition": 8257
 },
 {
-"rank": 528,
+"rank": 529,
 "id": "2005GUST02",
 "best": "30.49",
 "competition": 2086
 },
 {
-"rank": 529,
+"rank": 530,
 "id": "2019BOWE05",
 "best": "30.55",
 "age": 50,
 "competition": 8142
 },
 {
-"rank": 530,
+"rank": 531,
 "id": "2023REIN12",
 "best": "30.79",
 "age": 60,
 "competition": 18872
 },
 {
-"rank": 531,
+"rank": 532,
 "id": "2017MARI16",
 "best": "30.89",
 "competition": 6571
 },
 {
-"rank": 532,
+"rank": 533,
+"id": "2025NITT03",
+"best": "30.97",
+"competition": 18936
+},
+{
+"rank": 534,
 "id": "2021JACK01",
 "best": "31.04",
 "competition": 11464
 },
 {
-"rank": 533,
+"rank": 535,
 "id": "2022AMAR09",
 "best": "31.05",
 "age": 60,
 "competition": 14117
 },
 {
-"rank": 534,
+"rank": 536,
 "id": "2018NICH04",
 "best": "31.44",
 "age": 50,
 "competition": 9345
 },
 {
-"rank": 535,
+"rank": 537,
 "id": "2010HAMA03",
 "best": "31.48",
 "competition": 1630
 },
 {
-"rank": 536,
+"rank": 538,
 "id": "2026GRUB02",
 "best": "31.49",
 "competition": 18453
 },
 {
-"rank": 537,
+"rank": 539,
 "id": "2025BOLA03",
 "best": "31.62",
 "competition": 16269
 },
 {
-"rank": 538,
+"rank": 540,
 "id": "2022MEZL01",
 "best": "31.99",
 "age": 50,
 "competition": 15445
 },
 {
-"rank": 539,
+"rank": 541,
 "id": "2023ZACH03",
 "best": "32.09",
 "competition": 14876
 },
 {
-"rank": 540,
+"rank": 542,
 "id": "2019NAKA01",
 "best": "32.16",
 "competition": 15810
 },
 {
-"rank": 542,
+"rank": 544,
 "id": "2017GUER16",
 "best": "32.48",
 "competition": 6576
 },
 {
-"rank": 544,
+"rank": 546,
 "id": "2024LAMV01",
 "best": "33.25",
 "competition": 17956
 },
 {
-"rank": 545,
+"rank": 547,
 "id": "2022PEDE02",
 "best": "33.95",
 "age": 50,
 "competition": 9002
 },
 {
-"rank": 547,
+"rank": 549,
 "id": "2017FERN19",
 "best": "34.01",
 "competition": 12272
 },
 {
-"rank": 549,
+"rank": 551,
 "id": "2016COUL01",
 "best": "34.11",
 "competition": 9015
 },
 {
-"rank": 550,
+"rank": 552,
 "id": "2025KROP01",
 "best": "34.46",
 "competition": 16968
 },
 {
-"rank": 551,
+"rank": 553,
 "id": "2023PETE30",
 "best": "34.67",
 "competition": 12112
 },
 {
-"rank": 552,
+"rank": 554,
 "id": "2022AASE01",
 "best": "35.03",
 "age": 50,
 "competition": 13014
 },
 {
-"rank": 553,
+"rank": 555,
 "id": "2021THOM04",
 "best": "35.07",
 "age": 50,
 "competition": 8385
 },
 {
-"rank": 554,
+"rank": 556,
 "id": "2015SPAD01",
 "best": "35.15",
 "competition": 2842
 },
 {
-"rank": 555,
+"rank": 557,
 "id": "2024GRAC04",
 "best": "35.21",
 "age": 50,
 "competition": 17323
 },
 {
-"rank": 556,
+"rank": 558,
 "id": "2024WOLF10",
 "best": "35.33",
 "competition": 14615
 },
 {
-"rank": 557,
+"rank": 559,
 "id": "2024GOWM01",
 "best": "35.42",
 "competition": 14952
 },
 {
-"rank": 558,
+"rank": 560,
 "id": "2024KEEN03",
 "best": "35.50",
 "competition": 16282
 },
 {
-"rank": 559,
+"rank": 561,
 "id": "2023MILL57",
 "best": "35.74",
 "age": 80,
 "competition": 16519
 },
 {
-"rank": 560,
+"rank": 562,
 "id": "2009KUBI01",
 "best": "35.91",
 "competition": 2308
 },
 {
-"rank": 561,
+"rank": 563,
 "id": "2024WILS15",
 "best": "35.92",
 "age": 50,
 "competition": 17854
 },
 {
-"rank": 562,
+"rank": 564,
 "id": "2024POPE03",
 "best": "36.09",
 "age": 50,
 "competition": 18307
 },
 {
-"rank": 563,
+"rank": 565,
 "id": "2023NARW02",
 "best": "36.22",
 "competition": 10229
 },
 {
-"rank": 564,
+"rank": 566,
 "id": "2024GUGG01",
 "best": "36.41",
 "competition": 17949
 },
 {
-"rank": 565,
+"rank": 567,
 "id": "2018DITT03",
 "best": "36.55",
 "competition": 5995
 },
 {
-"rank": 567,
+"rank": 569,
 "id": "2024LITM01",
 "best": "36.74",
 "competition": 18608
 },
 {
-"rank": 567,
+"rank": 569,
 "id": "2022STON02",
 "best": "36.74",
 "age": 70,
 "competition": 7640
 },
 {
-"rank": 569,
+"rank": 571,
 "id": "2016CHOW02",
 "best": "36.76",
 "age": 50,
 "competition": 8019
 },
 {
-"rank": 570,
+"rank": 572,
 "id": "2024JEKL01",
 "best": "36.91",
 "age": 50,
 "competition": 18274
 },
 {
-"rank": 571,
+"rank": 573,
 "id": "2022KOTO01",
 "best": "36.99",
 "competition": 10774
 },
 {
-"rank": 572,
+"rank": 574,
 "id": "2024MAXW02",
 "best": "37.05",
 "competition": 14117
 },
 {
-"rank": 573,
+"rank": 575,
 "id": "2026CALI04",
 "best": "37.36",
 "competition": 18880
 },
 {
-"rank": 575,
+"rank": 577,
 "id": "2015REYN07",
 "best": "37.48",
 "competition": 2633
 },
 {
-"rank": 576,
+"rank": 578,
 "id": "2024BOIS03",
 "best": "37.91",
 "age": 60,
 "competition": 15061
 },
 {
-"rank": 577,
+"rank": 579,
 "id": "2018CHOD01",
 "best": "37.93",
 "competition": 7316
 },
 {
-"rank": 578,
+"rank": 580,
 "id": "2022BAKK02",
 "best": "38.22",
 "competition": 7690
 },
 {
-"rank": 580,
+"rank": 582,
 "id": "2022JEHA01",
 "best": "38.55",
 "age": 50,
 "competition": 17121
 },
 {
-"rank": 581,
+"rank": 583,
 "id": "2016GILJ03",
 "best": "38.73",
 "competition": 4557
 },
 {
-"rank": 582,
+"rank": 584,
 "id": "2015ADAM03",
 "best": "38.94",
 "competition": 4565
 },
 {
-"rank": 584,
+"rank": 586,
 "id": "2023SKJO02",
 "best": "39.02",
 "age": 50,
 "competition": 12057
 },
 {
-"rank": 585,
+"rank": 587,
 "id": "2019KANA02",
 "best": "39.35",
 "age": 50,
 "competition": 6235
 },
 {
-"rank": 586,
+"rank": 588,
 "id": "2024THOM26",
 "best": "39.64",
 "competition": 15258
 },
 {
-"rank": 587,
+"rank": 589,
 "id": "2024AZEV05",
 "best": "39.87",
 "age": 50,
 "competition": 12567
 },
 {
-"rank": 590,
+"rank": 592,
 "id": "2021TELF01",
 "best": "40.29",
 "age": 50,
 "competition": 7905
 },
 {
-"rank": 591,
+"rank": 593,
 "id": "2025MARO03",
 "best": "40.31",
 "competition": 15652
 },
 {
-"rank": 592,
+"rank": 594,
 "id": "2022EYLE01",
 "best": "40.74",
 "competition": 17652
 },
 {
-"rank": 593,
+"rank": 595,
 "id": "2026REMO01",
 "best": "40.88",
 "competition": 18152
 },
 {
-"rank": 594,
+"rank": 596,
 "id": "2021COKI01",
 "best": "40.94",
 "competition": 11187
 },
 {
-"rank": 595,
+"rank": 597,
 "id": "2019ALSH04",
 "best": "41.00",
 "competition": 8123
 },
 {
-"rank": 597,
+"rank": 599,
 "id": "2006NORS01",
 "best": "41.30",
 "age": 50,
 "competition": 1863
 },
 {
-"rank": 598,
+"rank": 600,
 "id": "2025KOZA02",
 "best": "41.71",
 "competition": 15958
 },
 {
-"rank": 599,
+"rank": 601,
 "id": "2025DAVI11",
 "best": "42.27",
 "age": 60,
 "competition": 16682
 },
 {
-"rank": 600,
+"rank": 602,
 "id": "2026LALO01",
 "best": "42.44",
 "competition": 17814
 },
 {
-"rank": 601,
+"rank": 603,
 "id": "2025SENE02",
 "best": "42.52",
 "competition": 17281
 },
 {
-"rank": 602,
+"rank": 604,
 "id": "2023DZIE05",
 "best": "43.03",
 "competition": 18033
 },
 {
-"rank": 603,
+"rank": 605,
 "id": "2024HYMA01",
 "best": "43.12",
 "age": 50,
 "competition": 15305
 },
 {
-"rank": 605,
+"rank": 607,
 "id": "2025LAUB03",
 "best": "43.80",
 "competition": 15581
 },
 {
-"rank": 606,
+"rank": 608,
 "id": "2026KING15",
 "best": "44.40",
 "competition": 18621
 },
 {
-"rank": 607,
+"rank": 609,
 "id": "2015CECC02",
 "best": "44.47",
 "competition": 3867
 },
 {
-"rank": 608,
+"rank": 610,
 "id": "2023KAVA03",
 "best": "44.82",
 "competition": 17587
 },
 {
-"rank": 609,
+"rank": 611,
 "id": "2018NIED02",
 "best": "44.90",
 "competition": 5020
 },
 {
-"rank": 610,
+"rank": 612,
 "id": "2023PART04",
 "best": "44.94",
 "age": 50,
 "competition": 15986
 },
 {
-"rank": 611,
+"rank": 613,
 "id": "2015LEVI01",
 "best": "45.01",
 "age": 60,
 "competition": 2731
 },
 {
-"rank": 613,
+"rank": 615,
 "id": "2017VRIE02",
 "best": "45.35",
 "age": 50,
 "competition": 3708
 },
 {
-"rank": 616,
+"rank": 618,
 "id": "2022LUTJ05",
 "best": "48.03",
 "competition": 14100
 },
 {
-"rank": 617,
+"rank": 619,
 "id": "2017CREA01",
 "best": "48.41",
 "age": 50,
 "competition": 5365
 },
 {
-"rank": 619,
+"rank": 621,
 "id": "2025MADR02",
 "best": "50.13",
 "age": 50,
 "competition": 14861
 },
 {
-"rank": 620,
+"rank": 622,
 "id": "2024GUER04",
 "best": "50.25",
 "age": 50,
 "competition": 18125
 },
 {
-"rank": 621,
+"rank": 623,
 "id": "2024MCEL02",
 "best": "50.27",
 "competition": 12416
 },
 {
-"rank": 623,
+"rank": 625,
 "id": "2008ERSK01",
 "best": "51.10",
 "competition": 1657
 },
 {
-"rank": 624,
+"rank": 626,
 "id": "2017ENGE03",
 "best": "52.60",
 "age": 50,
 "competition": 13360
 },
 {
-"rank": 626,
+"rank": 628,
 "id": "2016ODEG01",
 "best": "1:03.63",
 "age": 50,
 "competition": 9924
 },
 {
-"rank": 628,
+"rank": 630,
 "id": "2026BARR16",
 "best": "1:10.24",
 "age": 70,
 "competition": 18721
 },
 {
-"rank": 630,
+"rank": 632,
 "id": "2024NOVE01",
 "best": "1:17.08",
 "competition": 18453
 },
 {
-"rank": 632,
+"rank": 634,
 "id": "2013PAQU01",
 "best": "1:25.20",
 "competition": 13210
 },
 {
-"rank": 633,
+"rank": 635,
 "id": "2015LIMA20",
 "best": "1:32.70",
 "age": 60,
 "competition": 11811
 },
 {
-"rank": 635,
+"rank": 637,
 "id": "2014PAVI02",
 "best": "1:42.86",
 "competition": 6217
@@ -130174,108 +130296,108 @@ rankings =
 },
 {
 "rank": 14,
+"id": "2024KONI03",
+"best": "7.89",
+"competition": 18936
+},
+{
+"rank": 15,
 "id": "2021DODS01",
 "best": "8.09",
 "competition": 12598
 },
 {
-"rank": 15,
+"rank": 16,
 "id": "2024ORGE01",
 "best": "8.14",
 "competition": 16424
 },
 {
-"rank": 16,
+"rank": 17,
 "id": "2017KITA01",
 "best": "8.15",
 "competition": 15386
 },
 {
-"rank": 17,
+"rank": 18,
 "id": "2012DESM01",
 "best": "8.26",
 "competition": 18104
 },
 {
-"rank": 18,
+"rank": 19,
 "id": "2019POLL04",
 "best": "8.35",
 "competition": 17000
 },
 {
-"rank": 19,
+"rank": 20,
 "id": "2017BONI01",
 "best": "8.41",
 "competition": 14180
 },
 {
-"rank": 20,
+"rank": 21,
 "id": "2022MELC01",
 "best": "8.80",
 "age": 60,
 "competition": 12584
 },
 {
-"rank": 21,
+"rank": 22,
 "id": "2023MONE01",
 "best": "9.04",
 "competition": 12113
 },
 {
-"rank": 22,
+"rank": 23,
 "id": "2018SMIT42",
 "best": "9.09",
 "competition": 17815
 },
 {
-"rank": 23,
+"rank": 24,
 "id": "2019KUCA01",
 "best": "9.13",
 "age": 60,
 "competition": 17358
 },
 {
-"rank": 24,
+"rank": 25,
 "id": "2024HENS05",
 "best": "9.17",
 "competition": 17596
 },
 {
-"rank": 25,
+"rank": 26,
 "id": "2018GUTI13",
 "best": "9.26",
 "competition": 8025
 },
 {
-"rank": 26,
+"rank": 27,
 "id": "2007HUGH01",
 "best": "9.45",
 "age": 60,
 "competition": 17823
 },
 {
-"rank": 27,
+"rank": 28,
 "id": "2022UBBI02",
 "best": "9.55",
 "competition": 18886
 },
 {
-"rank": 28,
+"rank": 29,
 "id": "2023SHAW10",
 "best": "9.72",
 "competition": 18887
 },
 {
-"rank": 29,
+"rank": 30,
 "id": "2019MEDI04",
 "best": "9.76",
 "competition": 14860
-},
-{
-"rank": 30,
-"id": "2024KONI03",
-"best": "9.86",
-"competition": 18361
 },
 {
 "rank": 31,
@@ -133763,133 +133885,139 @@ rankings =
 },
 {
 "rank": 69,
+"id": "2016HOUG03",
+"best": "59.74",
+"competition": 18936
+},
+{
+"rank": 70,
 "id": "2007YULH01",
 "best": "1:00.65",
 "competition": 9023
 },
 {
-"rank": 70,
+"rank": 71,
 "id": "2016LECO01",
 "best": "1:00.72",
 "competition": 18881
 },
 {
-"rank": 71,
+"rank": 72,
 "id": "2023RITT04",
 "best": "1:05.40",
 "competition": 13266
 },
 {
-"rank": 72,
+"rank": 73,
 "id": "2012PLAC01",
 "best": "1:05.48",
 "competition": 8860
 },
 {
-"rank": 73,
+"rank": 74,
 "id": "2023NABA01",
 "best": "1:05.58",
 "competition": 18631
 },
 {
-"rank": 74,
+"rank": 75,
 "id": "2025STUA02",
 "best": "1:06.28",
 "age": 70,
 "competition": 18919
 },
 {
-"rank": 75,
+"rank": 76,
 "id": "2024TOPO05",
 "best": "1:15.78",
 "age": 70,
 "competition": 16703
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2017MEGA01",
 "best": "1:16.73",
 "age": 60,
 "competition": 13778
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2017NOVA05",
 "best": "1:18.29",
 "competition": 10552
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2020JOHA02",
 "best": "1:18.88",
 "competition": 9551
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2009OKED01",
 "best": "1:19.91",
 "competition": 799
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2006NORS01",
 "best": "1:21.09",
 "competition": 332
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2023LIUJ12",
 "best": "1:22.27",
 "competition": 18861
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2023MILL57",
 "best": "1:26.15",
 "age": 80,
 "competition": 16809
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2021FOJT01",
 "best": "1:29.56",
 "age": 60,
 "competition": 18865
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2024MARK03",
 "best": "1:36.91",
 "competition": 17335
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2015LIMA20",
 "best": "1:39.36",
 "age": 60,
 "competition": 14703
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2023LEEJ22",
 "best": "1:44.64",
 "competition": 17881
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2022STON02",
 "best": "1:47.12",
 "age": 70,
 "competition": 7640
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2017ROSS10",
 "best": "2:32.72",
 "competition": 8963
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2003DENN01",
 "best": "5:16.34",
 "competition": 708
@@ -137375,16 +137503,16 @@ rankings =
 },
 {
 "rank": 36,
-"id": "2013MORA02",
-"best": "28:31.00",
-"competition": 3294
+"id": "2018BAUE04",
+"best": "28:01.00",
+"age": 50,
+"competition": 18936
 },
 {
 "rank": 37,
-"id": "2018BAUE04",
-"best": "29:10.00",
-"age": 50,
-"competition": 16919
+"id": "2013MORA02",
+"best": "28:31.00",
+"competition": 3294
 },
 {
 "rank": 38,
@@ -137402,8 +137530,8 @@ rankings =
 {
 "rank": 40,
 "id": "2022KOTO01",
-"best": "34:14.00",
-"competition": 16875
+"best": "31:37.00",
+"competition": 18933
 },
 {
 "rank": 41,
@@ -137574,8 +137702,8 @@ rankings =
 {
 "rank": 16,
 "id": "2018BAUE04",
-"best": "29:10.00",
-"competition": 16919
+"best": "28:01.00",
+"competition": 18936
 },
 {
 "rank": 17,
@@ -138949,6 +139077,12 @@ rankings =
 "id": "2009MONT01",
 "best": "1/2 in 19:54",
 "competition": 1165
+},
+{
+"rank": 45,
+"id": "2016HOUG03",
+"best": "4/8 in 58:01",
+"competition": 18936
 }
 ],
 "missing": {
@@ -143209,7 +143343,7 @@ rankings =
 "id": "2023KRAS01",
 "name": "David Krasne",
 "country": "US",
-"age": 40,
+"age": 50,
 "events": [
 "222",
 "333",
@@ -144805,6 +144939,7 @@ rankings =
 "events": [
 "222",
 "333",
+"444",
 "555",
 "clock",
 "pyram",
@@ -154691,7 +154826,8 @@ rankings =
 "222",
 "333",
 "clock",
-"pyram"
+"pyram",
+"skewb"
 ]
 },
 {
@@ -159265,7 +159401,8 @@ rankings =
 "333bf",
 "clock",
 "minx",
-"pyram"
+"pyram",
+"skewb"
 ]
 },
 {
@@ -194125,6 +194262,27 @@ rankings =
 "country": "PL",
 "startDate": "2026-12-19",
 "webId": "Cube4funZyrardow2026"
+},
+{
+"id": 18933,
+"name": "I Hope It's Solved Edmonton 2026",
+"country": "CA",
+"startDate": "2026-12-19",
+"webId": "IHopeItsSolvedEdmonton2026"
+},
+{
+"id": 18936,
+"name": "Swisscubing Cup Final 2026",
+"country": "CH",
+"startDate": "2026-12-19",
+"webId": "SwisscubingCupFinal2026"
+},
+{
+"id": 18946,
+"name": "Lancashire December 2026",
+"country": "GB",
+"startDate": "2026-12-20",
+"webId": "LancashireDecember2026"
 }
 ],
 "countries": [
