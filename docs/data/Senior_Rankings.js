@@ -1,6 +1,6 @@
 rankings =
 {
-"refreshed": "2026-12-22 02:08:13",
+"refreshed": "2026-12-23 02:07:53",
 "events": [
 {
 "id": "333",
@@ -72808,129 +72808,129 @@ rankings =
 },
 {
 "rank": 75,
+"id": "2024GESH01",
+"best": "4:36.96",
+"competition": 18949
+},
+{
+"rank": 76,
 "id": "2019TAYA01",
 "best": "4:37.99",
 "competition": 12544
 },
 {
-"rank": 76,
+"rank": 77,
 "id": "2023JOHN07",
 "best": "4:38.25",
 "age": 50,
 "competition": 16553
 },
 {
-"rank": 77,
+"rank": 78,
 "id": "2015MAPP01",
 "best": "4:38.84",
 "competition": 15581
 },
 {
-"rank": 78,
+"rank": 79,
 "id": "2018HERB02",
 "best": "4:38.85",
 "competition": 12112
 },
 {
-"rank": 79,
+"rank": 80,
 "id": "2018MORA03",
 "best": "4:39.00",
 "competition": 15524
 },
 {
-"rank": 80,
+"rank": 81,
 "id": "2011YOSH01",
 "best": "4:39.83",
 "competition": 4764
 },
 {
-"rank": 81,
+"rank": 82,
 "id": "2023PAPG01",
 "best": "4:40.47",
 "competition": 18660
 },
 {
-"rank": 82,
+"rank": 83,
 "id": "2003HARD01",
 "best": "4:43.52",
 "competition": 10718
 },
 {
-"rank": 83,
+"rank": 84,
 "id": "2013SUDO01",
 "best": "4:44.65",
 "competition": 6258
 },
 {
-"rank": 84,
+"rank": 85,
 "id": "2012HAMA02",
 "best": "4:45.00",
 "age": 50,
 "competition": 17476
 },
 {
-"rank": 85,
+"rank": 86,
 "id": "2022FURS03",
 "best": "4:46.60",
 "age": 50,
 "competition": 14135
 },
 {
-"rank": 86,
+"rank": 87,
 "id": "2023MCLE12",
 "best": "4:47.92",
 "competition": 18519
 },
 {
-"rank": 87,
+"rank": 88,
 "id": "2011ZAKR01",
 "best": "4:48.36",
 "age": 50,
 "competition": 17090
 },
 {
-"rank": 88,
+"rank": 89,
 "id": "2023CASE06",
 "best": "4:49.28",
 "competition": 16232
 },
 {
-"rank": 89,
+"rank": 90,
 "id": "2010SOHT01",
 "best": "4:49.46",
 "competition": 6574
 },
 {
-"rank": 90,
+"rank": 91,
 "id": "2023KAYD01",
 "best": "4:49.51",
 "competition": 18154
 },
 {
-"rank": 91,
+"rank": 92,
 "id": "2018SMIT42",
 "best": "4:49.54",
 "age": 50,
 "competition": 17853
 },
 {
-"rank": 92,
+"rank": 93,
 "id": "2018SACH03",
 "best": "4:49.61",
 "age": 50,
 "competition": 11758
 },
 {
-"rank": 93,
+"rank": 94,
 "id": "2023BROK01",
 "best": "4:50.86",
 "competition": 17989
-},
-{
-"rank": 94,
-"id": "2024GESH01",
-"best": "4:52.91",
-"competition": 15876
 },
 {
 "rank": 95,
@@ -138046,49 +138046,49 @@ rankings =
 },
 {
 "rank": 4,
+"id": "2024GESH01",
+"best": "18/18 in 58:33",
+"competition": 18949
+},
+{
+"rank": 5,
 "id": "2017ASMU01",
 "best": "19/20 in 59:17",
 "age": 50,
 "competition": 17531
 },
 {
-"rank": 5,
+"rank": 6,
 "id": "2005KOCZ01",
 "best": "17/17 in 57:40",
 "age": 50,
 "competition": 13915
 },
 {
-"rank": 6,
+"rank": 7,
 "id": "2019GRIE05",
 "best": "19/21 in 58:09",
 "competition": 9793
 },
 {
-"rank": 7,
+"rank": 8,
 "id": "2016AMBE02",
 "best": "19/22 in 57:28",
 "age": 50,
 "competition": 9006
 },
 {
-"rank": 8,
+"rank": 9,
 "id": "2015RIVE05",
 "best": "18/20 in 59:41",
 "age": 50,
 "competition": 6467
 },
 {
-"rank": 9,
+"rank": 10,
 "id": "2017SOLE01",
 "best": "15/15 in 59:14",
 "competition": 13036
-},
-{
-"rank": 10,
-"id": "2024GESH01",
-"best": "16/17 in 59:34",
-"competition": 17443
 },
 {
 "rank": 11,
@@ -144784,7 +144784,7 @@ rankings =
 "id": "2024NYBR01",
 "name": "Espen Nybråten",
 "country": "NO",
-"age": 40,
+"age": 50,
 "events": [
 "222",
 "333"
@@ -194283,6 +194283,13 @@ rankings =
 "country": "GB",
 "startDate": "2026-12-20",
 "webId": "LancashireDecember2026"
+},
+{
+"id": 18949,
+"name": "Big & Blind Skills and Chills in Pflugerville 2026",
+"country": "US",
+"startDate": "2026-12-21",
+"webId": "BigBlindPflugerville2026"
 }
 ],
 "countries": [
